@@ -1,0 +1,22 @@
+{
+  "record_type": "national implementing measure (EU directive transposition), as notified",
+  "jurisdiction": "LT",
+  "title": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas Nr. X-1024 (suvestinė redakcija nuo 2024-11-01 iki 2024-12-29)",
+  "type_of_act": "Įstatymas",
+  "official_journal": "Valstybės žinios",
+  "official_journal_reference": "17-627",
+  "official_journal_page": null,
+  "official_journal_date": "2007-02-08",
+  "entry_into_force": "2007-02-08",
+  "notification_date": "2026-12-02",
+  "commission_reference": "MNE(2026)07036",
+  "nim_celex": "72024L2994LTU_202607036",
+  "nim_id": "202607036",
+  "transposes_celex": [
+    "32024L2994"
+  ],
+  "cellar": "http://publications.europa.eu/resource/cellar/504c9ce2-78aa-4e6b-b126-7b9871c213f8",
+  "source": "https://publications.europa.eu/webapi/rdf/sparql",
+  "retrieved": "2026-12-05",
+  "text_status": "metadata only (the EU record of the measure); the official text is in the Register of Legal Acts (e-TAR)"
+}
