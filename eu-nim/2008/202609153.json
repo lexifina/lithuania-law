@@ -1,0 +1,22 @@
+{
+  "record_type": "national implementing measure (EU directive transposition), as notified",
+  "jurisdiction": "LT",
+  "title": "Lietuvos banko valdybos 2008 m. rugsėjo 25 d. nutarimas Nr. 149 „Dėl Vidaus kontrolės ir rizikos vertinimo (valdymo) organizavimo nuostatų“ (Suvestinė redakcija nuo 2023-07-01 iki 2026-06-29)",
+  "type_of_act": "Įsakymas",
+  "official_journal": "Valstybės žinios",
+  "official_journal_reference": "127-4888/2008",
+  "official_journal_page": null,
+  "official_journal_date": "2008-11-06",
+  "entry_into_force": "2008-11-07",
+  "notification_date": "2026-12-02",
+  "commission_reference": "MNE(2026)09153",
+  "nim_celex": "72024L2994LTU_202609153",
+  "nim_id": "202609153",
+  "transposes_celex": [
+    "32024L2994"
+  ],
+  "cellar": "http://publications.europa.eu/resource/cellar/d168dd24-a8d9-45c6-90e1-a330f0175694",
+  "source": "https://publications.europa.eu/webapi/rdf/sparql",
+  "retrieved": "2026-12-05",
+  "text_status": "metadata only (the EU record of the measure); the official text is in the Register of Legal Acts (e-TAR)"
+}
