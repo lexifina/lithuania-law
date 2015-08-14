@@ -1,0 +1,22 @@
+{
+  "record_type": "national implementing measure (EU directive transposition), as notified",
+  "jurisdiction": "LT",
+  "title": "Lietuvos banko valdybos 2015 m. rugpjūčio 13 d. nutarimas Nr. 03-131 „Dėl Priežiūrinio tikrinimo ir vertinimo proceso bendrųjų nuostatų patvirtinimo“  (Suvestinė redakcija nuo 2025-07-11 iki 2026-06-29)",
+  "type_of_act": "Įsakymas",
+  "official_journal": "Teisės aktų registras",
+  "official_journal_reference": "2015-12297",
+  "official_journal_page": null,
+  "official_journal_date": "2015-08-13",
+  "entry_into_force": "2015-08-14",
+  "notification_date": "2026-12-02",
+  "commission_reference": "MNE(2026)09154",
+  "nim_celex": "72024L2994LTU_202609154",
+  "nim_id": "202609154",
+  "transposes_celex": [
+    "32024L2994"
+  ],
+  "cellar": "http://publications.europa.eu/resource/cellar/1c2f7053-236f-4b83-895c-827a71d338dd",
+  "source": "https://publications.europa.eu/webapi/rdf/sparql",
+  "retrieved": "2026-12-05",
+  "text_status": "metadata only (the EU record of the measure); the official text is in the Register of Legal Acts (e-TAR)"
+}
