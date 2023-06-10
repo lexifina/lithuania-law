@@ -1,6 +1,4 @@
 # Respublikos Prezidentas Gitanas Nausėda
-part_d465d08db70048f9a7844a53b7cf44cc_end
-part_62b26a6c68f748ff917b1e070d518644_end
 Lietuvos Respublikos
 valstybės politikų
 darbo užmokesčio įstatymo
