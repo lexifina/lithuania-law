@@ -1,0 +1,22 @@
+{
+  "record_type": "national implementing measure (EU directive transposition), as notified",
+  "jurisdiction": "LT",
+  "title": "Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymo Nr. IX-1709 2, 80, 84 straipsnių ir priedo pakeitimo įstatymas Nr. XV-1242",
+  "type_of_act": "Įstatymas",
+  "official_journal": "Teisės aktų registras",
+  "official_journal_reference": "2026-17732",
+  "official_journal_page": null,
+  "official_journal_date": "2026-11-09",
+  "entry_into_force": "2026-11-16",
+  "notification_date": "2026-12-02",
+  "commission_reference": "MNE(2026)09150",
+  "nim_celex": "72024L2994LTU_202609150",
+  "nim_id": "202609150",
+  "transposes_celex": [
+    "32024L2994"
+  ],
+  "cellar": "http://publications.europa.eu/resource/cellar/51ffe881-361f-4a26-987b-fcb8f7f02dcb",
+  "source": "https://publications.europa.eu/webapi/rdf/sparql",
+  "retrieved": "2026-12-05",
+  "text_status": "metadata only (the EU record of the measure); the official text is in the Register of Legal Acts (e-TAR)"
+}
