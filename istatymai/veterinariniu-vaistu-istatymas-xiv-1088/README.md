@@ -9,3 +9,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | In force from | Edition until (as stated) | Credited to | Source |
 | --- | --- | --- | --- |
 | 2022-11-01 |  | Teisės aktų registras (Seimo kanceliarija) | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/e257e910f41463d9a2e773f820741a07c7a297b4/istatymai/TAR.DF9CE4F0DDA0.md) |
+| 2026-12-01 | 2026-12-31 | Įstatymas Nr. XV-1213 / Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22df9ce4f0dda011ec8d9390588bf2de65%22&suvestines_id=%22pngDwjvtjL%22) |
