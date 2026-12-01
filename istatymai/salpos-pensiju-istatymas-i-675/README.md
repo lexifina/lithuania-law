@@ -43,3 +43,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2024-09-01 | 2024-12-31 | Įstatymas Nr. XIV-2760 / Įstatymas Nr. XIV-2949 / Teisės aktų registras (Seimo kanceliarija) | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/d35ddf24eb21549b28b70b87193e1811c74069f8/istatymai/TAR.2CE6CFE9E2EE.md) |
 | 2025-01-01 |  | Įstatymas Nr. XIV-2760 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/18c61156342960dac74945a16f22283d167486be/istatymai/TAR.2CE6CFE9E2EE.md) |
 | 2026-07-11 | 2026-11-30 | Teisės aktų registras (Seimo kanceliarija) | [atviri-teises-aktai.lt](https://atviri-teises-aktai.lt/ta/0941010ISTA000I-675/data.json) |
+| 2026-12-01 |  | Įstatymas Nr. XV-1064 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.2CE6CFE9E2EE%22&suvestines_id=%22iVzMdRXQnW%22) |
