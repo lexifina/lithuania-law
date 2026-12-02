@@ -6,13 +6,13 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Lithuania only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-02 05:15 UTC, Competition Council: resolutions (kt.gov.lt): 111 addresses read; 0 added, 0 changed, 0 removed; changes found; 64 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-02 09:07 UTC, Register of Legal Acts (Teisės aktų registras): open data: 57 addresses read; 0 added, 0 changed, 0 removed; changes found; 15 not published, 0 of them with no reason. Flags: `verify-differ`, `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Register of Legal Acts (Teisės aktų registras): open data](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-01 05:07 UTC | the source did not answer | watched: read through an EU address: data.gov.lt refuses this watcher's own by a geographic rule. www.e-tar.lt and e-seimas.lrs.lt answer automated requests with a Cloudflare challenge and are not read |
+| [Register of Legal Acts (Teisės aktų registras): open data](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-02 09:07 UTC | changes found | watched: read through an EU address: data.gov.lt refuses this watcher's own by a geographic rule. www.e-tar.lt and e-seimas.lrs.lt answer automated requests with a Cloudflare challenge and are not read |
 | [Seimas: the Constitution (lrs.lt)](https://www.lrs.lt/home/Konstitucija/Konstitucija.htm) | `konstitucija/` | daily | 2026-12-02 05:10 UTC | no change | watched: a second check of the Constitution: the parliament's copy, today's text only; robots.txt asks for 20 s between requests |
 | [EU Publications Office (Lithuania's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2026-12-02 05:13 UTC | changes found | watched: records of the measures only; their texts are in the Register of Legal Acts |
 | [EU Publications Office: the laws Lithuania notified (amending laws, consolidated texts)](https://publications.europa.eu/webapi/rdf/sparql) | `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-02 05:13 UTC | no change | watched: a second check beside the Register: only the acts a notification names are compared (laws transposing EU directives), and they are not counted again in the freshness totals |
@@ -22,6 +22,8 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 09:02](checks/2026-12.md#lt-tar-20261202t090204z) | tar | 57 | 0 | 0 | 0 | 15 (0) | changes found `verify-differ` `audit-disagrees` | [1](https://github.com/lexifina/lithuania-law/compare/9bba7006d2a0...21a86711bcb0) |
+| [2026-12-02 08:02](checks/2026-12.md#lt-tar-20261202t080204z) | tar | 25 | 0 | 0 | 0 | 16 (0) | the source did not answer | — |
 | [2026-12-02 05:13](checks/2026-12.md#lt-kt-nutarimai-20261202t051338z) | kt-nutarimai | 111 | 0 | 0 | 0 | 64 (0) | changes found `verify-differ` | [30](https://github.com/lexifina/lithuania-law/compare/2a51d3490fa4...179dcc242a85) |
 | [2026-12-02 05:13](checks/2026-12.md#lt-eu-nim-laws-20261202t051334z) | eu-nim-laws | 1 | 0 | 0 | 0 | 1 (0) | no change | — |
 | [2026-12-02 05:10](checks/2026-12.md#lt-eu-nim-20261202t051038z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | changes found | [1](https://github.com/lexifina/lithuania-law/compare/e71d669059dc...2a51d3490fa4) |

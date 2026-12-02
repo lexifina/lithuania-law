@@ -6,13 +6,13 @@
 
 Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Šis puslapis – tas pats, tik apie šalį: Lietuva. Kiekvienas kartas, kai skaitomas oficialus šaltinis, kada tai įvyko ir kas paaiškėjo (pridėti, pakeisti ir panaikinti aktai). Mašininio skaitymo forma – [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), `git log` – kaip `Kind: check` įrašai (commit), o pagal mėnesius – aplanke [checks/](checks/).
 
-**Paskutinė patikra:** 2026-12-02 05:15 UTC, Konkurencijos taryba: nutarimai (kt.gov.lt): perskaityta adresų: 111; pridėta 0, pakeista 0, panaikinta 0; rasta pakeitimų; neskelbta čia: 64, iš jų be priežasties: 0. Žymos: `verify-differ`.
+**Paskutinė patikra:** 2026-12-02 09:07 UTC, Teisės aktų registras: atvirieji duomenys: perskaityta adresų: 57; pridėta 0, pakeista 0, panaikinta 0; rasta pakeitimų; neskelbta čia: 15, iš jų be priežasties: 0. Žymos: `verify-differ`, `audit-disagrees`.
 
 ## Šaltiniai
 
 | Šaltinis | Aplankai | Kaip dažnai | Paskutinė sėkminga patikra | Paskutinis rezultatas | Būsena |
 | --- | --- | --- | --- | --- | --- |
-| [Teisės aktų registras: atvirieji duomenys](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | kasdien | 2026-12-01 05:07 UTC | šaltinis neatsakė | stebimas: skaitoma per ES adresą: data.gov.lt pagal geografinę taisyklę atmeta paties stebėtojo adresą. www.e-tar.lt ir e-seimas.lrs.lt į automatines užklausas atsako Cloudflare patikros puslapiu ir neskaitomi |
+| [Teisės aktų registras: atvirieji duomenys](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | kasdien | 2026-12-02 09:07 UTC | rasta pakeitimų | stebimas: skaitoma per ES adresą: data.gov.lt pagal geografinę taisyklę atmeta paties stebėtojo adresą. www.e-tar.lt ir e-seimas.lrs.lt į automatines užklausas atsako Cloudflare patikros puslapiu ir neskaitomi |
 | [Seimas: Lietuvos Respublikos Konstitucija (lrs.lt)](https://www.lrs.lt/home/Konstitucija/Konstitucija.htm) | `konstitucija/` | kasdien | 2026-12-02 05:10 UTC | pakeitimų nėra | stebimas: antra Konstitucijos patikra: parlamento kopija, tik dabartinis tekstas; robots.txt prašo 20 s tarp užklausų |
 | [ES leidinių biuras (Lietuvos priemonės ES direktyvoms perkelti)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | kasdien | 2026-12-02 05:13 UTC | rasta pakeitimų | stebimas: tik priemonių įrašai; jų tekstai yra Teisės aktų registre |
 | [ES leidinių biuras: Lietuvos praneštieji įstatymai (pakeitimo įstatymai, suvestinės redakcijos)](https://publications.europa.eu/webapi/rdf/sparql) | `kodeksai/`, `istatymai/`, `kiti-aktai/` | kasdien | 2026-12-02 05:13 UTC | pakeitimų nėra | stebimas: antra patikra greta Registro: lyginami tik aktai, kuriuos nurodo pranešimai (ES direktyvas perkeliantys įstatymai), ir jie dar kartą neskaičiuojami aktualumo sumose |
@@ -22,6 +22,8 @@ Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/
 
 | Pradžia (UTC) | Šaltinis | Perskaityta | Pridėta | Pakeista | Panaikinta | Neskelbta čia (be priežasties) | Rezultatas | Įrašai (commit) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 09:02](checks/2026-12.md#lt-tar-20261202t090204z) | tar | 57 | 0 | 0 | 0 | 15 (0) | rasta pakeitimų `verify-differ` `audit-disagrees` | [1](https://github.com/lexifina/lithuania-law/compare/9bba7006d2a0...21a86711bcb0) |
+| [2026-12-02 08:02](checks/2026-12.md#lt-tar-20261202t080204z) | tar | 25 | 0 | 0 | 0 | 16 (0) | šaltinis neatsakė | — |
 | [2026-12-02 05:13](checks/2026-12.md#lt-kt-nutarimai-20261202t051338z) | kt-nutarimai | 111 | 0 | 0 | 0 | 64 (0) | rasta pakeitimų `verify-differ` | [30](https://github.com/lexifina/lithuania-law/compare/2a51d3490fa4...179dcc242a85) |
 | [2026-12-02 05:13](checks/2026-12.md#lt-eu-nim-laws-20261202t051334z) | eu-nim-laws | 1 | 0 | 0 | 0 | 1 (0) | pakeitimų nėra | — |
 | [2026-12-02 05:10](checks/2026-12.md#lt-eu-nim-20261202t051038z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | rasta pakeitimų | [1](https://github.com/lexifina/lithuania-law/compare/e71d669059dc...2a51d3490fa4) |

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T05:15:46Z",
+ "generated": "2026-12-02T09:07:02Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 1,
@@ -350,51 +350,143 @@
    }
   },
   "tar|lithuania/national/acts": {
-   "attempt": 1,
-   "audit": null,
+   "attempt": 3,
+   "audit": {
+    "match_neither": 1,
+    "match_new": 3,
+    "match_old": 0,
+    "method": "a second record of the Register: each sampled act's own Dokumentas record (tekstas_lt, which the Register keeps at the act's newest consolidated edition; check, update and verify read the editions, Suvestine), read through the builder's parser, against the act's folder at the tip, the act's whole letters and digits; a record of an edition in force later cannot be compared (unread). Sample: the acts this check changed or added, then a seeded sample of held acts (5 a day, 20 on a mass change)",
+    "rows": [
+     {
+      "folder": "kiti-aktai/istatymas-del-europos-sajungos-dirbtinio-intelekto-akto-igyv-xv-1250",
+      "held": "2026-12-01",
+      "id": "XV-1250",
+      "published": true,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22e2429c72e1c111f1ab45d33e859b1b3f%22",
+      "record_edition": null,
+      "verdict": "match_new"
+     },
+     {
+      "folder": "istatymai/tauriuju-metalu-ir-brangakmeniu-valstybines-prieziuros-istat-i-996",
+      "held": "2024-11-01",
+      "id": "I-996",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.708F524D8B62%22",
+      "record_edition": "2024-04-26",
+      "verdict": "match_neither",
+      "why": "letters differ: art-002.md; letters differ: art-008.md; letters differ: art-009.md; letters differ: art-010.md"
+     },
+     {
+      "folder": "istatymai/juridiniu-asmenu-nemokumo-istatymas-xiii-2221",
+      "id": "XIII-2221",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%2268f2cad098b711e9ae2e9d61b1f977b3%22",
+      "verdict": "unread",
+      "why": "the record holds the edition in force from 2028-05-01 (later)"
+     },
+     {
+      "folder": "istatymai/asmenu-kuriems-uz-darba-apmokama-is-valstybes-ar-savivaldybe-xii-1927",
+      "held": "2015-09-01",
+      "id": "XII-1927",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%228208cad024ab11e5b336e9064144f02a%22",
+      "record_edition": null,
+      "verdict": "match_new"
+     },
+     {
+      "folder": "istatymai/atsiskaitymu-grynaisiais-pinigais-ribojimo-istatymas-xiv-1165",
+      "held": "2022-11-01",
+      "id": "XIV-1165",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22d7206ef0fdf311ec8fa7d02a65c371ad%22",
+      "record_edition": null,
+      "verdict": "match_new"
+     }
+    ],
+    "sampled": 5,
+    "unread": 1
+   },
    "census": {
-    "current": 921,
+    "checked": 134,
+    "current": 922,
     "editions_in_force_later": 173,
     "editions_read": 10673,
     "gone": 0,
-    "held": 931,
+    "held": 932,
     "newest_at_source": "XV-1250",
     "newest_in_repo": "I-675",
     "out_of_scope": 11613,
     "pending": 10,
-    "repo": 929,
+    "repo": 930,
     "repo_read": "2026-12-01",
     "source_in_scope": 930
    },
-   "check_id": "lt-tar-20261202T050209Z",
-   "commits": null,
+   "check_id": "lt-tar-20261202T090204Z",
+   "commits": {
+    "count": 1,
+    "from": "9bba7006d2a076304927b95730e4588c26fe6ca6",
+    "to": "21a86711bcb012596e82134b73ed40d987dbb59d"
+   },
    "corpus": "lithuania/national/acts",
-   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(dokumento_id,suvestines_id,galioja_nuo,galioja_iki)&(dokumento_id=\"e2429c72e1c111f1ab45d33e859b1b3f\"): curl 28: curl: (28) Operation timed out after 90010 milliseconds with 0 bytes received\r\n",
-   "finished": "2026-12-02T05:10:36Z",
-   "flags": [],
-   "gap": 16,
+   "error": null,
+   "finished": "2026-12-02T09:07:01Z",
+   "flags": [
+    {
+     "detail": "1 of 134 texts differ from the source",
+     "flag": "verify-differ"
+    },
+    {
+     "detail": "1 of 5 read again by a second route disagree",
+     "flag": "audit-disagrees"
+    }
+   ],
+   "gap": 15,
    "note": "the Register lists 15298 laws, codes and constitutional acts (12548 not repealed); 931 acts held here, 931 found in it (903 by the id their commits name, 26 by their number, 2 by title); their 10673 consolidated editions read; 173 editions of acts held here come into force later; scope: the repository builder's universe (laws, codes and constitutional laws in force, amending, ratifying, commencement and extending laws left out): 929 at the Register, and the Constitution; not held: 1 (0 published after the newest version here, 1 older: both pending-publish, 5 in force later); not counted as gaps: 11611 amending, repealing or commencement laws (their changes belong to the acts they amend), 0 laws on treaties, 2 acts of international bodies, 0 other acts outside the builder's universe, 2748 acts no longer in force; the Register's data of 2026-12-01 (list), 2026-11-19 (editions); the newest version held here is from 2026-12-01, taken as the day this repository last read its sources",
-   "outcome": "source-error",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "XV-1250"
+    ],
     "changed": [],
     "removed": []
    },
-   "requests": 25,
+   "requests": 57,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "XV-1250"
-    ],
+    "changed": [],
     "removed": []
    },
    "snapshot": "2026-12-01",
    "source": "tar",
-   "started": "2026-12-02T05:02:09Z",
+   "started": "2026-12-02T09:02:04Z",
    "unexplained": 0,
-   "verify": null
+   "update": {
+    "acts_added": 1,
+    "acts_changed": 0,
+    "commits": 1,
+    "corrections": 0,
+    "editions": 1,
+    "held": 18,
+    "left_for_next_check": 0,
+    "no_change": 0
+   },
+   "verify": {
+    "acts_held": 931,
+    "cycle_days": 7,
+    "examples": [
+     "istatymai/valstybes-politiku-darbo-uzmokescio-istatymas-xiv-2013 (2023-06-10): the act's letters differ from position 2612 of 3894: here \"likosprezidentasgitanasnausėdapartd465d08db70048f9a7844a53b7\", the Register \"likosprezidentasgitanasnausėdalietuvosrespublikosvalstybėspo\""
+    ],
+    "files_checked": 2445,
+    "method": "a rotating sweep, a seventh of the held acts a check (and every act this check wrote): the Register's own text of the version held (its consolidated edition of the newest In-force day here, Suvestine.tekstas_lt; a text held as adopted: Dokumentas.tekstas_lt), read through the repository's builder (lt-unified-runner's paragraphs, cel.parse_edition), against the act's folder at the tip: case-folded letters and digits file by file (a text as adopted, which the copy's HTML conversion split otherwise: the act's whole text); differences are corrected by the next update()",
+    "no_text_at_source": 0,
+    "ok": false,
+    "swept": 134,
+    "unread": 0,
+    "versions_checked": 134,
+    "versions_differ": 1
+   }
   }
  },
  "schema": "lexifina-check/1"
