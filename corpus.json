@@ -1,0 +1,17 @@
+{
+ "corpus": "lt/national/acts",
+ "path": "lithuania/national/acts",
+ "acts": 1,
+ "future_branch": "ateitis",
+ "publisher": "Teisės aktų registras (e-TAR)",
+ "name": "Lithuania",
+ "code": "LT",
+ "language": "lt",
+ "coverage": "1 acts, 16 dated versions from 1992-11-02 to 2022-05-22",
+ "history": "in-force",
+ "history_from": "1992-11-02",
+ "record_to": "2026-10-29",
+ "checked_on": "2026-10-29",
+ "record_note": "Publisher: Teisės aktų registras (e-TAR).",
+ "in_force_trailer": "In-force"
+}
