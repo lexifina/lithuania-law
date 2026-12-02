@@ -8,9 +8,10 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Register of Legal Acts (Teisės aktų registras): open data · `lithuania/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-01 05:07 UTC**.
-- Acts held here: 931; current at the source: 921; changed at the source since the version held here: 10; no longer at the source: 0.
-- Not published: 16 (held by a check: 10, in force later: 5, new at the source, not published here yet: 1); with no reason: 0.
+- The official source last read and every act held here checked against it: **2026-12-02 09:07 UTC**.
+- Acts held here: 932; current at the source: 922; changed at the source since the version held here: 10; no longer at the source: 0.
+- Compared with the source in this read: 134 of the 932 acts held here; the others were not compared in this read (see the check's note).
+- Not published: 15 (held by a check: 10, in force later: 5); with no reason: 0.
 
 ### Seimas: the Constitution (lrs.lt) · `lithuania/national/acts`
 
