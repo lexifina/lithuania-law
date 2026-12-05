@@ -8,8 +8,9 @@ Kaip global-law matuoja kiekvienos šalies aktualumą: [global-law FRESHNESS.md]
 
 ### Teisės aktų registras: atvirieji duomenys · `lithuania/national/acts`
 
-- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-04 05:06 UTC**.
+- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-05 08:08 UTC**.
 - Čia esančių aktų: 933; aktualių šaltinyje: 923; šaltinyje pakeistų po čia esančios redakcijos: 10; šaltinyje nebėra: 0.
+- Šio skaitymo metu su šaltiniu palyginta: 134 iš 933 čia esančių aktų; kiti skaitomi paeiliui ir iki tol laikomi aktualiais.
 - Neskelbta čia: 15 (sulaikyta patikros: 10, įsigalios vėliau: 5); be priežasties: 0.
 
 ### Seimas: Lietuvos Respublikos Konstitucija (lrs.lt) · `lithuania/national/acts`

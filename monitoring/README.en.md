@@ -6,13 +6,13 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Lithuania only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-05 05:22 UTC, Competition Council: resolutions (kt.gov.lt): 135 addresses read; 1 added, 0 changed, 0 removed; changes found; 81 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-05 08:08 UTC, Register of Legal Acts (Teisės aktų registras): open data: 53 addresses read; 0 added, 0 changed, 0 removed; no change; 15 not published, 0 of them with no reason. Flags: `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Register of Legal Acts (Teisės aktų registras): open data](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-04 05:06 UTC | the source did not answer | watched: read through an EU address: data.gov.lt refuses this watcher's own by a geographic rule. www.e-tar.lt and e-seimas.lrs.lt answer automated requests with a Cloudflare challenge and are not read |
+| [Register of Legal Acts (Teisės aktų registras): open data](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-05 08:08 UTC | no change | watched: read through an EU address: data.gov.lt refuses this watcher's own by a geographic rule. www.e-tar.lt and e-seimas.lrs.lt answer automated requests with a Cloudflare challenge and are not read |
 | [Seimas: the Constitution (lrs.lt)](https://www.lrs.lt/home/Konstitucija/Konstitucija.htm) | `konstitucija/` | daily | 2026-12-05 05:14 UTC | no change | watched: a second check of the Constitution: the parliament's copy, today's text only; robots.txt asks for 20 s between requests |
 | [EU Publications Office (Lithuania's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2026-12-05 05:19 UTC | changes found | watched: records of the measures only; their texts are in the Register of Legal Acts |
 | [EU Publications Office: the laws Lithuania notified (amending laws, consolidated texts)](https://publications.europa.eu/webapi/rdf/sparql) | `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-05 05:19 UTC | changes found | watched: a second check beside the Register: only the acts a notification names are compared (laws transposing EU directives), and they are not counted again in the freshness totals |
@@ -22,6 +22,7 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-05 08:02](checks/2026-12.md#lt-tar-20261205t080207z) | tar | 53 | 0 | 0 | 0 | 15 (0) | no change `audit-disagrees` | — |
 | [2026-12-05 05:19](checks/2026-12.md#lt-kt-nutarimai-20261205t051953z) | kt-nutarimai | 135 | 1 | 0 | 0 | 81 (0) | changes found `verify-differ` | [1](https://github.com/lexifina/lithuania-law/compare/b98368805c9f...3f1ef53a1959) |
 | [2026-12-05 05:19](checks/2026-12.md#lt-eu-nim-laws-20261205t051948z) | eu-nim-laws | 2 | 0 | 4 | 0 | 5 (0) | changes found `publish-lag` | — |
 | [2026-12-05 05:14](checks/2026-12.md#lt-eu-nim-20261205t051418z) | eu-nim | 19 | 7 | 0 | 0 | 3 (0) | changes found | [7](https://github.com/lexifina/lithuania-law/compare/ca514d927f61...b98368805c9f) |

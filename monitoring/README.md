@@ -6,13 +6,13 @@
 
 Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Šis puslapis – tas pats, tik apie šalį: Lietuva. Kiekvienas kartas, kai skaitomas oficialus šaltinis, kada tai įvyko ir kas paaiškėjo (pridėti, pakeisti ir panaikinti aktai). Mašininio skaitymo forma – [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), `git log` – kaip `Kind: check` įrašai (commit), o pagal mėnesius – aplanke [checks/](checks/).
 
-**Paskutinė patikra:** 2026-12-05 05:22 UTC, Konkurencijos taryba: nutarimai (kt.gov.lt): perskaityta adresų: 135; pridėta 1, pakeista 0, panaikinta 0; rasta pakeitimų; neskelbta čia: 81, iš jų be priežasties: 0. Žymos: `verify-differ`.
+**Paskutinė patikra:** 2026-12-05 08:08 UTC, Teisės aktų registras: atvirieji duomenys: perskaityta adresų: 53; pridėta 0, pakeista 0, panaikinta 0; pakeitimų nėra; neskelbta čia: 15, iš jų be priežasties: 0. Žymos: `audit-disagrees`.
 
 ## Šaltiniai
 
 | Šaltinis | Aplankai | Kaip dažnai | Paskutinė sėkminga patikra | Paskutinis rezultatas | Būsena |
 | --- | --- | --- | --- | --- | --- |
-| [Teisės aktų registras: atvirieji duomenys](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | kasdien | 2026-12-04 05:06 UTC | šaltinis neatsakė | stebimas: skaitoma per ES adresą: data.gov.lt pagal geografinę taisyklę atmeta paties stebėtojo adresą. www.e-tar.lt ir e-seimas.lrs.lt į automatines užklausas atsako Cloudflare patikros puslapiu ir neskaitomi |
+| [Teisės aktų registras: atvirieji duomenys](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | kasdien | 2026-12-05 08:08 UTC | pakeitimų nėra | stebimas: skaitoma per ES adresą: data.gov.lt pagal geografinę taisyklę atmeta paties stebėtojo adresą. www.e-tar.lt ir e-seimas.lrs.lt į automatines užklausas atsako Cloudflare patikros puslapiu ir neskaitomi |
 | [Seimas: Lietuvos Respublikos Konstitucija (lrs.lt)](https://www.lrs.lt/home/Konstitucija/Konstitucija.htm) | `konstitucija/` | kasdien | 2026-12-05 05:14 UTC | pakeitimų nėra | stebimas: antra Konstitucijos patikra: parlamento kopija, tik dabartinis tekstas; robots.txt prašo 20 s tarp užklausų |
 | [ES leidinių biuras (Lietuvos priemonės ES direktyvoms perkelti)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | kasdien | 2026-12-05 05:19 UTC | rasta pakeitimų | stebimas: tik priemonių įrašai; jų tekstai yra Teisės aktų registre |
 | [ES leidinių biuras: Lietuvos praneštieji įstatymai (pakeitimo įstatymai, suvestinės redakcijos)](https://publications.europa.eu/webapi/rdf/sparql) | `kodeksai/`, `istatymai/`, `kiti-aktai/` | kasdien | 2026-12-05 05:19 UTC | rasta pakeitimų | stebimas: antra patikra greta Registro: lyginami tik aktai, kuriuos nurodo pranešimai (ES direktyvas perkeliantys įstatymai), ir jie dar kartą neskaičiuojami aktualumo sumose |
@@ -22,6 +22,7 @@ Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/
 
 | Pradžia (UTC) | Šaltinis | Perskaityta | Pridėta | Pakeista | Panaikinta | Neskelbta čia (be priežasties) | Rezultatas | Įrašai (commit) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-05 08:02](checks/2026-12.md#lt-tar-20261205t080207z) | tar | 53 | 0 | 0 | 0 | 15 (0) | pakeitimų nėra `audit-disagrees` | — |
 | [2026-12-05 05:19](checks/2026-12.md#lt-kt-nutarimai-20261205t051953z) | kt-nutarimai | 135 | 1 | 0 | 0 | 81 (0) | rasta pakeitimų `verify-differ` | [1](https://github.com/lexifina/lithuania-law/compare/b98368805c9f...3f1ef53a1959) |
 | [2026-12-05 05:19](checks/2026-12.md#lt-eu-nim-laws-20261205t051948z) | eu-nim-laws | 2 | 0 | 4 | 0 | 5 (0) | rasta pakeitimų `publish-lag` | — |
 | [2026-12-05 05:14](checks/2026-12.md#lt-eu-nim-20261205t051418z) | eu-nim | 19 | 7 | 0 | 0 | 3 (0) | rasta pakeitimų | [7](https://github.com/lexifina/lithuania-law/compare/ca514d927f61...b98368805c9f) |
