@@ -20,9 +20,10 @@ Kaip global-law matuoja kiekvienos šalies aktualumą: [global-law FRESHNESS.md]
 
 ### ES leidinių biuras (Lietuvos priemonės ES direktyvoms perkelti) · `lithuania/national/acts`
 
-- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-05 05:19 UTC**.
+- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-06 09:03 UTC**.
 - Čia esančių aktų: 10 110; aktualių šaltinyje: 10 109; šaltinyje pakeistų po čia esančios redakcijos: 0; šaltinyje nebėra: 1.
-- Neskelbta čia: 3 (yra čia, šaltinyje nebėra: 1, ?: 2); be priežasties: 2.
+- Šio skaitymo metu su šaltiniu palyginta: 10 109 iš 10 110 čia esančių aktų; kiti skaitomi paeiliui ir iki tol laikomi aktualiais.
+- Neskelbta čia: 3 (yra čia, šaltinyje nebėra: 1, sulaikyta patikros: 2); be priežasties: 0.
 
 ### ES leidinių biuras: Lietuvos praneštieji įstatymai (pakeitimo įstatymai, suvestinės redakcijos) · `lithuania/national/acts`
 

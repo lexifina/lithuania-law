@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:18:37Z",
+ "generated": "2026-12-06T09:03:11Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 1,
@@ -61,9 +61,49 @@
    }
   },
   "eu-nim|lithuania/national/acts": {
-   "attempt": 1,
-   "audit": null,
+   "attempt": 2,
+   "audit": {
+    "match_neither": 0,
+    "match_new": 5,
+    "match_old": 0,
+    "method": "each record published this check, then a seeded sample of held ones (5 a day, 20 on a mass change), read again from the Cellar's own notice of the measure (publications.europa.eu/resource/cellar/<id>, XML object notice; check, update and verify read the SPARQL endpoint): its CELEX number, entry-into-force and notification days and the directives it transposes are in the notice",
+    "rows": [
+     {
+      "id": "265680",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/d14b3d0a-513d-487a-b546-da58766ab60d",
+      "verdict": "match_new"
+     },
+     {
+      "id": "160406",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/27186a91-d4b8-47b0-b447-6f57a87fa8f4",
+      "verdict": "match_new"
+     },
+     {
+      "id": "185911",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/505b824b-7e0f-44d4-b7d4-436fc963570b",
+      "verdict": "match_new"
+     },
+     {
+      "id": "202203224",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/786e8aa8-e1a0-11ec-a534-01aa75ed71a1",
+      "verdict": "match_new"
+     },
+     {
+      "id": "157663",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/93ede12e-ee3f-40a0-ba0f-bbb1df8f3e4a",
+      "verdict": "match_new"
+     }
+    ],
+    "sampled": 5,
+    "unread": 0
+   },
    "census": {
+    "checked": 10109,
     "current": 10109,
     "gone": 1,
     "held": 10110,
@@ -74,26 +114,21 @@
     "repo": 10109,
     "source_in_scope": 10111
    },
-   "check_id": "lt-eu-nim-20261206T051056Z",
+   "check_id": "lt-eu-nim-20261206T090206Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
-   "error": "SourceError: HTTP 504 for https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0ASELECT+%3Fs+%28SAMPLE%28%3Fcelex0%29+AS+%3Fcelex%29+%28SAMPLE%28%3Ftitle0%29+AS+%3Ftitle%29+%28SAMPLE%28%3Fojdate0%29+AS+%3Fojdate%29%0A+%28S",
-   "finished": "2026-12-06T05:15:05Z",
-   "flags": [
-    {
-     "detail": "2 items at the source are not here with no reason",
-     "flag": "unexplained-gap"
-    }
-   ],
+   "error": null,
+   "finished": "2026-12-06T09:03:10Z",
+   "flags": [],
    "gap": 3,
    "note": "records here as of 2026-12-05 (the EU's record of each measure; its text is in the Register of Legal Acts)",
-   "outcome": "source-error",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 8,
+   "requests": 17,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -103,9 +138,22 @@
    },
    "snapshot": "2026-12-04",
    "source": "eu-nim",
-   "started": "2026-12-06T05:10:56Z",
-   "unexplained": 2,
-   "verify": null
+   "started": "2026-12-06T09:02:06Z",
+   "unexplained": 0,
+   "update": {
+    "corrections": 0,
+    "held_by_runner": 2,
+    "new": 0
+   },
+   "verify": {
+    "cycle_days": 1,
+    "examples": [],
+    "method": "every measure record at the tip (eu-nim/) against the record the repository's runner (lt-eu-nim-runner build()) writes from the listing read this check (its own SPARQL query, keyset pages), as of the record's own day (retrieved), byte for byte",
+    "ok": true,
+    "records_held": 10110,
+    "versions_checked": 10109,
+    "versions_differ": 0
+   }
   },
   "kt-nutarimai|lithuania/national/acts": {
    "attempt": 1,
