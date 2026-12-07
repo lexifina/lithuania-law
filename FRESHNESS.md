@@ -10,31 +10,28 @@ Kaip global-law matuoja kiekvienos šalies aktualumą: [global-law FRESHNESS.md]
 
 - Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-06 05:10 UTC**.
 - Čia esančių aktų: 933; aktualių šaltinyje: 923; šaltinyje pakeistų po čia esančios redakcijos: 10; šaltinyje nebėra: 0.
-- Šio skaitymo metu su šaltiniu palyginta: 133 iš 933 čia esančių aktų; kiti skaitomi paeiliui ir iki tol laikomi aktualiais.
 - Neskelbta čia: 15 (sulaikyta patikros: 10, įsigalios vėliau: 5); be priežasties: 0.
 
 ### Seimas: Lietuvos Respublikos Konstitucija (lrs.lt) · `lithuania/national/acts`
 
-- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-06 05:10 UTC**.
+- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-07 05:15 UTC**.
 - Neskelbta čia: 0 (—); be priežasties: 0.
 
 ### ES leidinių biuras (Lietuvos priemonės ES direktyvoms perkelti) · `lithuania/national/acts`
 
 - Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-06 09:03 UTC**.
-- Čia esančių aktų: 10 110; aktualių šaltinyje: 10 109; šaltinyje pakeistų po čia esančios redakcijos: 0; šaltinyje nebėra: 1.
-- Šio skaitymo metu su šaltiniu palyginta: 10 109 iš 10 110 čia esančių aktų; kiti skaitomi paeiliui ir iki tol laikomi aktualiais.
-- Neskelbta čia: 3 (yra čia, šaltinyje nebėra: 1, sulaikyta patikros: 2); be priežasties: 0.
+- Neskelbta čia: 0 (—); be priežasties: 0.
 
 ### ES leidinių biuras: Lietuvos praneštieji įstatymai (pakeitimo įstatymai, suvestinės redakcijos) · `lithuania/national/acts`
 
 - Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-06 05:15 UTC**.
-- Neskelbta čia: 5 (šaltinyje pakeistas po čia esančios redakcijos: 5); be priežasties: 0.
+- Neskelbta čia: 0 (—); be priežasties: 0.
 
 ### Konkurencijos taryba: nutarimai (kt.gov.lt) · `lithuania/national/acts`
 
-- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-06 05:18 UTC**.
+- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-07 05:21 UTC**.
 - Čia esančių aktų: 1 989; aktualių šaltinyje: 1 989; šaltinyje pakeistų po čia esančios redakcijos: 0; šaltinyje nebėra: 0.
-- Šio skaitymo metu su šaltiniu palyginta: 1 476 iš 1 989 čia esančių aktų; kiti skaitomi paeiliui ir iki tol laikomi aktualiais.
-- Neskelbta čia: 87 (sulaikyta patikros: 87); be priežasties: 0.
+- Šio skaitymo metu su šaltiniu palyginta: 1 576 iš 1 989 čia esančių aktų; kiti skaitomi paeiliui ir iki tol laikomi aktualiais.
+- Neskelbta čia: 92 (sulaikyta patikros: 92); be priežasties: 0.
 
 Išsamiau: [monitoring/](monitoring/README.md). Programoms: [data/checks/latest.json](data/checks/latest.json).
