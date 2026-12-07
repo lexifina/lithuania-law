@@ -1,25 +1,45 @@
 {
- "generated": "2026-12-07T05:21:07Z",
+ "generated": "2026-12-07T08:11:47Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
-   "attempt": 1,
+   "attempt": 2,
    "audit": null,
-   "census": {},
-   "check_id": "lt-eu-nim-laws-20261207T051710Z",
+   "census": {
+    "acts_here": 932,
+    "behind": 5,
+    "compared": 285,
+    "current": null,
+    "gone": null,
+    "held": null,
+    "newest_at_source": "XV-1244",
+    "newest_in_repo": "XV-1292",
+    "not_behind": 927,
+    "notified_laws_read": 4158,
+    "pending": null,
+    "repo": 285,
+    "repo_read": "2026-12-02",
+    "source_in_scope": 387
+   },
+   "check_id": "lt-eu-nim-laws-20261207T081143Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
-   "error": "SourceError: HTTP 504 for https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+cmr%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%2Fcmr%23%3E%0ASELECT+%3Fw+%3Fid+%3Fnotified+%3Fmodified+%3Fforce+%3Fdoc",
-   "finished": "2026-12-07T05:18:26Z",
-   "flags": [],
-   "gap": 0,
-   "note": null,
-   "outcome": "source-error",
+   "error": null,
+   "finished": "2026-12-07T08:11:47Z",
+   "flags": [
+    {
+     "detail": "4 items new or changed at the source over 7 days ago are not here yet",
+     "flag": "publish-lag"
+    }
+   ],
+   "gap": 5,
+   "note": "a second check beside the Register: 932 laws, codes and other acts held here (925 matched to their number); the notifications name 285 of them, which were compared: 5 behind a notified change, 280 not; 4158 notified laws and codes read: amending laws, consolidated texts and the laws themselves; 100 other laws the notifications name are not held here; the notifications do not say whether a law is still in force (README: 899 of the 922 acts in force are held), so they are not counted as gaps; 7 changes notified for acts held here come into force later; the newest version held here is from 2026-12-02, taken as the day this repository last read its sources",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 4,
+   "requests": 1,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -27,31 +47,88 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": null,
+   "snapshot": "2026-12-02",
    "source": "eu-nim-laws",
-   "started": "2026-12-07T05:17:10Z",
+   "started": "2026-12-07T08:11:43Z",
    "unexplained": 0,
-   "verify": null
+   "verify": {
+    "cycle_days": 7,
+    "examples": [],
+    "method": "the acts the notifications name (compared above with the notified changes), as the Register's check (source tar) verifies their text: the Register's own edition of the version held, read through the repository's builder, letters and digits, every act within 7 days; an act it found unlike the Register counts here until its correction is published",
+    "ok": true,
+    "versions_checked": 285,
+    "versions_differ": 0
+   }
   },
   "eu-nim|lithuania/national/acts": {
-   "attempt": 1,
-   "audit": null,
-   "census": {},
-   "check_id": "lt-eu-nim-20261207T051554Z",
+   "attempt": 2,
+   "audit": {
+    "match_neither": 0,
+    "match_new": 5,
+    "match_old": 0,
+    "method": "each record published this check, then a seeded sample of held ones (5 a day, 20 on a mass change), read again from the Cellar's own notice of the measure (publications.europa.eu/resource/cellar/<id>, XML object notice; check, update and verify read the SPARQL endpoint): its CELEX number, entry-into-force and notification days and the directives it transposes are in the notice",
+    "rows": [
+     {
+      "id": "243726",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/c594b824-ce67-11e6-ad7c-01aa75ed71a1",
+      "verdict": "match_new"
+     },
+     {
+      "id": "277668",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/b3776d81-c267-4e15-a560-c0ae65de8e67",
+      "verdict": "match_new"
+     },
+     {
+      "id": "202108853",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/270f5e04-ac12-11ec-83e1-01aa75ed71a1",
+      "verdict": "match_new"
+     },
+     {
+      "id": "199099",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/f0df2824-c43a-4cfb-87ab-bf341095145b",
+      "verdict": "match_new"
+     },
+     {
+      "id": "201879",
+      "published": false,
+      "read": "http://publications.europa.eu/resource/cellar/49efcf5e-f6e2-4ee7-97a3-47d2e340324c",
+      "verdict": "match_new"
+     }
+    ],
+    "sampled": 5,
+    "unread": 0
+   },
+   "census": {
+    "checked": 10109,
+    "current": 10109,
+    "gone": 1,
+    "held": 10110,
+    "newest_at_source": "202609154",
+    "newest_in_repo": "202609154",
+    "pending": 0,
+    "records_as_of": "2026-12-05",
+    "repo": 10109,
+    "source_in_scope": 10111
+   },
+   "check_id": "lt-eu-nim-20261207T081038Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
-   "error": "SourceError: HTTP 504 for https://publications.europa.eu/webapi/rdf/sparql?query=PREFIX+cdm%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%0APREFIX+cmr%3A+%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%2Fcmr%23%3E%0ASELECT+%3Fw+%3Fid+%3Fnotified+%3Fmodified+%3Fforce+%3Fdoc",
-   "finished": "2026-12-07T05:17:10Z",
+   "error": null,
+   "finished": "2026-12-07T08:11:43Z",
    "flags": [],
-   "gap": 0,
-   "note": null,
-   "outcome": "source-error",
+   "gap": 3,
+   "note": "records here as of 2026-12-05 (the EU's record of each measure; its text is in the Register of Legal Acts)",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 4,
+   "requests": 17,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -59,11 +136,24 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": null,
+   "snapshot": "2026-12-04",
    "source": "eu-nim",
-   "started": "2026-12-07T05:15:54Z",
+   "started": "2026-12-07T08:10:38Z",
    "unexplained": 0,
-   "verify": null
+   "update": {
+    "corrections": 0,
+    "held_by_runner": 2,
+    "new": 0
+   },
+   "verify": {
+    "cycle_days": 1,
+    "examples": [],
+    "method": "every measure record at the tip (eu-nim/) against the record the repository's runner (lt-eu-nim-runner build()) writes from the listing read this check (its own SPARQL query, keyset pages), as of the record's own day (retrieved), byte for byte",
+    "ok": true,
+    "records_held": 10110,
+    "versions_checked": 10109,
+    "versions_differ": 0
+   }
   },
   "kt-nutarimai|lithuania/national/acts": {
    "attempt": 1,
@@ -223,7 +313,7 @@
    }
   },
   "tar|lithuania/national/acts": {
-   "attempt": 1,
+   "attempt": 2,
    "audit": null,
    "census": {
     "current": 923,
@@ -239,11 +329,11 @@
     "repo_read": "2026-12-02",
     "source_in_scope": 931
    },
-   "check_id": "lt-tar-20261207T050214Z",
+   "check_id": "lt-tar-20261207T080205Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(suvestines_id,tekstas_lt,galioja_iki)&(suvestines_id=\"XFrzZxIUMI\"|suvestines_id=\"aezMXAAFKR\"|suvestines_id=\"SazdmqtpsQ\"|suvestines_id=\"WSZoadlrmE\"|suvestines_id=\"OVizAuZJGR\"): curl 28: curl: (28) Operation timed out",
-   "finished": "2026-12-07T05:15:52Z",
+   "finished": "2026-12-07T08:10:38Z",
    "flags": [],
    "gap": 15,
    "note": "the Register lists 15307 laws, codes and constitutional acts (12557 not repealed); 933 acts held here, 933 found in it (905 by the id their commits name, 26 by their number, 2 by title); their 10673 consolidated editions read; 173 editions of acts held here come into force later; scope: the repository builder's universe (laws, codes and constitutional laws in force, amending, ratifying, commencement and extending laws left out): 930 at the Register, and the Constitution; not held: 0 (0 published after the newest version here, 0 older: both pending-publish, 5 in force later); not counted as gaps: 11619 amending, repealing or commencement laws (their changes belong to the acts they amend), 0 laws on treaties, 2 acts of international bodies, 0 other acts outside the builder's universe, 2748 acts no longer in force; the Register's data of 2026-12-05 (list), 2026-11-19 (editions); the newest version held here is from 2026-12-02, taken as the day this repository last read its sources",
@@ -253,7 +343,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 50,
+   "requests": 26,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -263,7 +353,7 @@
    },
    "snapshot": "2026-12-05",
    "source": "tar",
-   "started": "2026-12-07T05:02:14Z",
+   "started": "2026-12-07T08:02:05Z",
    "unexplained": 0,
    "update": {
     "acts_added": 0,

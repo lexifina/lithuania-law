@@ -32,18 +32,16 @@
   {
    "source": "eu-nim",
    "name": "EU Publications Office (Lithuania's measures transposing EU directives)",
-   "state": "unavailable",
-   "last_successful_check": "2026-12-06",
-   "last_successful_contact": "2026-12-06",
-   "unavailable_since": "2026-12-07"
+   "state": "available",
+   "last_successful_check": "2026-12-07",
+   "last_successful_contact": "2026-12-07"
   },
   {
    "source": "eu-nim-laws",
    "name": "EU Publications Office: the laws Lithuania notified (amending laws, consolidated texts)",
-   "state": "unavailable",
-   "last_successful_check": "2026-12-06",
-   "last_successful_contact": "2026-12-06",
-   "unavailable_since": "2026-12-07"
+   "state": "available",
+   "last_successful_check": "2026-12-07",
+   "last_successful_contact": "2026-12-07"
   },
   {
    "source": "kt-nutarimai",
