@@ -6,7 +6,7 @@
 
 Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Šis puslapis – tas pats, tik apie šalį: Lietuva. Kiekvienas kartas, kai skaitomas oficialus šaltinis, kada tai įvyko ir kas paaiškėjo (pridėti, pakeisti ir panaikinti aktai). Mašininio skaitymo forma – [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), `git log` – kaip `Kind: check` įrašai (commit), o pagal mėnesius – aplanke [checks/](checks/).
 
-**Paskutinė patikra:** 2026-12-07 08:11 UTC, ES leidinių biuras: Lietuvos praneštieji įstatymai (pakeitimo įstatymai, suvestinės redakcijos): perskaityta adresų: 1; pridėta 0, pakeista 0, panaikinta 0; pakeitimų nėra; neskelbta čia: 5, iš jų be priežasties: 0. Žymos: `publish-lag`.
+**Paskutinė patikra:** 2026-12-07 15:10 UTC, Teisės aktų registras: atvirieji duomenys: perskaityta adresų: 26; pridėta 0, pakeista 0, panaikinta 0; šaltinis neatsakė; neskelbta čia: 15, iš jų be priežasties: 0.
 
 ## Šaltiniai
 
@@ -22,6 +22,12 @@ Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/
 
 | Pradžia (UTC) | Šaltinis | Perskaityta | Pridėta | Pakeista | Panaikinta | Neskelbta čia (be priežasties) | Rezultatas | Įrašai (commit) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-07 15:02](checks/2026-12.md#lt-tar-20261207t150224z) | tar | 26 | 0 | 0 | 0 | 15 (0) | šaltinis neatsakė | — |
+| [2026-12-07 14:02](checks/2026-12.md#lt-tar-20261207t140211z) | tar | 5 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-07 12:13](checks/2026-12.md#lt-tar-20261207t121311z) | tar | 26 | 0 | 0 | 0 | 15 (0) | šaltinis neatsakė | — |
+| [2026-12-07 11:02](checks/2026-12.md#lt-tar-20261207t110223z) | tar | 26 | 0 | 0 | 0 | 15 (0) | šaltinis neatsakė | — |
+| [2026-12-07 10:19](checks/2026-12.md#lt-tar-20261207t101902z) | tar | 26 | 0 | 0 | 0 | 15 (0) | šaltinis neatsakė | — |
+| [2026-12-07 09:02](checks/2026-12.md#lt-tar-20261207t090207z) | tar | 26 | 0 | 0 | 0 | 15 (0) | šaltinis neatsakė | — |
 | [2026-12-07 08:11](checks/2026-12.md#lt-eu-nim-laws-20261207t081143z) | eu-nim-laws | 1 | 0 | 0 | 0 | 5 (0) | pakeitimų nėra `publish-lag` | — |
 | [2026-12-07 08:10](checks/2026-12.md#lt-eu-nim-20261207t081038z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | pakeitimų nėra | — |
 | [2026-12-07 08:02](checks/2026-12.md#lt-tar-20261207t080205z) | tar | 26 | 0 | 0 | 0 | 15 (0) | šaltinis neatsakė | — |

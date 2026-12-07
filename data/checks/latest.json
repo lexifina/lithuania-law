@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:11:47Z",
+ "generated": "2026-12-07T15:11:17Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 2,
@@ -313,7 +313,7 @@
    }
   },
   "tar|lithuania/national/acts": {
-   "attempt": 2,
+   "attempt": 8,
    "audit": null,
    "census": {
     "current": 923,
@@ -329,11 +329,11 @@
     "repo_read": "2026-12-02",
     "source_in_scope": 931
    },
-   "check_id": "lt-tar-20261207T080205Z",
+   "check_id": "lt-tar-20261207T150224Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(suvestines_id,tekstas_lt,galioja_iki)&(suvestines_id=\"XFrzZxIUMI\"|suvestines_id=\"aezMXAAFKR\"|suvestines_id=\"SazdmqtpsQ\"|suvestines_id=\"WSZoadlrmE\"|suvestines_id=\"OVizAuZJGR\"): curl 28: curl: (28) Operation timed out",
-   "finished": "2026-12-07T08:10:38Z",
+   "finished": "2026-12-07T15:10:58Z",
    "flags": [],
    "gap": 15,
    "note": "the Register lists 15307 laws, codes and constitutional acts (12557 not repealed); 933 acts held here, 933 found in it (905 by the id their commits name, 26 by their number, 2 by title); their 10673 consolidated editions read; 173 editions of acts held here come into force later; scope: the repository builder's universe (laws, codes and constitutional laws in force, amending, ratifying, commencement and extending laws left out): 930 at the Register, and the Constitution; not held: 0 (0 published after the newest version here, 0 older: both pending-publish, 5 in force later); not counted as gaps: 11619 amending, repealing or commencement laws (their changes belong to the acts they amend), 0 laws on treaties, 2 acts of international bodies, 0 other acts outside the builder's universe, 2748 acts no longer in force; the Register's data of 2026-12-05 (list), 2026-11-19 (editions); the newest version held here is from 2026-12-02, taken as the day this repository last read its sources",
@@ -353,7 +353,7 @@
    },
    "snapshot": "2026-12-05",
    "source": "tar",
-   "started": "2026-12-07T08:02:05Z",
+   "started": "2026-12-07T15:02:24Z",
    "unexplained": 0,
    "update": {
     "acts_added": 0,
