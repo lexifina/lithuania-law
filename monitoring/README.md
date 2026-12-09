@@ -6,22 +6,30 @@
 
 Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Šis puslapis – tas pats, tik apie šalį: Lietuva. Kiekvienas kartas, kai skaitomas oficialus šaltinis, kada tai įvyko ir kas paaiškėjo (pridėti, pakeisti ir panaikinti aktai). Mašininio skaitymo forma – [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), `git log` – kaip `Kind: check` įrašai (commit), o pagal mėnesius – aplanke [checks/](checks/).
 
-**Paskutinė patikra:** 2026-12-08 05:18 UTC, Konkurencijos taryba: nutarimai (kt.gov.lt): perskaityta adresų: 165; pridėta 0, pakeista 0, panaikinta 0; rasta pakeitimų; neskelbta čia: 94, iš jų be priežasties: 0.
+**Paskutinė patikra:** 2026-12-09 15:08 UTC, Konkurencijos taryba: nutarimai (kt.gov.lt): perskaityta adresų: 173; pridėta 0, pakeista 0, panaikinta 0; pakeitimų nėra; neskelbta čia: 101, iš jų be priežasties: 0.
 
 ## Šaltiniai
 
 | Šaltinis | Aplankai | Kaip dažnai | Paskutinė sėkminga patikra | Paskutinis rezultatas | Būsena |
 | --- | --- | --- | --- | --- | --- |
-| [Teisės aktų registras: atvirieji duomenys](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | kasdien | 2026-12-06 05:10 UTC | šaltinis neatsakė | stebimas: skaitoma per ES adresą: data.gov.lt pagal geografinę taisyklę atmeta paties stebėtojo adresą. www.e-tar.lt ir e-seimas.lrs.lt į automatines užklausas atsako Cloudflare patikros puslapiu ir neskaitomi |
-| [Seimas: Lietuvos Respublikos Konstitucija (lrs.lt)](https://www.lrs.lt/home/Konstitucija/Konstitucija.htm) | `konstitucija/` | kasdien | 2026-12-08 05:14 UTC | pakeitimų nėra | stebimas: antra Konstitucijos patikra: parlamento kopija, tik dabartinis tekstas; robots.txt prašo 20 s tarp užklausų |
-| [ES leidinių biuras (Lietuvos priemonės ES direktyvoms perkelti)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | kasdien | 2026-12-08 05:15 UTC | pakeitimų nėra | stebimas: tik priemonių įrašai; jų tekstai yra Teisės aktų registre |
-| [ES leidinių biuras: Lietuvos praneštieji įstatymai (pakeitimo įstatymai, suvestinės redakcijos)](https://publications.europa.eu/webapi/rdf/sparql) | `kodeksai/`, `istatymai/`, `kiti-aktai/` | kasdien | 2026-12-08 05:15 UTC | pakeitimų nėra | stebimas: antra patikra greta Registro: lyginami tik aktai, kuriuos nurodo pranešimai (ES direktyvas perkeliantys įstatymai), ir jie dar kartą neskaičiuojami aktualumo sumose |
-| [Konkurencijos taryba: nutarimai (kt.gov.lt)](https://kt.gov.lt/lt/teisine-informacija/nutarimai) | `konkurencijos-taryba/` | kasdien | 2026-12-08 05:18 UTC | rasta pakeitimų | stebimas: sprendimų įrašai (tik metaduomenys); sąrašas neturi srauto ar API, todėl kiekvieni metai perskaitomi maždaug kartą per mėnesį |
+| [Teisės aktų registras: atvirieji duomenys](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | kasdien | 2026-12-09 15:03 UTC | rasta pakeitimų | stebimas: skaitoma per ES adresą: data.gov.lt pagal geografinę taisyklę atmeta paties stebėtojo adresą. www.e-tar.lt ir e-seimas.lrs.lt į automatines užklausas atsako Cloudflare patikros puslapiu ir neskaitomi |
+| [Seimas: Lietuvos Respublikos Konstitucija (lrs.lt)](https://www.lrs.lt/home/Konstitucija/Konstitucija.htm) | `konstitucija/` | kasdien | 2026-12-09 15:03 UTC | pakeitimų nėra | stebimas: antra Konstitucijos patikra: parlamento kopija, tik dabartinis tekstas; robots.txt prašo 20 s tarp užklausų |
+| [ES leidinių biuras (Lietuvos priemonės ES direktyvoms perkelti)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | kasdien | 2026-12-09 15:04 UTC | pakeitimų nėra | stebimas: tik priemonių įrašai; jų tekstai yra Teisės aktų registre |
+| [ES leidinių biuras: Lietuvos praneštieji įstatymai (pakeitimo įstatymai, suvestinės redakcijos)](https://publications.europa.eu/webapi/rdf/sparql) | `kodeksai/`, `istatymai/`, `kiti-aktai/` | kasdien | 2026-12-09 15:04 UTC | pakeitimų nėra | stebimas: antra patikra greta Registro: lyginami tik aktai, kuriuos nurodo pranešimai (ES direktyvas perkeliantys įstatymai), ir jie dar kartą neskaičiuojami aktualumo sumose |
+| [Konkurencijos taryba: nutarimai (kt.gov.lt)](https://kt.gov.lt/lt/teisine-informacija/nutarimai) | `konkurencijos-taryba/` | kasdien | 2026-12-09 15:08 UTC | pakeitimų nėra | stebimas: sprendimų įrašai (tik metaduomenys); sąrašas neturi srauto ar API, todėl kiekvieni metai perskaitomi maždaug kartą per mėnesį |
 
 ## Paskutinės 30 dienų
 
 | Pradžia (UTC) | Šaltinis | Perskaityta | Pridėta | Pakeista | Panaikinta | Neskelbta čia (be priežasties) | Rezultatas | Įrašai (commit) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-09 15:04](checks/2026-12.md#lt-kt-nutarimai-20261209t150439z) | kt-nutarimai | 173 | 0 | 0 | 0 | 101 (0) | pakeitimų nėra | — |
+| [2026-12-09 15:04](checks/2026-12.md#lt-eu-nim-laws-20261209t150436z) | eu-nim-laws | 1 | 0 | 0 | 0 | 5 (0) | pakeitimų nėra `publish-lag` | — |
+| [2026-12-09 15:03](checks/2026-12.md#lt-eu-nim-20261209t150328z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | pakeitimų nėra | — |
+| [2026-12-09 15:03](checks/2026-12.md#lt-lrs-konstitucija-20261209t150326z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | pakeitimų nėra | — |
+| [2026-12-09 14:58](checks/2026-12.md#lt-tar-20261209t145812z) | tar | 57 | 0 | 0 | 0 | 15 (0) | rasta pakeitimų `source-lag` `audit-disagrees` | [2](https://github.com/lexifina/lithuania-law/compare/9ae813aa51db...cb5ce772d9f6) |
+| [2026-12-08 16:02](checks/2026-12.md#lt-tar-20261208t160205z) | tar | 0 | 0 | 0 | 0 | 0 (0) | patikra nepavyko | — |
+| [2026-12-08 09:08](checks/2026-12.md#lt-tar-20261208t090801z) | tar | 0 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-08 08:02](checks/2026-12.md#lt-tar-20261208t080207z) | tar | 26 | 0 | 0 | 0 | 15 (0) | šaltinis neatsakė `source-lag` | — |
 | [2026-12-08 05:15](checks/2026-12.md#lt-kt-nutarimai-20261208t051559z) | kt-nutarimai | 165 | 0 | 0 | 0 | 94 (0) | rasta pakeitimų | [1](https://github.com/lexifina/lithuania-law/compare/3df7c0314a47...df921ce56006) |
 | [2026-12-08 05:15](checks/2026-12.md#lt-eu-nim-laws-20261208t051556z) | eu-nim-laws | 1 | 0 | 0 | 0 | 5 (0) | pakeitimų nėra `publish-lag` | — |
 | [2026-12-08 05:14](checks/2026-12.md#lt-eu-nim-20261208t051404z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | pakeitimų nėra | — |
