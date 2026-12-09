@@ -19,3 +19,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2026-06-19 | 2026-07-30 | Įstatymas Nr. XV-269 / Įstatymas Nr. XV-529 / Įstatymas Nr. XV-667 | [f006e8c6](https://publications.europa.eu/resource/cellar/f006e8c6-6abf-43e6-bc66-c59b1e15d1ae.0001.01/DOC_1) |
 | 2026-07-31 | 2026-09-26 | Įstatymas Nr. XV-779 | [7604be5d](https://publications.europa.eu/resource/cellar/7604be5d-4903-4ea8-ac68-a752c1aca099.0001.01/DOC_1) |
 | 2026-09-27 | 2026-12-08 | Įstatymas Nr. XV-576 / Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22eMNCPopNFw%22) |
+| 2026-12-09 | 2027-10-31 | Įstatymas Nr. XV-1080 / Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.8A39C83848CB%22&suvestines_id=%22yxqSleVfwQ%22) |
