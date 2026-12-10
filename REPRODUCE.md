@@ -95,11 +95,11 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The scripts that read the sources and build this repository were written by an AI model under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote Lexifina's code and chose the sources. No model wrote or altered legal text: every unit is the publisher's text or the amending law's own words, applied by code, and the commit notes for the 2013 notice and the 2014 ruling paraphrase those documents in English (2 notes).
+- An AI model wrote Lexifina's code and chose the sources. No model wrote or altered legal text: every unit is the publisher's text or the amending law's own words, applied by code, and the commit notes for the 2013 notice and the 2014 ruling paraphrase those documents in English (2 notes).
