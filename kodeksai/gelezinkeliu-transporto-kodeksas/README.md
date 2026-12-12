@@ -43,3 +43,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2025-11-01 | 2025-12-12 | Įstatymas Nr. XV-390 / Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22jUbuWkukML%22) |
 | 2025-12-13 | 2025-12-31 | Įstatymas Nr. XV-390 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22xrdaBRvGXh%22) |
 | 2026-01-01 | 2026-12-11 | Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22RHSuRkSMsg%22) |
+| 2026-12-12 | 2026-12-31 | Įstatymas Nr. XV-390 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.6EA8AC8A483B%22&suvestines_id=%22PdEGfWgBhj%22) |
