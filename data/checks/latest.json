@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T05:08:28Z",
+ "generated": "2026-12-13T12:07:09Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 1,
@@ -341,24 +341,101 @@
    }
   },
   "tar|lithuania/national/acts": {
-   "attempt": 1,
-   "audit": null,
-   "census": {},
-   "check_id": "lt-tar-20261213T050210Z",
+   "attempt": 2,
+   "audit": {
+    "match_neither": 4,
+    "match_new": 1,
+    "match_old": 0,
+    "method": "a second record of the Register: each sampled act's own Dokumentas record (tekstas_lt, which the Register keeps at the act's newest consolidated edition; check, update and verify read the editions, Suvestine), read through the builder's parser, against the act's folder at the tip, the act's whole letters and digits; a record of an edition in force later cannot be compared (unread). Sample: the acts this check changed or added, then a seeded sample of held acts (5 a day, 20 on a mass change)",
+    "rows": [
+     {
+      "folder": "istatymai/valstybinio-socialinio-draudimo-fondo-biudzeto-2002-metu-rod-ix-644",
+      "held": "2001-12-30",
+      "id": "IX-644",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.29E8165FC46D%22",
+      "record_edition": null,
+      "verdict": "match_neither",
+      "why": "the act's letters differ from position 0 of 5505: here \"1straipsnisvalstybiniosocialin\", the Register \"lietuvosrespublikosvalstybinio\""
+     },
+     {
+      "folder": "istatymai/finansinio-uztikrinimo-susitarimu-istatymas-ix-2127",
+      "held": "2022-12-01",
+      "id": "IX-2127",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.291FFED8D558%22",
+      "record_edition": null,
+      "verdict": "match_neither",
+      "why": "only at the Register: art-016.md; letters differ: antraste.md; letters differ: art-001.md; letters differ: art-002.md; letters differ: art-003.md; letters differ: art-004.md; letters differ: art-005.m"
+     },
+     {
+      "folder": "istatymai/gyventoju-pensinio-aprupinimo-gerinimo-istatymas-i-422",
+      "held": "1994-05-25",
+      "id": "I-422",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.A216CB73876A%22",
+      "record_edition": "1990-11-08",
+      "verdict": "match_neither",
+      "why": "letters differ: art-006.md; letters differ: art-009.md; letters differ: art-025.md"
+     },
+     {
+      "folder": "istatymai/asmenu-perkelimo-i-lietuvos-respublika-istatymas-xiii-2077",
+      "held": "2022-05-01",
+      "id": "XIII-2077",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22cf5b87f06fca11e9a13eeecaacbc653f%22",
+      "record_edition": null,
+      "verdict": "match_neither",
+      "why": "only at the Register: art-016.md; letters differ: antraste.md; letters differ: art-001.md; letters differ: art-002.md; letters differ: art-003.md; letters differ: art-004.md; letters differ: art-005.m"
+     },
+     {
+      "folder": "istatymai/valstybinio-socialinio-draudimo-fondo-biudzeto-2008-metu-rod-x-1356",
+      "held": "2007-12-15",
+      "id": "X-1356",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.669E163BE34C%22",
+      "record_edition": null,
+      "verdict": "match_new"
+     }
+    ],
+    "sampled": 5,
+    "unread": 0
+   },
+   "census": {
+    "checked": 134,
+    "current": 923,
+    "editions_in_force_later": 171,
+    "editions_read": 10673,
+    "gone": 1,
+    "held": 934,
+    "newest_at_source": "XV-1292",
+    "newest_in_repo": "IX-2152",
+    "out_of_scope": 11637,
+    "pending": 10,
+    "repo": 931,
+    "repo_read": "2026-12-12",
+    "source_in_scope": 931
+   },
+   "check_id": "lt-tar-20261213T120209Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
-   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?select(count())&(rusis=\"%C4%AEstatymas\"|rusis=\"Kodeksas\"|rusis=\"Konstitucija\"|rusis=\"Konstitucinis%20%C4%AFstatymas\"|rusis=\"Konstitucinis%20aktas\"): curl 97: curl: (97) Failed to receive SOCKS response, proxy closed conne",
-   "finished": "2026-12-13T05:02:51Z",
-   "flags": [],
-   "gap": 0,
-   "note": null,
-   "outcome": "source-error",
+   "error": null,
+   "finished": "2026-12-13T12:07:07Z",
+   "flags": [
+    {
+     "detail": "4 of 5 read again by a second route disagree",
+     "flag": "audit-disagrees"
+    }
+   ],
+   "gap": 16,
+   "note": "the Register lists 15323 laws, codes and constitutional acts (12573 not repealed); 934 acts held here, 933 found in it (906 by the id their commits name, 25 by their number, 2 by title); their 10673 consolidated editions read; 171 editions of acts held here come into force later; scope: the repository builder's universe (laws, codes and constitutional laws in force, amending, ratifying, commencement and extending laws left out): 930 at the Register, and the Constitution; not held: 0 (0 published after the newest version here, 0 older: both pending-publish, 5 in force later); not counted as gaps: 11635 amending, repealing or commencement laws (their changes belong to the acts they amend), 0 laws on treaties, 2 acts of international bodies, 0 other acts outside the builder's universe, 2748 acts no longer in force; the Register's data of 2026-12-12 (list), 2026-11-19 (editions); the newest version held here is from 2026-12-12, taken as the day this repository last read its sources",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 4,
+   "requests": 59,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -366,11 +443,33 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": null,
+   "snapshot": "2026-12-12",
    "source": "tar",
-   "started": "2026-12-13T05:02:10Z",
+   "started": "2026-12-13T12:02:09Z",
    "unexplained": 0,
-   "verify": null
+   "update": {
+    "acts_added": 0,
+    "acts_changed": 0,
+    "commits": 0,
+    "corrections": 0,
+    "editions": 0,
+    "held": 18,
+    "left_for_next_check": 0,
+    "no_change": 0
+   },
+   "verify": {
+    "acts_held": 932,
+    "cycle_days": 7,
+    "examples": [],
+    "files_checked": 7403,
+    "method": "a rotating sweep, a seventh of the held acts a check (and every act this check wrote): the Register's own text of the version held (its consolidated edition of the newest In-force day here, Suvestine.tekstas_lt; a text held as adopted: Dokumentas.tekstas_lt), read through the repository's builder (lt-unified-runner's paragraphs, cel.parse_edition), against the act's folder at the tip: case-folded letters and digits file by file (a text as adopted, which the copy's HTML conversion split otherwise: the act's whole text); differences are corrected by the next update()",
+    "no_text_at_source": 0,
+    "ok": true,
+    "swept": 134,
+    "unread": 0,
+    "versions_checked": 134,
+    "versions_differ": 0
+   }
   }
  },
  "schema": "lexifina-check/1"
