@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T05:16:20Z",
+ "generated": "2026-12-14T15:10:52Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 1,
@@ -341,7 +341,7 @@
    }
   },
   "tar|lithuania/national/acts": {
-   "attempt": 1,
+   "attempt": 9,
    "audit": null,
    "census": {
     "current": 923,
@@ -357,11 +357,11 @@
     "repo_read": "2026-12-12",
     "source_in_scope": 931
    },
-   "check_id": "lt-tar-20261214T050208Z",
+   "check_id": "lt-tar-20261214T150204Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
-   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(suvestines_id,tekstas_lt,galioja_iki)&(suvestines_id=\"crPkHEAaDR\"|suvestines_id=\"TAIS_33177\"|suvestines_id=\"MbIKejXgae\"): curl 28: curl: (28) Operation timed out after 90004 milliseconds with 0 bytes received\r\n",
-   "finished": "2026-12-14T05:10:34Z",
+   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(suvestines_id,tekstas_lt,galioja_iki)&(suvestines_id=\"KjdQsbGVCe\"|suvestines_id=\"LXNhzYwUje\"|suvestines_id=\"TAIS_32074\"|suvestines_id=\"TAIS_429886\"|suvestines_id=\"caMfgkVdrD\"): curl 28: curl: (28) Operation timed ou",
+   "finished": "2026-12-14T15:10:51Z",
    "flags": [],
    "gap": 16,
    "note": "the Register lists 15323 laws, codes and constitutional acts (12573 not repealed); 934 acts held here, 933 found in it (906 by the id their commits name, 25 by their number, 2 by title); their 10673 consolidated editions read; 171 editions of acts held here come into force later; scope: the repository builder's universe (laws, codes and constitutional laws in force, amending, ratifying, commencement and extending laws left out): 930 at the Register, and the Constitution; not held: 0 (0 published after the newest version here, 0 older: both pending-publish, 5 in force later); not counted as gaps: 11635 amending, repealing or commencement laws (their changes belong to the acts they amend), 0 laws on treaties, 2 acts of international bodies, 0 other acts outside the builder's universe, 2748 acts no longer in force; the Register's data of 2026-12-12 (list), 2026-11-19 (editions); the newest version held here is from 2026-12-12, taken as the day this repository last read its sources",
@@ -371,7 +371,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 25,
+   "requests": 29,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -381,8 +381,18 @@
    },
    "snapshot": "2026-12-12",
    "source": "tar",
-   "started": "2026-12-14T05:02:08Z",
+   "started": "2026-12-14T15:02:04Z",
    "unexplained": 0,
+   "update": {
+    "acts_added": 0,
+    "acts_changed": 0,
+    "commits": 0,
+    "corrections": 0,
+    "editions": 0,
+    "held": 18,
+    "left_for_next_check": 0,
+    "no_change": 0
+   },
    "verify": null
   }
  },

@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Lithuania only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-14 05:16 UTC, Competition Council: resolutions (kt.gov.lt): 195 addresses read; 0 added, 0 changed, 0 removed; no change; 117 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-14 15:10 UTC, Register of Legal Acts (Teisės aktų registras): open data: 29 addresses read; 0 added, 0 changed, 0 removed; the source did not answer; 16 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -22,6 +22,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-14 15:02](checks/2026-12.md#lt-tar-20261214t150204z) | tar | 29 | 0 | 0 | 0 | 16 (0) | the source did not answer | — |
+| [2026-12-14 14:02](checks/2026-12.md#lt-tar-20261214t140204z) | tar | 26 | 0 | 0 | 0 | 16 (0) | the source did not answer | — |
+| [2026-12-14 13:02](checks/2026-12.md#lt-tar-20261214t130209z) | tar | 28 | 0 | 0 | 0 | 16 (0) | the source did not answer | — |
+| [2026-12-14 12:02](checks/2026-12.md#lt-tar-20261214t120204z) | tar | 26 | 0 | 0 | 0 | 16 (0) | the source did not answer | — |
+| [2026-12-14 11:02](checks/2026-12.md#lt-tar-20261214t110205z) | tar | 26 | 0 | 0 | 0 | 16 (0) | the source did not answer | — |
+| [2026-12-14 10:31](checks/2026-12.md#lt-tar-20261214t103149z) | tar | 26 | 0 | 0 | 0 | 16 (0) | the source did not answer | — |
+| [2026-12-14 09:02](checks/2026-12.md#lt-tar-20261214t090204z) | tar | 26 | 0 | 0 | 0 | 16 (0) | the source did not answer | — |
+| [2026-12-14 08:02](checks/2026-12.md#lt-tar-20261214t080205z) | tar | 40 | 0 | 0 | 0 | 16 (0) | the source did not answer | — |
 | [2026-12-14 05:13](checks/2026-12.md#lt-kt-nutarimai-20261214t051301z) | kt-nutarimai | 195 | 0 | 0 | 0 | 117 (0) | no change `verify-differ` | — |
 | [2026-12-14 05:12](checks/2026-12.md#lt-eu-nim-laws-20261214t051259z) | eu-nim-laws | 1 | 0 | 0 | 0 | 5 (0) | no change `publish-lag` | — |
 | [2026-12-14 05:10](checks/2026-12.md#lt-eu-nim-20261214t051037z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | no change | — |
