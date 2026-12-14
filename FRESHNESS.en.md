@@ -10,30 +10,29 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 - The official source last read and every act held here checked against it: **2026-12-13 12:07 UTC**.
 - Acts held here: 934; current at the source: 923; changed at the source since the version held here: 10; no longer at the source: 1.
-- Compared with the source in this read: 134 of the 934 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 16 (held by a check: 10, held here, no longer at the source: 1, in force later: 5); with no reason: 0.
 
 ### Seimas: the Constitution (lrs.lt) · `lithuania/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-13 05:02 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-14 05:10 UTC**.
 - Not published: 0 (—); with no reason: 0.
 
 ### EU Publications Office (Lithuania's measures transposing EU directives) · `lithuania/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-13 05:05 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-14 05:12 UTC**.
 - Acts held here: 10 110; current at the source: 10 109; changed at the source since the version held here: 0; no longer at the source: 1.
 - Compared with the source in this read: 10 109 of the 10 110 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 3 (held here, no longer at the source: 1, held by a check: 2); with no reason: 0.
 
 ### EU Publications Office: the laws Lithuania notified (amending laws, consolidated texts) · `lithuania/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-13 05:05 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-14 05:13 UTC**.
 - Not published: 5 (changed at the source since the version held here: 5); with no reason: 0.
 
 ### Competition Council: resolutions (kt.gov.lt) · `lithuania/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-13 05:08 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-14 05:16 UTC**.
 - Acts held here: 1 989; current at the source: 1 989; changed at the source since the version held here: 0; no longer at the source: 0.
-- Not published: 112 (held by a check: 112); with no reason: 0.
+- Not published: 117 (held by a check: 117); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
