@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T05:11:39Z",
+ "generated": "2026-12-16T05:15:13Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 1,
@@ -20,11 +20,11 @@
     "repo_read": "2026-12-12",
     "source_in_scope": 387
    },
-   "check_id": "lt-eu-nim-laws-20261215T050818Z",
+   "check_id": "lt-eu-nim-laws-20261216T051152Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": null,
-   "finished": "2026-12-15T05:08:21Z",
+   "finished": "2026-12-16T05:11:55Z",
    "flags": [
     {
      "detail": "5 items new or changed at the source over 7 days ago are not here yet",
@@ -49,7 +49,7 @@
    },
    "snapshot": "2026-12-02",
    "source": "eu-nim-laws",
-   "started": "2026-12-15T05:08:18Z",
+   "started": "2026-12-16T05:11:52Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 7,
@@ -69,33 +69,33 @@
     "method": "each record published this check, then a seeded sample of held ones (5 a day, 20 on a mass change), read again from the Cellar's own notice of the measure (publications.europa.eu/resource/cellar/<id>, XML object notice; check, update and verify read the SPARQL endpoint): its CELEX number, entry-into-force and notification days and the directives it transposes are in the notice",
     "rows": [
      {
-      "id": "202206529",
+      "id": "247369",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/fc8cee7b-4b98-11ed-92ed-01aa75ed71a1",
+      "read": "http://publications.europa.eu/resource/cellar/48ac1ae8-1b33-474e-992b-041a8356d2ac",
       "verdict": "match_new"
      },
      {
-      "id": "202404904",
+      "id": "243527",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/092b8e7d-3deb-4602-97fd-7302f6d02fd8",
+      "read": "http://publications.europa.eu/resource/cellar/6b13a547-a22f-4016-a469-d1d55e6240b1",
       "verdict": "match_new"
      },
      {
-      "id": "157163",
+      "id": "122640",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/17a0a5a4-b9bf-44aa-98b6-c92bc5036cce",
+      "read": "http://publications.europa.eu/resource/cellar/5229a96b-7f86-46b3-9579-3fc1fd914460",
       "verdict": "match_new"
      },
      {
-      "id": "202400466",
+      "id": "139019",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/a91a3086-b73e-4ea1-b132-7445f97672de",
+      "read": "http://publications.europa.eu/resource/cellar/2df8d663-dcd3-4afd-85db-03673a9cdfae",
       "verdict": "match_new"
      },
      {
-      "id": "237291",
+      "id": "282253",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/02886894-6962-4f85-9cd0-6859f62b2eec",
+      "read": "http://publications.europa.eu/resource/cellar/c4270e44-6a90-11ea-b735-01aa75ed71a1",
       "verdict": "match_new"
      }
     ],
@@ -114,11 +114,11 @@
     "repo": 10109,
     "source_in_scope": 10111
    },
-   "check_id": "lt-eu-nim-20261215T050658Z",
+   "check_id": "lt-eu-nim-20261216T051043Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": null,
-   "finished": "2026-12-15T05:08:18Z",
+   "finished": "2026-12-16T05:11:52Z",
    "flags": [],
    "gap": 3,
    "note": "records here as of 2026-12-05 (the EU's record of each measure; its text is in the Register of Legal Acts)",
@@ -138,7 +138,7 @@
    },
    "snapshot": "2026-12-04",
    "source": "eu-nim",
-   "started": "2026-12-15T05:06:58Z",
+   "started": "2026-12-16T05:10:43Z",
    "unexplained": 0,
    "update": {
     "corrections": 0,
@@ -164,33 +164,33 @@
     "method": "each record published this check, then a seeded sample of held ones (5 a day, 20 on a mass change): the resolution's own document at the Council (the record's link, read once) must answer: its PDF, or its page naming the resolution's number (the list, which check, update and verify read, is the first route)",
     "rows": [
      {
-      "id": "20190612-1S-71-2019",
+      "id": "20001123-133",
       "published": false,
-      "read": "https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/3926_a2d60d4c69aba37e6a7e5595992cc475.pdf",
+      "read": "https://kt.gov.lt//kt.gov.lt/lt/dokumentai/del-leidimo-ab-malsena-vykdyti-koncentracija-isigyjant-100-proc-ab-pasvalio-grudai-akciju-paketa",
       "verdict": "unread"
      },
      {
-      "id": "20040401-1S-50",
+      "id": "20131121-1S-164",
       "published": false,
-      "read": "https://kt.gov.lt//kt.gov.lt/lt/dokumentai/del-ab-alita-prasymo-leisti-vykdyti-atskirus-koncentracijos-veiksmus-isigyjant-100-ab-anyksciu-vynas-akciju",
+      "read": "https://kt.gov.lt//kt.gov.lt/lt/dokumentai/del-leidimo-uab-malinvest-vykdyti-koncentracija-isigyjant-iki-50-proc-uzdarosios-akcines-bendroves-amber-pasta-akciju-taip-kartu-su-susijusiu-ukio-subjektu-uab-malsena-plius-igyjant-vienvalde-uzdarosios-akcines-bendroves-amber-pasta-kontrole",
       "verdict": "unread"
      },
      {
-      "id": "20121207-1S-165",
+      "id": "20030522-1S-51",
       "published": false,
-      "read": "https://kt.gov.lt//kt.gov.lt/lt/dokumentai/del-leidimo-vykdyti-koncentracija-dla-international-holding-a-s-isigyjant-60-proc-hankkija-maatalous-oy-akciju",
+      "read": "https://kt.gov.lt//kt.gov.lt/lt/dokumentai/del-lietuvos-nacionalines-vezeju-automobiliais-asociacijos-linava-ir-jos-nariu-veiksmu-atitikimo-lietuvos-respublikos-konkurencijos-statymo-5-straipsnio-1-dalies-1-punkta-tyrimo-nutraukimo",
       "verdict": "unread"
      },
      {
-      "id": "20130628-1S-85",
+      "id": "20080313-1S-28",
       "published": false,
-      "read": "https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/14061_imp_ec94a6fd48b21a1d9330a909755fba36.pdf",
+      "read": "https://kt.gov.lt//kt.gov.lt/lt/dokumentai/del-uab-hronas-uab-megrame-ir-uab-kaunesta-veiksmu-dalyvaujant-viesuju-pirkimu-konkursuose-atitikties-konkurencijos-istatymo-5-straipsnio-reikalavimams-tyrimo-nutraukimo",
       "verdict": "unread"
      },
      {
-      "id": "20141016-1S-165-2014",
+      "id": "20171110-1S-115-2017",
       "published": false,
-      "read": "https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/13695_imp_b4f7e32548d41bde477d9a3a04258ca6.pdf",
+      "read": "https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/3194_d73f68bbbc1eca9a43ffbcdb7e28cf42.pdf",
       "verdict": "unread"
      }
     ],
@@ -205,17 +205,17 @@
     "newest_at_source": "20261203-1S-135-2026",
     "newest_in_repo": "20261203-1S-135-2026",
     "pending": 0,
-    "repo": null,
+    "repo": 1989,
     "source_in_scope": 2112,
-    "year_read": 2000,
+    "year_read": 1999,
     "years_listed": 28,
-    "years_read": 27
+    "years_read": 28
    },
-   "check_id": "lt-kt-nutarimai-20261215T050821Z",
+   "check_id": "lt-kt-nutarimai-20261216T051155Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": null,
-   "finished": "2026-12-15T05:11:38Z",
+   "finished": "2026-12-16T05:15:13Z",
    "flags": [
     {
      "detail": "52 of 1989 texts differ from the source",
@@ -223,7 +223,7 @@
     }
    ],
    "gap": 121,
-   "note": "the list counts 2112 resolutions; this check read its newest 1 page(s) and the 7 page(s) of 2000 (80 entries; 76 held here); years read so far: 27 of 28 (entries of the other years are compared when their year is read); records here taken 2026-12-05; entries are compared by day and number, not by summary or document",
+   "note": "the list counts 2112 resolutions; this check read its newest 1 page(s) and the 1 page(s) of 1999 (8 entries; 8 held here); years read so far: 28 of 28; records here taken 2026-12-05; entries are compared by day and number, not by summary or document",
    "outcome": "no-change",
    "published": {
     "added": [],
@@ -240,7 +240,7 @@
    },
    "snapshot": "2026-12-04",
    "source": "kt-nutarimai",
-   "started": "2026-12-15T05:08:21Z",
+   "started": "2026-12-16T05:11:55Z",
    "unexplained": 0,
    "update": {
     "corrections": 0,
@@ -295,11 +295,11 @@
     "repo": 1,
     "source_in_scope": 1
    },
-   "check_id": "lt-lrs-konstitucija-20261215T050656Z",
+   "check_id": "lt-lrs-konstitucija-20261216T051040Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": null,
-   "finished": "2026-12-15T05:06:58Z",
+   "finished": "2026-12-16T05:10:43Z",
    "flags": [
     {
      "detail": "3 of 171 texts differ from the source",
@@ -324,7 +324,7 @@
    },
    "snapshot": "2022-05-20",
    "source": "lrs-konstitucija",
-   "started": "2026-12-15T05:06:56Z",
+   "started": "2026-12-16T05:10:40Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 1,
@@ -342,65 +342,8 @@
   },
   "tar|lithuania/national/acts": {
    "attempt": 1,
-   "audit": {
-    "match_neither": 2,
-    "match_new": 3,
-    "match_old": 0,
-    "method": "a second record of the Register: each sampled act's own Dokumentas record (tekstas_lt, which the Register keeps at the act's newest consolidated edition; check, update and verify read the editions, Suvestine), read through the builder's parser, against the act's folder at the tip, the act's whole letters and digits; a record of an edition in force later cannot be compared (unread). Sample: the acts this check changed or added, then a seeded sample of held acts (5 a day, 20 on a mass change)",
-    "rows": [
-     {
-      "folder": "istatymai/seimo-laikinosios-komisijos-iskilusiems-viesumon-seimo-nariu-viii-347",
-      "held": "1997-07-11",
-      "id": "VIII-347",
-      "published": false,
-      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.0A8BE60882BA%22",
-      "record_edition": null,
-      "verdict": "match_new"
-     },
-     {
-      "folder": "istatymai/sveikatos-prieziuros-istaigu-istatymas-i-1367",
-      "held": "2026-07-01",
-      "id": "I-1367",
-      "published": false,
-      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.C81BD50A27C6%22",
-      "record_edition": "2026-07-01",
-      "verdict": "match_neither",
-      "why": "only here: art-015-1.md; only here: art-015-2.md; only here: art-015-3.md; only here: art-016.md; only here: art-017.md; only at the Register: art-151.md; only at the Register: art-152.md; only at the"
-     },
-     {
-      "folder": "istatymai/teismo-ekspertizes-istatymas-ix-1161",
-      "held": "2025-01-01",
-      "id": "IX-1161",
-      "published": false,
-      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.286DC4AF9827%22",
-      "record_edition": "2025-01-01",
-      "verdict": "match_new"
-     },
-     {
-      "folder": "kiti-aktai/del-lietuvos-respublikos-prokuraturos-istatymo-igyvendinimo-i-600",
-      "held": "1994-10-19",
-      "id": "I-600",
-      "published": false,
-      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.1DB3BD4F81A5%22",
-      "record_edition": null,
-      "verdict": "match_neither",
-      "why": "the act's letters differ from position 0 of 2360: here \"1straipsnislietuvosrespublikos\", the Register \"lietuvosrespublikosįstatymasdė\""
-     },
-     {
-      "folder": "istatymai/2018-metu-privalomojo-sveikatos-draudimo-fondo-biudzeto-rodi-xiii-873",
-      "held": "2017-12-21",
-      "id": "XIII-873",
-      "published": false,
-      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22c68db830e58f11e7acd7ea182930b17f%22",
-      "record_edition": null,
-      "verdict": "match_new"
-     }
-    ],
-    "sampled": 5,
-    "unread": 0
-   },
+   "audit": null,
    "census": {
-    "checked": 134,
     "current": 923,
     "editions_in_force_later": 171,
     "editions_read": 10673,
@@ -414,26 +357,21 @@
     "repo_read": "2026-12-12",
     "source_in_scope": 931
    },
-   "check_id": "lt-tar-20261215T050208Z",
+   "check_id": "lt-tar-20261216T050209Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
-   "error": null,
-   "finished": "2026-12-15T05:06:56Z",
-   "flags": [
-    {
-     "detail": "2 of 5 read again by a second route disagree",
-     "flag": "audit-disagrees"
-    }
-   ],
+   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(dokumento_id,suvestines_id,galioja_nuo,galioja_iki)&(dokumento_id=\"TAR.CCF424BDFFC5\"|dokumento_id=\"TAR.D5D4E0A60900\"|dokumento_id=\"TAR.7582654EDA31\"|dokumento_id=\"TAR.C77865F0675F\"|dokumento_id=\"TAR.BECF4EA9854A\"|do",
+   "finished": "2026-12-16T05:10:40Z",
+   "flags": [],
    "gap": 16,
    "note": "the Register lists 15323 laws, codes and constitutional acts (12573 not repealed); 934 acts held here, 933 found in it (906 by the id their commits name, 25 by their number, 2 by title); their 10673 consolidated editions read; 171 editions of acts held here come into force later; scope: the repository builder's universe (laws, codes and constitutional laws in force, amending, ratifying, commencement and extending laws left out): 930 at the Register, and the Constitution; not held: 0 (0 published after the newest version here, 0 older: both pending-publish, 5 in force later); not counted as gaps: 11635 amending, repealing or commencement laws (their changes belong to the acts they amend), 0 laws on treaties, 2 acts of international bodies, 0 other acts outside the builder's universe, 2748 acts no longer in force; the Register's data of 2026-12-14 (list), 2026-12-14 (editions); the newest version held here is from 2026-12-12, taken as the day this repository last read its sources",
-   "outcome": "no-change",
+   "outcome": "source-error",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 57,
+   "requests": 26,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -443,7 +381,7 @@
    },
    "snapshot": "2026-12-14",
    "source": "tar",
-   "started": "2026-12-15T05:02:08Z",
+   "started": "2026-12-16T05:02:09Z",
    "unexplained": 0,
    "update": {
     "acts_added": 0,
@@ -455,19 +393,7 @@
     "left_for_next_check": 0,
     "no_change": 0
    },
-   "verify": {
-    "acts_held": 932,
-    "cycle_days": 7,
-    "examples": [],
-    "files_checked": 4268,
-    "method": "a rotating sweep, a seventh of the held acts a check (and every act this check wrote): the Register's own text of the version held (its consolidated edition of the newest In-force day here, Suvestine.tekstas_lt; a text held as adopted: Dokumentas.tekstas_lt), read through the repository's builder (lt-unified-runner's paragraphs, cel.parse_edition), against the act's folder at the tip: case-folded letters and digits file by file (a text as adopted, which the copy's HTML conversion split otherwise: the act's whole text); differences are corrected by the next update()",
-    "no_text_at_source": 0,
-    "ok": true,
-    "swept": 134,
-    "unread": 0,
-    "versions_checked": 134,
-    "versions_differ": 0
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"
