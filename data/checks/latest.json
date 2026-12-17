@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T08:06:34Z",
+ "generated": "2026-12-17T05:15:40Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 1,
@@ -20,11 +20,11 @@
     "repo_read": "2026-12-12",
     "source_in_scope": 387
    },
-   "check_id": "lt-eu-nim-laws-20261216T051152Z",
+   "check_id": "lt-eu-nim-laws-20261217T051157Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": null,
-   "finished": "2026-12-16T05:11:55Z",
+   "finished": "2026-12-17T05:12:00Z",
    "flags": [
     {
      "detail": "5 items new or changed at the source over 7 days ago are not here yet",
@@ -49,7 +49,7 @@
    },
    "snapshot": "2026-12-02",
    "source": "eu-nim-laws",
-   "started": "2026-12-16T05:11:52Z",
+   "started": "2026-12-17T05:11:57Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 7,
@@ -69,33 +69,33 @@
     "method": "each record published this check, then a seeded sample of held ones (5 a day, 20 on a mass change), read again from the Cellar's own notice of the measure (publications.europa.eu/resource/cellar/<id>, XML object notice; check, update and verify read the SPARQL endpoint): its CELEX number, entry-into-force and notification days and the directives it transposes are in the notice",
     "rows": [
      {
-      "id": "247369",
+      "id": "244429",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/48ac1ae8-1b33-474e-992b-041a8356d2ac",
+      "read": "http://publications.europa.eu/resource/cellar/8d82ba01-500e-4a1e-b273-7c2d8848552d",
       "verdict": "match_new"
      },
      {
-      "id": "243527",
+      "id": "259956",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/6b13a547-a22f-4016-a469-d1d55e6240b1",
+      "read": "http://publications.europa.eu/resource/cellar/92bfe937-2325-4c2c-b972-14d446545605",
       "verdict": "match_new"
      },
      {
-      "id": "122640",
+      "id": "224103",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/5229a96b-7f86-46b3-9579-3fc1fd914460",
+      "read": "http://publications.europa.eu/resource/cellar/2668e915-d9e4-4de2-b88d-c130d1e4c4b4",
       "verdict": "match_new"
      },
      {
-      "id": "139019",
+      "id": "188398",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/2df8d663-dcd3-4afd-85db-03673a9cdfae",
+      "read": "http://publications.europa.eu/resource/cellar/3b0d75ad-d43f-49fc-80fb-ee287695321e",
       "verdict": "match_new"
      },
      {
-      "id": "282253",
+      "id": "186396",
       "published": false,
-      "read": "http://publications.europa.eu/resource/cellar/c4270e44-6a90-11ea-b735-01aa75ed71a1",
+      "read": "http://publications.europa.eu/resource/cellar/dc69c14b-a21e-42d7-a64f-62121dc4c915",
       "verdict": "match_new"
      }
     ],
@@ -114,11 +114,11 @@
     "repo": 10109,
     "source_in_scope": 10111
    },
-   "check_id": "lt-eu-nim-20261216T051043Z",
+   "check_id": "lt-eu-nim-20261217T051105Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": null,
-   "finished": "2026-12-16T05:11:52Z",
+   "finished": "2026-12-17T05:11:57Z",
    "flags": [],
    "gap": 3,
    "note": "records here as of 2026-12-05 (the EU's record of each measure; its text is in the Register of Legal Acts)",
@@ -138,7 +138,7 @@
    },
    "snapshot": "2026-12-04",
    "source": "eu-nim",
-   "started": "2026-12-16T05:10:43Z",
+   "started": "2026-12-17T05:11:05Z",
    "unexplained": 0,
    "update": {
     "corrections": 0,
@@ -164,33 +164,33 @@
     "method": "each record published this check, then a seeded sample of held ones (5 a day, 20 on a mass change): the resolution's own document at the Council (the record's link, read once) must answer: its PDF, or its page naming the resolution's number (the list, which check, update and verify read, is the first route)",
     "rows": [
      {
-      "id": "20001123-133",
-      "published": false,
-      "read": "https://kt.gov.lt//kt.gov.lt/lt/dokumentai/del-leidimo-ab-malsena-vykdyti-koncentracija-isigyjant-100-proc-ab-pasvalio-grudai-akciju-paketa",
+      "id": "20260113-3S-3-2026",
+      "published": true,
+      "read": "https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-01/c5142a533524aa146c569f2a664d9f246eae2190e909f8632f13215c27d1d63b.pdf",
       "verdict": "unread"
      },
      {
-      "id": "20131121-1S-164",
-      "published": false,
-      "read": "https://kt.gov.lt//kt.gov.lt/lt/dokumentai/del-leidimo-uab-malinvest-vykdyti-koncentracija-isigyjant-iki-50-proc-uzdarosios-akcines-bendroves-amber-pasta-akciju-taip-kartu-su-susijusiu-ukio-subjektu-uab-malsena-plius-igyjant-vienvalde-uzdarosios-akcines-bendroves-amber-pasta-kontrole",
+      "id": "20260122-1S-4-2026",
+      "published": true,
+      "read": "https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-01/6250167fbc53f0afb0e0d3074d96bb709fbf27bed09dc8dcfd28c3a49e9a082a.pdf",
       "verdict": "unread"
      },
      {
-      "id": "20030522-1S-51",
-      "published": false,
-      "read": "https://kt.gov.lt//kt.gov.lt/lt/dokumentai/del-lietuvos-nacionalines-vezeju-automobiliais-asociacijos-linava-ir-jos-nariu-veiksmu-atitikimo-lietuvos-respublikos-konkurencijos-statymo-5-straipsnio-1-dalies-1-punkta-tyrimo-nutraukimo",
+      "id": "20260203-1S-9-2026",
+      "published": true,
+      "read": "https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-02/6202d2e1de5699972240aad658fc24438d0cc77f99ec22ee7509108a67efc3da.pdf",
       "verdict": "unread"
      },
      {
-      "id": "20080313-1S-28",
-      "published": false,
-      "read": "https://kt.gov.lt//kt.gov.lt/lt/dokumentai/del-uab-hronas-uab-megrame-ir-uab-kaunesta-veiksmu-dalyvaujant-viesuju-pirkimu-konkursuose-atitikties-konkurencijos-istatymo-5-straipsnio-reikalavimams-tyrimo-nutraukimo",
+      "id": "20260210-1S-11-2026",
+      "published": true,
+      "read": "https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-02/a3dfc2d02a6497b836964fa9a2e4d7182c8eccc3b899cb57820b69adeb7a773f.pdf",
       "verdict": "unread"
      },
      {
-      "id": "20171110-1S-115-2017",
-      "published": false,
-      "read": "https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/3194_d73f68bbbc1eca9a43ffbcdb7e28cf42.pdf",
+      "id": "20260210-1S-12-2026",
+      "published": true,
+      "read": "https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-02/dce839e831366d348c01abe328dc2d1361cf62cbd8937703fdadf12b67fda269.pdf",
       "verdict": "unread"
      }
     ],
@@ -207,27 +207,79 @@
     "pending": 0,
     "repo": 1989,
     "source_in_scope": 2112,
-    "year_read": 1999,
+    "year_read": 2026,
     "years_listed": 28,
     "years_read": 28
    },
-   "check_id": "lt-kt-nutarimai-20261216T051155Z",
-   "commits": null,
+   "check_id": "lt-kt-nutarimai-20261217T051200Z",
+   "commits": {
+    "count": 52,
+    "from": "9f79d7df814d98dc09c24cd4d35d1c45cc07bb94",
+    "to": "ce47fceb17f0a7f19a179bc1da9bc0056f9f1285"
+   },
    "corpus": "lithuania/national/acts",
    "error": null,
-   "finished": "2026-12-16T05:15:13Z",
-   "flags": [
-    {
-     "detail": "52 of 1989 texts differ from the source",
-     "flag": "verify-differ"
-    }
-   ],
+   "finished": "2026-12-17T05:15:39Z",
+   "flags": [],
    "gap": 121,
-   "note": "the list counts 2112 resolutions; this check read its newest 1 page(s) and the 1 page(s) of 1999 (8 entries; 8 held here); years read so far: 28 of 28; records here taken 2026-12-05; entries are compared by day and number, not by summary or document",
-   "outcome": "no-change",
+   "note": "the list counts 2112 resolutions; this check read its newest 1 page(s) and the 6 page(s) of 2026 (67 entries; 67 held here); years read so far: 28 of 28; records here taken 2026-12-05; entries are compared by day and number, not by summary or document",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "20260113-3S-3-2026",
+     "20260122-1S-4-2026",
+     "20260203-1S-9-2026",
+     "20260210-1S-11-2026",
+     "20260210-1S-12-2026",
+     "20260212-1S-14-2026",
+     "20260217-1S-15-2026",
+     "20260224-1S-18-2026",
+     "20260224-1S-20-2026",
+     "20260303-1S-24-2026",
+     "20260310-1S-25-2026",
+     "20260317-1S-27-2026",
+     "20260317-1S-28-2026",
+     "20260319-1S-29-2026",
+     "20260326-1S-32-2026",
+     "20260326-1S-33-2026",
+     "20260326-1S-34-2026",
+     "20260331-1S-35-2026",
+     "20260331-1S-36-2026",
+     "20260402-1S-40-2026",
+     "20260421-1S-43-2026",
+     "20260428-1S-46-2026",
+     "20260521-1S-48-2026",
+     "20260526-1S-50-2026",
+     "20260604-1S-55-2026",
+     "20260604-1S-56-2026",
+     "20260618-1S-59-2026",
+     "20260618-1S-60-2026",
+     "20260618-1S-61-2026",
+     "20260623-1S-66-2026",
+     "20260623-1S-68-2026",
+     "20260710-1S-70-2026",
+     "20260714-1S-72-2026",
+     "20260714-1S-73-2026",
+     "20260728-1S-82-2026",
+     "20260804-1S-83-2026",
+     "20260811-1S-84-2026",
+     "20260818-1S-85-2026",
+     "20260818-1S-86-2026",
+     "20260818-1S-87-2026",
+     "20260818-1S-89-2026",
+     "20260825-1S-91-2026",
+     "20260825-1S-94-2026",
+     "20260828-1S-96-2026",
+     "20260903-1S-97-2026",
+     "20260903-1S-98-2026",
+     "20260908-1S-102-2026",
+     "20260915-1S-104-2026",
+     "20260918-1S-106-2026",
+     "20261002-1S-110-2026",
+     "20261002-1S-111-2026",
+     "20261002-1S-112-2026"
+    ],
     "removed": []
    },
    "requests": 195,
@@ -235,47 +287,82 @@
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "20260113-3S-3-2026",
+     "20260122-1S-4-2026",
+     "20260203-1S-9-2026",
+     "20260210-1S-11-2026",
+     "20260210-1S-12-2026",
+     "20260212-1S-14-2026",
+     "20260217-1S-15-2026",
+     "20260224-1S-18-2026",
+     "20260224-1S-20-2026",
+     "20260303-1S-24-2026",
+     "20260310-1S-25-2026",
+     "20260317-1S-27-2026",
+     "20260317-1S-28-2026",
+     "20260319-1S-29-2026",
+     "20260326-1S-32-2026",
+     "20260326-1S-33-2026",
+     "20260326-1S-34-2026",
+     "20260331-1S-35-2026",
+     "20260331-1S-36-2026",
+     "20260402-1S-40-2026",
+     "20260421-1S-43-2026",
+     "20260428-1S-46-2026",
+     "20260521-1S-48-2026",
+     "20260526-1S-50-2026",
+     "20260604-1S-55-2026",
+     "20260604-1S-56-2026",
+     "20260618-1S-59-2026",
+     "20260618-1S-60-2026",
+     "20260618-1S-61-2026",
+     "20260623-1S-66-2026",
+     "20260623-1S-68-2026",
+     "20260710-1S-70-2026",
+     "20260714-1S-72-2026",
+     "20260714-1S-73-2026",
+     "20260728-1S-82-2026",
+     "20260804-1S-83-2026",
+     "20260811-1S-84-2026",
+     "20260818-1S-85-2026",
+     "20260818-1S-86-2026",
+     "20260818-1S-87-2026",
+     "20260818-1S-89-2026",
+     "20260825-1S-91-2026",
+     "20260825-1S-94-2026",
+     "20260828-1S-96-2026",
+     "20260903-1S-97-2026",
+     "20260903-1S-98-2026",
+     "20260908-1S-102-2026",
+     "20260915-1S-104-2026",
+     "20260918-1S-106-2026",
+     "20261002-1S-110-2026",
+     "20261002-1S-111-2026",
+     "20261002-1S-112-2026",
+     "20261006-1S-113-2026",
+     "20261006-1S-114-2026",
+     "20261006-1S-115-2026"
+    ],
     "removed": []
    },
    "snapshot": "2026-12-04",
    "source": "kt-nutarimai",
-   "started": "2026-12-16T05:11:55Z",
+   "started": "2026-12-17T05:12:00Z",
    "unexplained": 0,
    "update": {
-    "corrections": 0,
+    "corrections": 52,
     "held_by_runner": 121,
     "new": 0
    },
    "verify": {
     "cycle_days": 7,
-    "examples": [
-     "konkurencijos-taryba/nutarimai/2026/01/20260113-3S-3-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-01/c5142a533524aa146c569f2a664d9f246eae2190e909f8632f13215c27d1d63b.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-01/c5142a533524aa146c569f2a664d9f246eae2190e909f8632f13215c27d1d63b.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/01/20260122-1S-4-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-01/6250167fbc53f0afb0e0d3074d96bb709fbf27bed09dc8dcfd28c3a49e9a082a.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-01/6250167fbc53f0afb0e0d3074d96bb709fbf27bed09dc8dcfd28c3a49e9a082a.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/02/20260203-1S-9-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-02/6202d2e1de5699972240aad658fc24438d0cc77f99ec22ee7509108a67efc3da.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-02/6202d2e1de5699972240aad658fc24438d0cc77f99ec22ee7509108a67efc3da.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/02/20260210-1S-11-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-02/a3dfc2d02a6497b836964fa9a2e4d7182c8eccc3b899cb57820b69adeb7a773f.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-02/a3dfc2d02a6497b836964fa9a2e4d7182c8eccc3b899cb57820b69adeb7a773f.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/02/20260210-1S-12-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-02/dce839e831366d348c01abe328dc2d1361cf62cbd8937703fdadf12b67fda269.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-02/dce839e831366d348c01abe328dc2d1361cf62cbd8937703fdadf12b67fda269.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/02/20260212-1S-14-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-02/1dd6294b74370a72b9bb9e23df941e1891487e589e03c02637f30702658a7c55.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-02/1dd6294b74370a72b9bb9e23df941e1891487e589e03c02637f30702658a7c55.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/02/20260217-1S-15-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-02/c3c37ed4981e0eb6bc387eaeae145f71af1d846bee3b046cc8baf70877351139.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-02/c3c37ed4981e0eb6bc387eaeae145f71af1d846bee3b046cc8baf70877351139.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/02/20260224-1S-18-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-02/61ca9315fab18499c62837953256619521932d48cef0608ec9566fd20635a366.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-02/61ca9315fab18499c62837953256619521932d48cef0608ec9566fd20635a366.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/02/20260224-1S-20-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-02/e362c441ff2bdf091b321c32624d29efb3ad679965423d7ec4c2a70fba2ae317.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-02/e362c441ff2bdf091b321c32624d29efb3ad679965423d7ec4c2a70fba2ae317.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/03/20260303-1S-24-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-03/92a4a4841a3c2bb9089aab52e56a492006f6686c7536d68cb44c712fa0c43826.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-03/92a4a4841a3c2bb9089aab52e56a492006f6686c7536d68cb44c712fa0c43826.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/03/20260310-1S-25-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-03/83817997e3b4842c69994ca1f82811cfe97fcf85cc15a2271d31417143c32f8f.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-03/83817997e3b4842c69994ca1f82811cfe97fcf85cc15a2271d31417143c32f8f.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/03/20260317-1S-27-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-03/ac7952e9f9915320b28c04ae9c56fbb62b0a71d3c0afce5fc18d5b25faec2b26.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-03/ac7952e9f9915320b28c04ae9c56fbb62b0a71d3c0afce5fc18d5b25faec2b26.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/03/20260317-1S-28-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-03/597610e6397f03ce09f6d5b1491f9d717daf65092a10e16dc6443c82133552f4.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-03/597610e6397f03ce09f6d5b1491f9d717daf65092a10e16dc6443c82133552f4.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/03/20260319-1S-29-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-03/56c8df97bbaa1c1a056b92cc64d88956e92240033ee84ae0dfcdbd56b09293c9.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-03/56c8df97bbaa1c1a056b92cc64d88956e92240033ee84ae0dfcdbd56b09293c9.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/03/20260326-1S-32-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-03/c8ca2ce3ba2a1dd2e2e2aa2d339ed56404a87360fafb5805a74c47c2e474da30.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-03/c8ca2ce3ba2a1dd2e2e2aa2d339ed56404a87360fafb5805a74c47c2e474da30.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/03/20260326-1S-33-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-03/2ae88cb8df0703f2c01da4b0ab2a69bccb49743ad924dc2f951b67df56bf461e.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-03/2ae88cb8df0703f2c01da4b0ab2a69bccb49743ad924dc2f951b67df56bf461e.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/03/20260326-1S-34-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-03/81359cd9479aaf5177ee11fb79b0e5f73e8d120c35d2589565f77708a2153690.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-03/81359cd9479aaf5177ee11fb79b0e5f73e8d120c35d2589565f77708a2153690.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/03/20260331-1S-35-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-03/1ff225830a2a0d6e503eb270f154e56d08f3189d8bfef82a19a262c32931e593.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-03/1ff225830a2a0d6e503eb270f154e56d08f3189d8bfef82a19a262c32931e593.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/03/20260331-1S-36-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-03/78d7eab03e03d641c80bdbefe85806242f1497b770ddb46a7e1812c6106f271e.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-03/78d7eab03e03d641c80bdbefe85806242f1497b770ddb46a7e1812c6106f271e.pdf'",
-     "konkurencijos-taryba/nutarimai/2026/04/20260402-1S-40-2026.json: document 'https://kt.gov.lt/uploads/docs/docs/2026-04/83e5f8511efbad214158969e10e92782bb88011e0e64b82b50d133a103320f82.pdf' -> 'https://kt.gov.lt//kt.gov.lt/uploads/docs/docs/2026-04/83e5f8511efbad214158969e10e92782bb88011e0e64b82b50d133a103320f82.pdf'"
-    ],
+    "examples": [],
     "method": "a rotating sweep over the Council's list, a few years of it a check (every year within 7 days) and its newest pages: each record held here whose entry was read against the record the repository's runner (lt-kt-nutarimai-runner build(): its parser, second HTML reading, privacy screen) writes from that entry, as of the record's own day and list page, byte for byte",
-    "ok": false,
+    "ok": true,
     "records_held": 1989,
     "versions_checked": 1989,
-    "versions_differ": 52
+    "versions_differ": 0
    }
   },
   "lrs-konstitucija|lithuania/national/acts": {
@@ -295,11 +382,11 @@
     "repo": 1,
     "source_in_scope": 1
    },
-   "check_id": "lt-lrs-konstitucija-20261216T051040Z",
+   "check_id": "lt-lrs-konstitucija-20261217T051103Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": null,
-   "finished": "2026-12-16T05:10:43Z",
+   "finished": "2026-12-17T05:11:05Z",
    "flags": [
     {
      "detail": "3 of 171 texts differ from the source",
@@ -324,7 +411,7 @@
    },
    "snapshot": "2022-05-20",
    "source": "lrs-konstitucija",
-   "started": "2026-12-16T05:10:40Z",
+   "started": "2026-12-17T05:11:03Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 1,
@@ -341,66 +428,9 @@
    }
   },
   "tar|lithuania/national/acts": {
-   "attempt": 2,
-   "audit": {
-    "match_neither": 2,
-    "match_new": 1,
-    "match_old": 0,
-    "method": "a second record of the Register: each sampled act's own Dokumentas record (tekstas_lt, which the Register keeps at the act's newest consolidated edition; check, update and verify read the editions, Suvestine), read through the builder's parser, against the act's folder at the tip, the act's whole letters and digits; a record of an edition in force later cannot be compared (unread). Sample: the acts this check changed or added, then a seeded sample of held acts (5 a day, 20 on a mass change)",
-    "rows": [
-     {
-      "folder": "istatymai/kai-kuriu-savivaldybiu-imoniu-reorganizavimo-i-valstybes-imo-i-1278",
-      "held": "1996-04-19",
-      "id": "I-1278",
-      "published": false,
-      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.AD441C975AA8%22",
-      "record_edition": null,
-      "verdict": "match_neither",
-      "why": "the act's letters differ from position 0 of 721: here \"redagavoramunėlūžaitė1997redag\", the Register \"lietuvosrespublikoskaikuriųsav\""
-     },
-     {
-      "folder": "istatymai/valstybes-politiku-teiseju-valstybes-pareigunu-ir-valstybes-xiii-61",
-      "held": "2016-12-07",
-      "id": "XIII-61",
-      "published": false,
-      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22e38b5170bbb211e688d0ed775a2e782a%22",
-      "record_edition": null,
-      "verdict": "match_new"
-     },
-     {
-      "folder": "istatymai/branduolines-saugos-istatymas-xi-1539",
-      "id": "XI-1539",
-      "published": false,
-      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.424F7C72601E%22",
-      "verdict": "unread",
-      "why": "the record holds the edition in force from 2027-01-01 (later)"
-     },
-     {
-      "folder": "istatymai/profesionaliojo-scenos-meno-istatymas-ix-2257",
-      "held": "2025-12-05",
-      "id": "IX-2257",
-      "published": false,
-      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.3E147F656BC4%22",
-      "record_edition": "2026-11-17",
-      "verdict": "unread",
-      "why": "the record holds the edition in force from 2026-11-17, after the version here (2025-12-05: the check gives the act as pending or held)"
-     },
-     {
-      "folder": "istatymai/ligos-ir-motinystes-socialinio-draudimo-istatymas-ix-110",
-      "held": "2026-11-01",
-      "id": "IX-110",
-      "published": false,
-      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.068516AF734B%22",
-      "record_edition": "2026-11-01",
-      "verdict": "match_neither",
-      "why": "only here: art-006-1.md; only here: art-007.md; only here: art-008.md; only here: art-009.md; only here: art-010.md; only at the Register: art-061.md; only at the Register: art-111.md; letters differ:"
-     }
-    ],
-    "sampled": 5,
-    "unread": 2
-   },
+   "attempt": 1,
+   "audit": null,
    "census": {
-    "checked": 133,
     "current": 923,
     "editions_in_force_later": 171,
     "editions_read": 10673,
@@ -414,26 +444,26 @@
     "repo_read": "2026-12-12",
     "source_in_scope": 931
    },
-   "check_id": "lt-tar-20261216T080205Z",
+   "check_id": "lt-tar-20261217T050211Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
-   "error": null,
-   "finished": "2026-12-16T08:06:33Z",
+   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(dokumento_id,suvestines_id,galioja_nuo,galioja_iki)&(dokumento_id=\"745bd8f0863011eab005936df725feed\"|dokumento_id=\"TAR.3725D8DB2ADE\"|dokumento_id=\"dc7630e0a62811eea5a28c81c82193a8\"|dokumento_id=\"TAR.F1A1C4F2DBD6\"|do",
+   "finished": "2026-12-17T05:11:02Z",
    "flags": [
     {
-     "detail": "2 of 5 read again by a second route disagree",
-     "flag": "audit-disagrees"
+     "detail": "the Register's open data were last refreshed 2026-12-14",
+     "flag": "source-lag"
     }
    ],
    "gap": 16,
    "note": "the Register lists 15323 laws, codes and constitutional acts (12573 not repealed); 934 acts held here, 933 found in it (906 by the id their commits name, 25 by their number, 2 by title); their 10673 consolidated editions read; 171 editions of acts held here come into force later; scope: the repository builder's universe (laws, codes and constitutional laws in force, amending, ratifying, commencement and extending laws left out): 930 at the Register, and the Constitution; not held: 0 (0 published after the newest version here, 0 older: both pending-publish, 5 in force later); not counted as gaps: 11635 amending, repealing or commencement laws (their changes belong to the acts they amend), 0 laws on treaties, 2 acts of international bodies, 0 other acts outside the builder's universe, 2748 acts no longer in force; the Register's data of 2026-12-14 (list), 2026-12-14 (editions); the newest version held here is from 2026-12-12, taken as the day this repository last read its sources",
-   "outcome": "no-change",
+   "outcome": "source-error",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 53,
+   "requests": 30,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -443,7 +473,7 @@
    },
    "snapshot": "2026-12-14",
    "source": "tar",
-   "started": "2026-12-16T08:02:05Z",
+   "started": "2026-12-17T05:02:11Z",
    "unexplained": 0,
    "update": {
     "acts_added": 0,
@@ -455,21 +485,7 @@
     "left_for_next_check": 0,
     "no_change": 0
    },
-   "verify": {
-    "acts_held": 932,
-    "cycle_days": 7,
-    "examples": [
-     "istatymai/lietuvos-kariuomenes-taurages-karinio-poligono-ir-lietuvos-k-xiv-3051: the Register gives no text of the version held (2024-12-01): not compared"
-    ],
-    "files_checked": 3431,
-    "method": "a rotating sweep, a seventh of the held acts a check (and every act this check wrote): the Register's own text of the version held (its consolidated edition of the newest In-force day here, Suvestine.tekstas_lt; a text held as adopted: Dokumentas.tekstas_lt), read through the repository's builder (lt-unified-runner's paragraphs, cel.parse_edition), against the act's folder at the tip: case-folded letters and digits file by file (a text as adopted, which the copy's HTML conversion split otherwise: the act's whole text); differences are corrected by the next update()",
-    "no_text_at_source": 1,
-    "ok": true,
-    "swept": 134,
-    "unread": 0,
-    "versions_checked": 133,
-    "versions_differ": 0
-   }
+   "verify": null
   }
  },
  "schema": "lexifina-check/1"

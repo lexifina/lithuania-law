@@ -10,29 +10,28 @@ Kaip global-law matuoja kiekvienos šalies aktualumą: [global-law FRESHNESS.md]
 
 - Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-16 08:06 UTC**.
 - Čia esančių aktų: 934; aktualių šaltinyje: 923; šaltinyje pakeistų po čia esančios redakcijos: 10; šaltinyje nebėra: 1.
-- Šio skaitymo metu su šaltiniu palyginta: 133 iš 934 čia esančių aktų; kiti skaitomi paeiliui ir iki tol laikomi aktualiais.
 - Neskelbta čia: 16 (sulaikyta patikros: 10, yra čia, šaltinyje nebėra: 1, įsigalios vėliau: 5); be priežasties: 0.
 
 ### Seimas: Lietuvos Respublikos Konstitucija (lrs.lt) · `lithuania/national/acts`
 
-- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-16 05:10 UTC**.
+- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-17 05:11 UTC**.
 - Neskelbta čia: 0 (—); be priežasties: 0.
 
 ### ES leidinių biuras (Lietuvos priemonės ES direktyvoms perkelti) · `lithuania/national/acts`
 
-- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-16 05:11 UTC**.
+- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-17 05:11 UTC**.
 - Čia esančių aktų: 10 110; aktualių šaltinyje: 10 109; šaltinyje pakeistų po čia esančios redakcijos: 0; šaltinyje nebėra: 1.
 - Šio skaitymo metu su šaltiniu palyginta: 10 109 iš 10 110 čia esančių aktų; kiti skaitomi paeiliui ir iki tol laikomi aktualiais.
 - Neskelbta čia: 3 (yra čia, šaltinyje nebėra: 1, sulaikyta patikros: 2); be priežasties: 0.
 
 ### ES leidinių biuras: Lietuvos praneštieji įstatymai (pakeitimo įstatymai, suvestinės redakcijos) · `lithuania/national/acts`
 
-- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-16 05:11 UTC**.
+- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-17 05:12 UTC**.
 - Neskelbta čia: 5 (šaltinyje pakeistas po čia esančios redakcijos: 5); be priežasties: 0.
 
 ### Konkurencijos taryba: nutarimai (kt.gov.lt) · `lithuania/national/acts`
 
-- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-16 05:15 UTC**.
+- Oficialus šaltinis paskutinį kartą perskaitytas ir kiekvienas čia esantis aktas su juo palygintas: **2026-12-17 05:15 UTC**.
 - Čia esančių aktų: 1 989; aktualių šaltinyje: 1 989; šaltinyje pakeistų po čia esančios redakcijos: 0; šaltinyje nebėra: 0.
 - Neskelbta čia: 121 (sulaikyta patikros: 121); be priežasties: 0.
 
