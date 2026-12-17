@@ -2,14 +2,14 @@
  "schema": "lexifina-trail-freshness/1",
  "as_of": "2026-12-17",
  "note": "How current this repository is, from its check trail (data/checks/): the day each official source was last read with every act held here checked against it. tools/checktrail.py reads the trail.",
- "checked_against_official_source": "2026-12-16",
+ "checked_against_official_source": "2026-12-17",
  "totals": {
   "acts": 13033,
   "by_status": {
-   "current": 12221,
+   "current": 12222,
    "pending-change": 10,
    "stale": 0,
-   "unverified": 802,
+   "unverified": 801,
    "source-unavailable": 0
   }
  },
@@ -17,10 +17,9 @@
   {
    "source": "tar",
    "name": "Register of Legal Acts (Teisės aktų registras): open data",
-   "state": "unavailable",
-   "last_successful_check": "2026-12-16",
-   "last_successful_contact": "2026-12-16",
-   "unavailable_since": "2026-12-17"
+   "state": "available",
+   "last_successful_check": "2026-12-17",
+   "last_successful_contact": "2026-12-17"
   },
   {
    "source": "lrs-konstitucija",

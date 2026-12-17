@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T05:15:40Z",
+ "generated": "2026-12-17T09:20:35Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 1,
@@ -428,9 +428,66 @@
    }
   },
   "tar|lithuania/national/acts": {
-   "attempt": 1,
-   "audit": null,
+   "attempt": 2,
+   "audit": {
+    "match_neither": 1,
+    "match_new": 3,
+    "match_old": 0,
+    "method": "a second record of the Register: each sampled act's own Dokumentas record (tekstas_lt, which the Register keeps at the act's newest consolidated edition; check, update and verify read the editions, Suvestine), read through the builder's parser, against the act's folder at the tip, the act's whole letters and digits; a record of an edition in force later cannot be compared (unread). Sample: the acts this check changed or added, then a seeded sample of held acts (5 a day, 20 on a mass change)",
+    "rows": [
+     {
+      "folder": "istatymai/valstybes-pareigunu-darbo-uzmokescio-istatymas-viii-1904",
+      "held": "2023-04-01",
+      "id": "VIII-1904",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.7E60B29052C0%22",
+      "record_edition": "2026-01-01",
+      "verdict": "unread",
+      "why": "the record holds the edition in force from 2026-01-01, after the version here (2023-04-01: the check gives the act as pending or held)"
+     },
+     {
+      "folder": "istatymai/metropoliteno-igyvendinimo-istatymas-xiii-1603",
+      "held": "2020-01-01",
+      "id": "XIII-1603",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22855cbb50e42511e89acab3ff12d77081%22",
+      "record_edition": null,
+      "verdict": "match_new"
+     },
+     {
+      "folder": "istatymai/zemes-ukio-rumu-istatymas-viii-220",
+      "held": "1997-06-04",
+      "id": "VIII-220",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.1BB68551E1E9%22",
+      "record_edition": null,
+      "verdict": "match_new"
+     },
+     {
+      "folder": "istatymai/2004-metu-privalomojo-sveikatos-draudimo-fondo-biudzeto-rodi-ix-1945",
+      "held": "2004-01-07",
+      "id": "IX-1945",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.28756525A3BB%22",
+      "record_edition": null,
+      "verdict": "match_neither",
+      "why": "the act's letters differ from position 0 of 2661: here \"įstatymasskelbtasžin2004nr446n\", the Register \"lietuvosrespublikos2004metųpri\""
+     },
+     {
+      "folder": "istatymai/2025-metu-privalomojo-sveikatos-draudimo-fondo-biudzeto-rodi-xv-45",
+      "held": "2024-12-17",
+      "id": "XV-45",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%2238188892bba311ef88c08519262548c4%22",
+      "record_edition": null,
+      "verdict": "match_new"
+     }
+    ],
+    "sampled": 5,
+    "unread": 1
+   },
    "census": {
+    "checked": 134,
     "current": 923,
     "editions_in_force_later": 171,
     "editions_read": 10673,
@@ -444,26 +501,30 @@
     "repo_read": "2026-12-12",
     "source_in_scope": 931
    },
-   "check_id": "lt-tar-20261217T050211Z",
+   "check_id": "lt-tar-20261217T091606Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
-   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(dokumento_id,suvestines_id,galioja_nuo,galioja_iki)&(dokumento_id=\"745bd8f0863011eab005936df725feed\"|dokumento_id=\"TAR.3725D8DB2ADE\"|dokumento_id=\"dc7630e0a62811eea5a28c81c82193a8\"|dokumento_id=\"TAR.F1A1C4F2DBD6\"|do",
-   "finished": "2026-12-17T05:11:02Z",
+   "error": null,
+   "finished": "2026-12-17T09:20:35Z",
    "flags": [
     {
      "detail": "the Register's open data were last refreshed 2026-12-14",
      "flag": "source-lag"
+    },
+    {
+     "detail": "1 of 5 read again by a second route disagree",
+     "flag": "audit-disagrees"
     }
    ],
    "gap": 16,
    "note": "the Register lists 15323 laws, codes and constitutional acts (12573 not repealed); 934 acts held here, 933 found in it (906 by the id their commits name, 25 by their number, 2 by title); their 10673 consolidated editions read; 171 editions of acts held here come into force later; scope: the repository builder's universe (laws, codes and constitutional laws in force, amending, ratifying, commencement and extending laws left out): 930 at the Register, and the Constitution; not held: 0 (0 published after the newest version here, 0 older: both pending-publish, 5 in force later); not counted as gaps: 11635 amending, repealing or commencement laws (their changes belong to the acts they amend), 0 laws on treaties, 2 acts of international bodies, 0 other acts outside the builder's universe, 2748 acts no longer in force; the Register's data of 2026-12-14 (list), 2026-12-14 (editions); the newest version held here is from 2026-12-12, taken as the day this repository last read its sources",
-   "outcome": "source-error",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 30,
+   "requests": 53,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -473,7 +534,7 @@
    },
    "snapshot": "2026-12-14",
    "source": "tar",
-   "started": "2026-12-17T05:02:11Z",
+   "started": "2026-12-17T09:16:06Z",
    "unexplained": 0,
    "update": {
     "acts_added": 0,
@@ -485,7 +546,19 @@
     "left_for_next_check": 0,
     "no_change": 0
    },
-   "verify": null
+   "verify": {
+    "acts_held": 932,
+    "cycle_days": 7,
+    "examples": [],
+    "files_checked": 3577,
+    "method": "a rotating sweep, a seventh of the held acts a check (and every act this check wrote): the Register's own text of the version held (its consolidated edition of the newest In-force day here, Suvestine.tekstas_lt; a text held as adopted: Dokumentas.tekstas_lt), read through the repository's builder (lt-unified-runner's paragraphs, cel.parse_edition), against the act's folder at the tip: case-folded letters and digits file by file (a text as adopted, which the copy's HTML conversion split otherwise: the act's whole text); differences are corrected by the next update()",
+    "no_text_at_source": 0,
+    "ok": true,
+    "swept": 134,
+    "unread": 0,
+    "versions_checked": 134,
+    "versions_differ": 0
+   }
   }
  },
  "schema": "lexifina-check/1"
