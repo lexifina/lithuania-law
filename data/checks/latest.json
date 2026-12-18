@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T05:16:32Z",
+ "generated": "2026-12-18T12:06:34Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 1,
@@ -365,9 +365,68 @@
    }
   },
   "tar|lithuania/national/acts": {
-   "attempt": 1,
-   "audit": null,
+   "attempt": 5,
+   "audit": {
+    "match_neither": 4,
+    "match_new": 1,
+    "match_old": 0,
+    "method": "a second record of the Register: each sampled act's own Dokumentas record (tekstas_lt, which the Register keeps at the act's newest consolidated edition; check, update and verify read the editions, Suvestine), read through the builder's parser, against the act's folder at the tip, the act's whole letters and digits; a record of an edition in force later cannot be compared (unread). Sample: the acts this check changed or added, then a seeded sample of held acts (5 a day, 20 on a mass change)",
+    "rows": [
+     {
+      "folder": "istatymai/akciniu-bendroviu-istatymas-i-528",
+      "held": "2001-04-20",
+      "id": "I-528",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.0C2D1F38F3A7%22",
+      "record_edition": null,
+      "verdict": "match_neither",
+      "why": "only here: art-037-1.md; letters differ: art-002.md; letters differ: art-003.md; letters differ: art-004.md; letters differ: art-005.md; letters differ: art-006.md; letters differ: art-007.md; letters"
+     },
+     {
+      "folder": "istatymai/patikimumo-deklaraciju-juridiniams-asmenims-norintiems-dalyv-xiii-1995",
+      "held": "2024-07-01",
+      "id": "XIII-1995",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%2294bef5d04bb411e9b9e1d4aa8e4da0de%22",
+      "record_edition": null,
+      "verdict": "match_neither",
+      "why": "only here: art-006-1.md; letters differ: art-002.md; letters differ: art-003.md"
+     },
+     {
+      "folder": "istatymai/apsaugotu-duomenu-pakartotinio-naudojimo-duomenu-tarpininkav-xiv-2758",
+      "held": "2026-06-30",
+      "id": "XIV-2758",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22b0cb00b0337c11efbdaea558de59136c%22",
+      "record_edition": null,
+      "verdict": "match_neither",
+      "why": "letters differ: art-026.md; letters differ: art-028.md; letters differ: struktura.md"
+     },
+     {
+      "folder": "istatymai/asmens-ir-turto-apsaugos-istatymas-ix-2327",
+      "held": "2020-07-01",
+      "id": "IX-2327",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.AD70BCE8F0A6%22",
+      "record_edition": null,
+      "verdict": "match_neither",
+      "why": "only here: art-022.md; only here: art-023.md; only here: art-024.md; only here: art-025.md; only here: art-026.md; letters differ: antraste.md; letters differ: art-001.md; letters differ: art-002.md; "
+     },
+     {
+      "folder": "istatymai/del-covid-19-koronaviruso-infekcijos-paskelbto-karantino-suk-xiii-2876",
+      "held": "2020-05-13",
+      "id": "XIII-2876",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22dcf0e110945b11ea9515f752ff221ec9%22",
+      "record_edition": null,
+      "verdict": "match_new"
+     }
+    ],
+    "sampled": 5,
+    "unread": 0
+   },
    "census": {
+    "checked": 134,
     "current": 923,
     "editions_in_force_later": 171,
     "editions_read": 10673,
@@ -375,27 +434,32 @@
     "held": 934,
     "newest_at_source": "XV-1292",
     "newest_in_repo": "IX-2152",
-    "out_of_scope": 11645,
+    "out_of_scope": 11651,
     "pending": 10,
     "repo": 931,
     "repo_read": "2026-12-12",
     "source_in_scope": 931
    },
-   "check_id": "lt-tar-20261218T050208Z",
+   "check_id": "lt-tar-20261218T120204Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
-   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(suvestines_id,tekstas_lt,galioja_iki)&(suvestines_id=\"UQtlQJjdIF\"|suvestines_id=\"iVzMdRXQnW\"|suvestines_id=\"TwCtMVjLYa\"|suvestines_id=\"VGHYItkNUu\"|suvestines_id=\"WFUfjZfEGz\"): curl 28: curl: (28) Operation timed out",
-   "finished": "2026-12-18T05:12:01Z",
-   "flags": [],
+   "error": null,
+   "finished": "2026-12-18T12:06:33Z",
+   "flags": [
+    {
+     "detail": "4 of 5 read again by a second route disagree",
+     "flag": "audit-disagrees"
+    }
+   ],
    "gap": 16,
-   "note": "the Register lists 15331 laws, codes and constitutional acts (12581 not repealed); 934 acts held here, 933 found in it (906 by the id their commits name, 25 by their number, 2 by title); their 10673 consolidated editions read; 171 editions of acts held here come into force later; scope: the repository builder's universe (laws, codes and constitutional laws in force, amending, ratifying, commencement and extending laws left out): 930 at the Register, and the Constitution; not held: 0 (0 published after the newest version here, 0 older: both pending-publish, 5 in force later); not counted as gaps: 11643 amending, repealing or commencement laws (their changes belong to the acts they amend), 0 laws on treaties, 2 acts of international bodies, 0 other acts outside the builder's universe, 2748 acts no longer in force; the Register's data of 2026-12-16 (list), 2026-12-14 (editions); the newest version held here is from 2026-12-12, taken as the day this repository last read its sources",
-   "outcome": "source-error",
+   "note": "the Register lists 15337 laws, codes and constitutional acts (12587 not repealed); 934 acts held here, 933 found in it (906 by the id their commits name, 25 by their number, 2 by title); their 10673 consolidated editions read; 171 editions of acts held here come into force later; scope: the repository builder's universe (laws, codes and constitutional laws in force, amending, ratifying, commencement and extending laws left out): 930 at the Register, and the Constitution; not held: 0 (0 published after the newest version here, 0 older: both pending-publish, 5 in force later); not counted as gaps: 11649 amending, repealing or commencement laws (their changes belong to the acts they amend), 0 laws on treaties, 2 acts of international bodies, 0 other acts outside the builder's universe, 2748 acts no longer in force; the Register's data of 2026-12-18 (list), 2026-12-14 (editions); the newest version held here is from 2026-12-12, taken as the day this repository last read its sources",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 27,
+   "requests": 53,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -403,9 +467,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-16",
+   "snapshot": "2026-12-18",
    "source": "tar",
-   "started": "2026-12-18T05:02:08Z",
+   "started": "2026-12-18T12:02:04Z",
    "unexplained": 0,
    "update": {
     "acts_added": 0,
@@ -417,7 +481,19 @@
     "left_for_next_check": 0,
     "no_change": 0
    },
-   "verify": null
+   "verify": {
+    "acts_held": 932,
+    "cycle_days": 7,
+    "examples": [],
+    "files_checked": 3334,
+    "method": "a rotating sweep, a seventh of the held acts a check (and every act this check wrote): the Register's own text of the version held (its consolidated edition of the newest In-force day here, Suvestine.tekstas_lt; a text held as adopted: Dokumentas.tekstas_lt), read through the repository's builder (lt-unified-runner's paragraphs, cel.parse_edition), against the act's folder at the tip: case-folded letters and digits file by file (a text as adopted, which the copy's HTML conversion split otherwise: the act's whole text); differences are corrected by the next update()",
+    "no_text_at_source": 0,
+    "ok": true,
+    "swept": 134,
+    "unread": 0,
+    "versions_checked": 134,
+    "versions_differ": 0
+   }
   }
  },
  "schema": "lexifina-check/1"
