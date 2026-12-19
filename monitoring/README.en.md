@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Lithuania only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-19 08:06 UTC, Seimas: the Constitution (lrs.lt): 1 addresses read; 0 added, 0 changed, 0 removed; the source did not answer; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-19 15:02 UTC, Seimas: the Constitution (lrs.lt): 1 addresses read; 0 added, 0 changed, 0 removed; the source did not answer; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -22,6 +22,11 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-19 15:02](checks/2026-12.md#lt-lrs-konstitucija-20261219t150208z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-19 12:02](checks/2026-12.md#lt-lrs-konstitucija-20261219t120209z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-19 11:02](checks/2026-12.md#lt-lrs-konstitucija-20261219t110204z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-19 10:02](checks/2026-12.md#lt-lrs-konstitucija-20261219t100204z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-19 09:02](checks/2026-12.md#lt-lrs-konstitucija-20261219t090204z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
 | [2026-12-19 08:06](checks/2026-12.md#lt-lrs-konstitucija-20261219t080634z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
 | [2026-12-19 08:02](checks/2026-12.md#lt-tar-20261219t080204z) | tar | 53 | 0 | 0 | 0 | 16 (0) | no change `audit-disagrees` | — |
 | [2026-12-19 05:11](checks/2026-12.md#lt-kt-nutarimai-20261219t051135z) | kt-nutarimai | 195 | 0 | 47 | 0 | 121 (0) | changes found | — |
