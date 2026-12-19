@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T08:06:36Z",
+ "generated": "2026-12-19T15:02:13Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 1,
@@ -301,14 +301,14 @@
    }
   },
   "lrs-konstitucija|lithuania/national/acts": {
-   "attempt": 2,
+   "attempt": 7,
    "audit": null,
    "census": {},
-   "check_id": "lt-lrs-konstitucija-20261219T080634Z",
+   "check_id": "lt-lrs-konstitucija-20261219T150208Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": "SourceError: HTTP 403 for https://www.lrs.lt/home/Konstitucija/Konstitucija.htm",
-   "finished": "2026-12-19T08:06:35Z",
+   "finished": "2026-12-19T15:02:12Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -328,7 +328,7 @@
    },
    "snapshot": null,
    "source": "lrs-konstitucija",
-   "started": "2026-12-19T08:06:34Z",
+   "started": "2026-12-19T15:02:08Z",
    "unexplained": 0,
    "verify": null
   },
