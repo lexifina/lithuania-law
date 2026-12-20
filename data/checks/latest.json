@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T05:14:58Z",
+ "generated": "2026-12-20T16:58:27Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 1,
@@ -312,14 +312,14 @@
    }
   },
   "lrs-konstitucija|lithuania/national/acts": {
-   "attempt": 1,
+   "attempt": 4,
    "audit": null,
    "census": {},
-   "check_id": "lt-lrs-konstitucija-20261220T051040Z",
+   "check_id": "lt-lrs-konstitucija-20261220T165826Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": "SourceError: HTTP 403 for https://www.lrs.lt/home/Konstitucija/Konstitucija.htm",
-   "finished": "2026-12-20T05:10:41Z",
+   "finished": "2026-12-20T16:58:26Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -339,12 +339,12 @@
    },
    "snapshot": null,
    "source": "lrs-konstitucija",
-   "started": "2026-12-20T05:10:40Z",
+   "started": "2026-12-20T16:58:26Z",
    "unexplained": 0,
    "verify": null
   },
   "tar|lithuania/national/acts": {
-   "attempt": 1,
+   "attempt": 4,
    "audit": null,
    "census": {
     "current": 923,
@@ -360,11 +360,11 @@
     "repo_read": "2026-12-12",
     "source_in_scope": 931
    },
-   "check_id": "lt-tar-20261220T050208Z",
+   "check_id": "lt-tar-20261220T164612Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
-   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(dokumento_id,suvestines_id,galioja_nuo,galioja_iki)&(dokumento_id=\"TAR.6B538A62ED40\"|dokumento_id=\"TAR.B007DBC8A33E\"|dokumento_id=\"TAR.3D03D4459A6A\"|dokumento_id=\"TAR.C17931D8FD20\"|dokumento_id=\"TAR.C230B467F9A5\"|do",
-   "finished": "2026-12-20T05:10:40Z",
+   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?select(dokumento_id,tekstas_lt)&(dokumento_id=\"TAR.4358292DEA5E\"|dokumento_id=\"TAR.61CBE54ADE2D\"|dokumento_id=\"TAR.AB49C444DFB5\"|dokumento_id=\"TAR.A297B7DC2FDB\"|dokumento_id=\"TAR.B80ED2C348BE\"): curl 28: curl: (28) Operat",
+   "finished": "2026-12-20T16:58:26Z",
    "flags": [],
    "gap": 16,
    "note": "the Register lists 15337 laws, codes and constitutional acts (12587 not repealed); 934 acts held here, 933 found in it (906 by the id their commits name, 25 by their number, 2 by title); their 10673 consolidated editions read; 171 editions of acts held here come into force later; scope: the repository builder's universe (laws, codes and constitutional laws in force, amending, ratifying, commencement and extending laws left out): 930 at the Register, and the Constitution; not held: 0 (0 published after the newest version here, 0 older: both pending-publish, 5 in force later); not counted as gaps: 11649 amending, repealing or commencement laws (their changes belong to the acts they amend), 0 laws on treaties, 2 acts of international bodies, 0 other acts outside the builder's universe, 2748 acts no longer in force; the Register's data of 2026-12-18 (list), 2026-12-14 (editions); the newest version held here is from 2026-12-12, taken as the day this repository last read its sources",
@@ -374,7 +374,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 26,
+   "requests": 33,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -384,7 +384,7 @@
    },
    "snapshot": "2026-12-18",
    "source": "tar",
-   "started": "2026-12-20T05:02:08Z",
+   "started": "2026-12-20T16:46:12Z",
    "unexplained": 0,
    "update": {
     "acts_added": 0,

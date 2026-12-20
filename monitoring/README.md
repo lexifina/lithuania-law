@@ -6,7 +6,7 @@
 
 Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Šis puslapis – tas pats, tik apie šalį: Lietuva. Kiekvienas kartas, kai skaitomas oficialus šaltinis, kada tai įvyko ir kas paaiškėjo (pridėti, pakeisti ir panaikinti aktai). Mašininio skaitymo forma – [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), `git log` – kaip `Kind: check` įrašai (commit), o pagal mėnesius – aplanke [checks/](checks/).
 
-**Paskutinė patikra:** 2026-12-20 05:14 UTC, Konkurencijos taryba: nutarimai (kt.gov.lt): perskaityta adresų: 195; pridėta 0, pakeista 58, panaikinta 0; rasta pakeitimų; neskelbta čia: 121, iš jų be priežasties: 0.
+**Paskutinė patikra:** 2026-12-20 16:58 UTC, Seimas: Lietuvos Respublikos Konstitucija (lrs.lt): perskaityta adresų: 1; pridėta 0, pakeista 0, panaikinta 0; šaltinis neatsakė; neskelbta čia: 0, iš jų be priežasties: 0.
 
 ## Šaltiniai
 
@@ -22,6 +22,12 @@ Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/
 
 | Pradžia (UTC) | Šaltinis | Perskaityta | Pridėta | Pakeista | Panaikinta | Neskelbta čia (be priežasties) | Rezultatas | Įrašai (commit) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-20 16:58](checks/2026-12.md#lt-lrs-konstitucija-20261220t165826z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-20 16:46](checks/2026-12.md#lt-tar-20261220t164612z) | tar | 33 | 0 | 0 | 0 | 16 (0) | šaltinis neatsakė | — |
+| [2026-12-20 12:23](checks/2026-12.md#lt-lrs-konstitucija-20261220t122341z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-20 12:11](checks/2026-12.md#lt-tar-20261220t121152z) | tar | 30 | 0 | 0 | 0 | 16 (0) | šaltinis neatsakė | — |
+| [2026-12-20 09:10](checks/2026-12.md#lt-lrs-konstitucija-20261220t091031z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-20 09:02](checks/2026-12.md#lt-tar-20261220t090205z) | tar | 25 | 0 | 0 | 0 | 16 (0) | šaltinis neatsakė | — |
 | [2026-12-20 05:11](checks/2026-12.md#lt-kt-nutarimai-20261220t051140z) | kt-nutarimai | 195 | 0 | 58 | 0 | 121 (0) | rasta pakeitimų | — |
 | [2026-12-20 05:11](checks/2026-12.md#lt-eu-nim-laws-20261220t051138z) | eu-nim-laws | 1 | 0 | 0 | 0 | 5 (0) | pakeitimų nėra `publish-lag` | — |
 | [2026-12-20 05:10](checks/2026-12.md#lt-eu-nim-20261220t051041z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | pakeitimų nėra | — |
