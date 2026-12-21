@@ -6,7 +6,7 @@
 
 Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Šis puslapis – tas pats, tik apie šalį: Lietuva. Kiekvienas kartas, kai skaitomas oficialus šaltinis, kada tai įvyko ir kas paaiškėjo (pridėti, pakeisti ir panaikinti aktai). Mašininio skaitymo forma – [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), `git log` – kaip `Kind: check` įrašai (commit), o pagal mėnesius – aplanke [checks/](checks/).
 
-**Paskutinė patikra:** 2026-12-21 09:08 UTC, Seimas: Lietuvos Respublikos Konstitucija (lrs.lt): perskaityta adresų: 1; pridėta 0, pakeista 0, panaikinta 0; šaltinis neatsakė; neskelbta čia: 0, iš jų be priežasties: 0.
+**Paskutinė patikra:** 2026-12-21 15:02 UTC, Seimas: Lietuvos Respublikos Konstitucija (lrs.lt): perskaityta adresų: 1; pridėta 0, pakeista 0, panaikinta 0; šaltinis neatsakė; neskelbta čia: 0, iš jų be priežasties: 0.
 
 ## Šaltiniai
 
@@ -22,6 +22,12 @@ Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/
 
 | Pradžia (UTC) | Šaltinis | Perskaityta | Pridėta | Pakeista | Panaikinta | Neskelbta čia (be priežasties) | Rezultatas | Įrašai (commit) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 15:02](checks/2026-12.md#lt-lrs-konstitucija-20261221t150202z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-21 14:02](checks/2026-12.md#lt-lrs-konstitucija-20261221t140207z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-21 13:02](checks/2026-12.md#lt-lrs-konstitucija-20261221t130202z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-21 12:02](checks/2026-12.md#lt-lrs-konstitucija-20261221t120202z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-21 11:02](checks/2026-12.md#lt-lrs-konstitucija-20261221t110203z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-21 10:02](checks/2026-12.md#lt-lrs-konstitucija-20261221t100202z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
 | [2026-12-21 09:08](checks/2026-12.md#lt-lrs-konstitucija-20261221t090844z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
 | [2026-12-21 09:02](checks/2026-12.md#lt-tar-20261221t090207z) | tar | 54 | 0 | 0 | 0 | 16 (0) | pakeitimų nėra `source-lag` `audit-disagrees` | — |
 | [2026-12-21 08:10](checks/2026-12.md#lt-lrs-konstitucija-20261221t081043z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
