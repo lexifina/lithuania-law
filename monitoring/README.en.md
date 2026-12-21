@@ -6,13 +6,13 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Lithuania only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-21 05:16 UTC, Competition Council: resolutions (kt.gov.lt): 195 addresses read; 0 added, 37 changed, 0 removed; changes found; 121 not published, 0 of them with no reason.
+**Last check:** 2026-12-21 09:08 UTC, Seimas: the Constitution (lrs.lt): 1 addresses read; 0 added, 0 changed, 0 removed; the source did not answer; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Register of Legal Acts (Teisės aktų registras): open data](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-19 08:06 UTC | the source did not answer | watched: read through an EU address: data.gov.lt refuses this watcher's own by a geographic rule. www.e-tar.lt and e-seimas.lrs.lt answer automated requests with a Cloudflare challenge and are not read |
+| [Register of Legal Acts (Teisės aktų registras): open data](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-21 09:08 UTC | no change | watched: read through an EU address: data.gov.lt refuses this watcher's own by a geographic rule. www.e-tar.lt and e-seimas.lrs.lt answer automated requests with a Cloudflare challenge and are not read |
 | [Seimas: the Constitution (lrs.lt)](https://www.lrs.lt/home/Konstitucija/Konstitucija.htm) | `konstitucija/` | daily | 2026-12-18 05:12 UTC | the source did not answer | watched: a second check of the Constitution: the parliament's copy, today's text only; robots.txt asks for 20 s between requests |
 | [EU Publications Office (Lithuania's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2026-12-21 05:12 UTC | no change | watched: records of the measures only; their texts are in the Register of Legal Acts |
 | [EU Publications Office: the laws Lithuania notified (amending laws, consolidated texts)](https://publications.europa.eu/webapi/rdf/sparql) | `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-21 05:12 UTC | no change | watched: a second check beside the Register: only the acts a notification names are compared (laws transposing EU directives), and they are not counted again in the freshness totals |
@@ -22,6 +22,10 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-21 09:08](checks/2026-12.md#lt-lrs-konstitucija-20261221t090844z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-21 09:02](checks/2026-12.md#lt-tar-20261221t090207z) | tar | 54 | 0 | 0 | 0 | 16 (0) | no change `source-lag` `audit-disagrees` | — |
+| [2026-12-21 08:10](checks/2026-12.md#lt-lrs-konstitucija-20261221t081043z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-21 08:02](checks/2026-12.md#lt-tar-20261221t080204z) | tar | 27 | 0 | 0 | 0 | 16 (0) | the source did not answer `source-lag` | — |
 | [2026-12-21 05:12](checks/2026-12.md#lt-kt-nutarimai-20261221t051250z) | kt-nutarimai | 195 | 0 | 37 | 0 | 121 (0) | changes found | — |
 | [2026-12-21 05:12](checks/2026-12.md#lt-eu-nim-laws-20261221t051248z) | eu-nim-laws | 1 | 0 | 0 | 0 | 5 (0) | no change `publish-lag` | — |
 | [2026-12-21 05:11](checks/2026-12.md#lt-eu-nim-20261221t051116z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | no change | — |
