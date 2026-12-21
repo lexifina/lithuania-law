@@ -19,19 +19,19 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### EU Publications Office (Lithuania's measures transposing EU directives) · `lithuania/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-20 05:11 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-21 05:12 UTC**.
 - Acts held here: 10 110; current at the source: 10 109; changed at the source since the version held here: 0; no longer at the source: 1.
 - Compared with the source in this read: 10 109 of the 10 110 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 3 (held here, no longer at the source: 1, held by a check: 2); with no reason: 0.
 
 ### EU Publications Office: the laws Lithuania notified (amending laws, consolidated texts) · `lithuania/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-20 05:11 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-21 05:12 UTC**.
 - Not published: 5 (changed at the source since the version held here: 5); with no reason: 0.
 
 ### Competition Council: resolutions (kt.gov.lt) · `lithuania/national/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-20 05:14 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-21 05:16 UTC**.
 - Acts held here: 1 990; current at the source: 1 990; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 121 (held by a check: 121); with no reason: 0.
 
