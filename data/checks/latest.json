@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T05:16:09Z",
+ "generated": "2026-12-21T09:08:46Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 1,
@@ -291,14 +291,14 @@
    }
   },
   "lrs-konstitucija|lithuania/national/acts": {
-   "attempt": 1,
+   "attempt": 3,
    "audit": null,
    "census": {},
-   "check_id": "lt-lrs-konstitucija-20261221T051116Z",
+   "check_id": "lt-lrs-konstitucija-20261221T090844Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": "SourceError: HTTP 403 for https://www.lrs.lt/home/Konstitucija/Konstitucija.htm",
-   "finished": "2026-12-21T05:11:16Z",
+   "finished": "2026-12-21T09:08:45Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -318,14 +318,71 @@
    },
    "snapshot": null,
    "source": "lrs-konstitucija",
-   "started": "2026-12-21T05:11:16Z",
+   "started": "2026-12-21T09:08:44Z",
    "unexplained": 0,
    "verify": null
   },
   "tar|lithuania/national/acts": {
-   "attempt": 1,
-   "audit": null,
+   "attempt": 3,
+   "audit": {
+    "match_neither": 2,
+    "match_new": 3,
+    "match_old": 0,
+    "method": "a second record of the Register: each sampled act's own Dokumentas record (tekstas_lt, which the Register keeps at the act's newest consolidated edition; check, update and verify read the editions, Suvestine), read through the builder's parser, against the act's folder at the tip, the act's whole letters and digits; a record of an edition in force later cannot be compared (unread). Sample: the acts this check changed or added, then a seeded sample of held acts (5 a day, 20 on a mass change)",
+    "rows": [
+     {
+      "folder": "istatymai/2001-metu-privalomojo-sveikatos-draudimo-fondo-biudzeto-rodi-ix-85",
+      "held": "2000-12-29",
+      "id": "IX-85",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.10FF9032A2BF%22",
+      "record_edition": null,
+      "verdict": "match_new"
+     },
+     {
+      "folder": "kiti-aktai/del-lietuvos-respublikos-konstitucijos-isigaliojimo-tvarkos-tar.a127a78008dd",
+      "held": "1992-11-02",
+      "id": "TAR.A127A78008DD",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.A127A78008DD%22",
+      "record_edition": null,
+      "verdict": "match_new"
+     },
+     {
+      "folder": "istatymai/narkotiniu-ir-psichotropiniu-medziagu-pirmtaku-prekursoriu-k-viii-1207",
+      "held": "2021-11-01",
+      "id": "VIII-1207",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.810A3C4DB722%22",
+      "record_edition": null,
+      "verdict": "match_neither",
+      "why": "only here: priedas.md; letters differ: antraste.md; letters differ: art-001.md; letters differ: art-002.md; letters differ: art-003.md; letters differ: art-004.md; letters differ: art-005.md; letters "
+     },
+     {
+      "folder": "istatymai/vienkartiniu-kompensaciju-asmenims-kuriu-sveikatai-padaryta-xiv-3038",
+      "held": "2025-01-01",
+      "id": "XIV-3038",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%2248cdebf291f311efa605b9842742bf37%22",
+      "record_edition": null,
+      "verdict": "match_new"
+     },
+     {
+      "folder": "istatymai/kai-kuriu-savivaldybiu-imoniu-reorganizavimo-i-valstybes-imo-i-1278",
+      "held": "1996-04-19",
+      "id": "I-1278",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.AD441C975AA8%22",
+      "record_edition": null,
+      "verdict": "match_neither",
+      "why": "the act's letters differ from position 0 of 721: here \"redagavoramunėlūžaitė1997redag\", the Register \"lietuvosrespublikoskaikuriųsav\""
+     }
+    ],
+    "sampled": 5,
+    "unread": 0
+   },
    "census": {
+    "checked": 134,
     "current": 923,
     "editions_in_force_later": 171,
     "editions_read": 10673,
@@ -339,26 +396,30 @@
     "repo_read": "2026-12-12",
     "source_in_scope": 931
    },
-   "check_id": "lt-tar-20261221T050207Z",
+   "check_id": "lt-tar-20261221T090207Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
-   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(suvestines_id,tekstas_lt,galioja_iki)&(suvestines_id=\"DOUfaSGmYU\"|suvestines_id=\"hiWnDlkMOj\"|suvestines_id=\"TAIS_33485\"|suvestines_id=\"TAIS_22111\"|suvestines_id=\"TAIS_33177\"): curl 28: curl: (28) Operation timed out",
-   "finished": "2026-12-21T05:11:16Z",
+   "error": null,
+   "finished": "2026-12-21T09:08:44Z",
    "flags": [
     {
      "detail": "the Register's open data were last refreshed 2026-12-18",
      "flag": "source-lag"
+    },
+    {
+     "detail": "2 of 5 read again by a second route disagree",
+     "flag": "audit-disagrees"
     }
    ],
    "gap": 16,
    "note": "the Register lists 15337 laws, codes and constitutional acts (12587 not repealed); 934 acts held here, 933 found in it (906 by the id their commits name, 25 by their number, 2 by title); their 10673 consolidated editions read; 171 editions of acts held here come into force later; scope: the repository builder's universe (laws, codes and constitutional laws in force, amending, ratifying, commencement and extending laws left out): 930 at the Register, and the Constitution; not held: 0 (0 published after the newest version here, 0 older: both pending-publish, 5 in force later); not counted as gaps: 11649 amending, repealing or commencement laws (their changes belong to the acts they amend), 0 laws on treaties, 2 acts of international bodies, 0 other acts outside the builder's universe, 2748 acts no longer in force; the Register's data of 2026-12-18 (list), 2026-12-14 (editions); the newest version held here is from 2026-12-12, taken as the day this repository last read its sources",
-   "outcome": "source-error",
+   "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 33,
+   "requests": 54,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -368,7 +429,7 @@
    },
    "snapshot": "2026-12-18",
    "source": "tar",
-   "started": "2026-12-21T05:02:07Z",
+   "started": "2026-12-21T09:02:07Z",
    "unexplained": 0,
    "update": {
     "acts_added": 0,
@@ -380,7 +441,19 @@
     "left_for_next_check": 0,
     "no_change": 0
    },
-   "verify": null
+   "verify": {
+    "acts_held": 932,
+    "cycle_days": 7,
+    "examples": [],
+    "files_checked": 906,
+    "method": "a rotating sweep, a seventh of the held acts a check (and every act this check wrote): the Register's own text of the version held (its consolidated edition of the newest In-force day here, Suvestine.tekstas_lt; a text held as adopted: Dokumentas.tekstas_lt), read through the repository's builder (lt-unified-runner's paragraphs, cel.parse_edition), against the act's folder at the tip: case-folded letters and digits file by file (a text as adopted, which the copy's HTML conversion split otherwise: the act's whole text); differences are corrected by the next update()",
+    "no_text_at_source": 0,
+    "ok": true,
+    "swept": 134,
+    "unread": 0,
+    "versions_checked": 134,
+    "versions_differ": 0
+   }
   }
  },
  "schema": "lexifina-check/1"
