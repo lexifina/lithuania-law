@@ -6,13 +6,13 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Lithuania only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 05:15 UTC, Competition Council: resolutions (kt.gov.lt): 195 addresses read; 0 added, 34 changed, 0 removed; changes found; 121 not published, 0 of them with no reason.
+**Last check:** 2026-12-22 15:06 UTC, Seimas: the Constitution (lrs.lt): 1 addresses read; 0 added, 0 changed, 0 removed; the source did not answer; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Register of Legal Acts (Teisės aktų registras): open data](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-21 09:08 UTC | the source did not answer | watched: read through an EU address: data.gov.lt refuses this watcher's own by a geographic rule. www.e-tar.lt and e-seimas.lrs.lt answer automated requests with a Cloudflare challenge and are not read |
+| [Register of Legal Acts (Teisės aktų registras): open data](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-22 15:06 UTC | no change | watched: read through an EU address: data.gov.lt refuses this watcher's own by a geographic rule. www.e-tar.lt and e-seimas.lrs.lt answer automated requests with a Cloudflare challenge and are not read |
 | [Seimas: the Constitution (lrs.lt)](https://www.lrs.lt/home/Konstitucija/Konstitucija.htm) | `konstitucija/` | daily | 2026-12-18 05:12 UTC | the source did not answer | watched: a second check of the Constitution: the parliament's copy, today's text only; robots.txt asks for 20 s between requests |
 | [EU Publications Office (Lithuania's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2026-12-22 05:12 UTC | no change | watched: records of the measures only; their texts are in the Register of Legal Acts |
 | [EU Publications Office: the laws Lithuania notified (amending laws, consolidated texts)](https://publications.europa.eu/webapi/rdf/sparql) | `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-22 05:12 UTC | no change | watched: a second check beside the Register: only the acts a notification names are compared (laws transposing EU directives), and they are not counted again in the freshness totals |
@@ -22,6 +22,22 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-22 15:06](checks/2026-12.md#lt-lrs-konstitucija-20261222t150600z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-22 15:02](checks/2026-12.md#lt-tar-20261222t150203z) | tar | 46 | 0 | 0 | 0 | 16 (0) | no change `source-lag` `audit-disagrees` | — |
+| [2026-12-22 14:10](checks/2026-12.md#lt-lrs-konstitucija-20261222t141040z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-22 14:02](checks/2026-12.md#lt-tar-20261222t140203z) | tar | 27 | 0 | 0 | 0 | 16 (0) | the source did not answer `source-lag` | — |
+| [2026-12-22 13:10](checks/2026-12.md#lt-lrs-konstitucija-20261222t131039z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-22 13:02](checks/2026-12.md#lt-tar-20261222t130203z) | tar | 27 | 0 | 0 | 0 | 16 (0) | the source did not answer `source-lag` | — |
+| [2026-12-22 12:10](checks/2026-12.md#lt-lrs-konstitucija-20261222t121039z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-22 12:02](checks/2026-12.md#lt-tar-20261222t120203z) | tar | 27 | 0 | 0 | 0 | 16 (0) | the source did not answer `source-lag` | — |
+| [2026-12-22 11:14](checks/2026-12.md#lt-lrs-konstitucija-20261222t111434z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-22 11:02](checks/2026-12.md#lt-tar-20261222t110203z) | tar | 37 | 0 | 0 | 0 | 16 (0) | the source did not answer `source-lag` | — |
+| [2026-12-22 10:14](checks/2026-12.md#lt-lrs-konstitucija-20261222t101400z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-22 10:02](checks/2026-12.md#lt-tar-20261222t100203z) | tar | 30 | 0 | 0 | 0 | 16 (0) | the source did not answer `source-lag` | — |
+| [2026-12-22 09:10](checks/2026-12.md#lt-lrs-konstitucija-20261222t091031z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-22 09:02](checks/2026-12.md#lt-tar-20261222t090203z) | tar | 25 | 0 | 0 | 0 | 16 (0) | the source did not answer `source-lag` | — |
+| [2026-12-22 08:09](checks/2026-12.md#lt-lrs-konstitucija-20261222t080937z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-22 08:02](checks/2026-12.md#lt-tar-20261222t080203z) | tar | 25 | 0 | 0 | 0 | 16 (0) | the source did not answer `source-lag` | — |
 | [2026-12-22 05:12](checks/2026-12.md#lt-kt-nutarimai-20261222t051224z) | kt-nutarimai | 195 | 0 | 34 | 0 | 121 (0) | changes found | — |
 | [2026-12-22 05:12](checks/2026-12.md#lt-eu-nim-laws-20261222t051222z) | eu-nim-laws | 1 | 0 | 0 | 0 | 5 (0) | no change `publish-lag` | — |
 | [2026-12-22 05:10](checks/2026-12.md#lt-eu-nim-20261222t051035z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | no change | — |
