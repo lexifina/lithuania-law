@@ -6,22 +6,27 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Lithuania only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:09 UTC, Competition Council: resolutions (kt.gov.lt): 4 addresses read; 0 added, 0 changed, 0 removed; the source did not answer; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 05:16 UTC, Competition Council: resolutions (kt.gov.lt): 195 addresses read; 0 added, 0 changed, 0 removed; no change; 121 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Register of Legal Acts (Teisės aktų registras): open data](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-26 21:05 UTC | no change | watched: read through an EU address: data.gov.lt refuses this watcher's own by a geographic rule. www.e-tar.lt and e-seimas.lrs.lt answer automated requests with a Cloudflare challenge and are not read |
+| [Register of Legal Acts (Teisės aktų registras): open data](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai) | `konstitucija/`, `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-26 21:05 UTC | the source did not answer | watched: read through an EU address: data.gov.lt refuses this watcher's own by a geographic rule. www.e-tar.lt and e-seimas.lrs.lt answer automated requests with a Cloudflare challenge and are not read |
 | [Seimas: the Constitution (lrs.lt)](https://www.lrs.lt/home/Konstitucija/Konstitucija.htm) | `konstitucija/` | daily | 2026-12-18 05:12 UTC | the source did not answer | watched: a second check of the Constitution: the parliament's copy, today's text only; robots.txt asks for 20 s between requests |
-| [EU Publications Office (Lithuania's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2026-12-26 21:06 UTC | no change | watched: records of the measures only; their texts are in the Register of Legal Acts |
-| [EU Publications Office: the laws Lithuania notified (amending laws, consolidated texts)](https://publications.europa.eu/webapi/rdf/sparql) | `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-26 21:06 UTC | no change | watched: a second check beside the Register: only the acts a notification names are compared (laws transposing EU directives), and they are not counted again in the freshness totals |
-| [Competition Council: resolutions (kt.gov.lt)](https://kt.gov.lt/lt/teisine-informacija/nutarimai) | `konkurencijos-taryba/` | daily | 2026-12-23 05:15 UTC | the source did not answer | watched: decision records (metadata only); the list has no feed or API, so each year is re-read about once a month |
+| [EU Publications Office (Lithuania's measures transposing EU directives)](https://publications.europa.eu/webapi/rdf/sparql) | `eu-nim/` | daily | 2026-12-29 05:12 UTC | no change | watched: records of the measures only; their texts are in the Register of Legal Acts |
+| [EU Publications Office: the laws Lithuania notified (amending laws, consolidated texts)](https://publications.europa.eu/webapi/rdf/sparql) | `kodeksai/`, `istatymai/`, `kiti-aktai/` | daily | 2026-12-29 05:12 UTC | no change | watched: a second check beside the Register: only the acts a notification names are compared (laws transposing EU directives), and they are not counted again in the freshness totals |
+| [Competition Council: resolutions (kt.gov.lt)](https://kt.gov.lt/lt/teisine-informacija/nutarimai) | `konkurencijos-taryba/` | daily | 2026-12-29 05:16 UTC | no change | watched: decision records (metadata only); the list has no feed or API, so each year is re-read about once a month |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 05:12](checks/2026-12.md#lt-kt-nutarimai-20261229t051251z) | kt-nutarimai | 195 | 0 | 0 | 0 | 121 (0) | no change | — |
+| [2026-12-29 05:12](checks/2026-12.md#lt-eu-nim-laws-20261229t051249z) | eu-nim-laws | 1 | 0 | 0 | 0 | 5 (0) | no change `publish-lag` | — |
+| [2026-12-29 05:11](checks/2026-12.md#lt-eu-nim-20261229t051100z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | no change | — |
+| [2026-12-29 05:10](checks/2026-12.md#lt-lrs-konstitucija-20261229t051059z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2026-12-29 05:02](checks/2026-12.md#lt-tar-20261229t050207z) | tar | 30 | 0 | 0 | 0 | 16 (0) | the source did not answer `source-lag` | — |
 | [2026-12-26 21:06](checks/2026-12.md#lt-kt-nutarimai-20261226t210642z) | kt-nutarimai | 4 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
 | [2026-12-26 21:06](checks/2026-12.md#lt-eu-nim-laws-20261226t210639z) | eu-nim-laws | 1 | 0 | 0 | 0 | 5 (0) | no change `publish-lag` | — |
 | [2026-12-26 21:05](checks/2026-12.md#lt-eu-nim-20261226t210551z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | no change | — |
@@ -221,24 +226,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-30 05:06](checks/2026-11.md#lt-eu-nim-20261130t050642z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | no change | — |
 | [2026-11-30 05:06](checks/2026-11.md#lt-lrs-konstitucija-20261130t050640z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-30 05:02](checks/2026-11.md#lt-tar-20261130t050207z) | tar | 54 | 0 | 0 | 0 | 16 (0) | no change `audit-disagrees` | — |
-| [2026-11-29 05:10](checks/2026-11.md#lt-kt-nutarimai-20261129t051005z) | kt-nutarimai | 79 | 0 | 0 | 0 | 24 (0) | changes found `verify-differ` | [51](https://github.com/lexifina/lithuania-law/compare/476c54fa2869...9312641ab40e) |
-| [2026-11-29 05:10](checks/2026-11.md#lt-eu-nim-laws-20261129t051003z) | eu-nim-laws | 1 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-29 05:06](checks/2026-11.md#lt-eu-nim-20261129t050656z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | no change | — |
-| [2026-11-29 05:06](checks/2026-11.md#lt-lrs-konstitucija-20261129t050655z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-29 05:02](checks/2026-11.md#lt-tar-20261129t050207z) | tar | 57 | 0 | 0 | 0 | 16 (0) | no change `audit-disagrees` | — |
-| [2026-11-28 09:02](checks/2026-11.md#lt-eu-nim-20261128t090203z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | no change | — |
-| [2026-11-28 08:02](checks/2026-11.md#lt-eu-nim-20261128t080204z) | eu-nim | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-28 07:02](checks/2026-11.md#lt-eu-nim-20261128t070203z) | eu-nim | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-28 05:17](checks/2026-11.md#lt-kt-nutarimai-20261128t051722z) | kt-nutarimai | 72 | 1 | 0 | 0 | 23 (0) | changes found `verify-differ` | [36](https://github.com/lexifina/lithuania-law/compare/a14fa4250861...84ccf3362792) |
-| [2026-11-28 05:13](checks/2026-11.md#lt-eu-nim-laws-20261128t051318z) | eu-nim-laws | 3 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-28 05:06](checks/2026-11.md#lt-eu-nim-20261128t050640z) | eu-nim | 4 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
-| [2026-11-28 05:06](checks/2026-11.md#lt-lrs-konstitucija-20261128t050638z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-28 05:02](checks/2026-11.md#lt-tar-20261128t050206z) | tar | 54 | 0 | 0 | 0 | 16 (0) | no change `audit-disagrees` | — |
-| [2026-11-27 05:08](checks/2026-11.md#lt-kt-nutarimai-20261127t050834z) | kt-nutarimai | 65 | 0 | 0 | 0 | 20 (0) | changes found | [51](https://github.com/lexifina/lithuania-law/compare/cfd91a6b92df...f5daf01f9ec7) |
-| [2026-11-27 05:08](checks/2026-11.md#lt-eu-nim-laws-20261127t050832z) | eu-nim-laws | 1 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-27 05:07](checks/2026-11.md#lt-eu-nim-20261127t050717z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | no change | — |
-| [2026-11-27 05:07](checks/2026-11.md#lt-lrs-konstitucija-20261127t050716z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-27 05:02](checks/2026-11.md#lt-tar-20261127t050205z) | tar | 60 | 0 | 0 | 0 | 16 (0) | no change `audit-disagrees` | — |
 
 ## Check it yourself
 
