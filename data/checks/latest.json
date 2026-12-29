@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T05:16:10Z",
+ "generated": "2026-12-29T15:10:37Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 1,
@@ -253,14 +253,14 @@
    }
   },
   "lrs-konstitucija|lithuania/national/acts": {
-   "attempt": 1,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "lt-lrs-konstitucija-20261229T051059Z",
+   "check_id": "lt-lrs-konstitucija-20261229T151035Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": "SourceError: HTTP 403 for https://www.lrs.lt/home/Konstitucija/Konstitucija.htm",
-   "finished": "2026-12-29T05:11:00Z",
+   "finished": "2026-12-29T15:10:36Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -280,12 +280,12 @@
    },
    "snapshot": null,
    "source": "lrs-konstitucija",
-   "started": "2026-12-29T05:10:59Z",
+   "started": "2026-12-29T15:10:35Z",
    "unexplained": 0,
    "verify": null
   },
   "tar|lithuania/national/acts": {
-   "attempt": 1,
+   "attempt": 8,
    "audit": null,
    "census": {
     "current": 923,
@@ -301,11 +301,11 @@
     "repo_read": "2026-12-12",
     "source_in_scope": 931
    },
-   "check_id": "lt-tar-20261229T050207Z",
+   "check_id": "lt-tar-20261229T150203Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
-   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(dokumento_id,suvestines_id,galioja_nuo,galioja_iki)&(dokumento_id=\"TAR.7582654EDA31\"|dokumento_id=\"TAR.C77865F0675F\"|dokumento_id=\"TAR.BECF4EA9854A\"|dokumento_id=\"TAR.CCBCFBD70E83\"|dokumento_id=\"TAR.D9E98D7291DF\"|do",
-   "finished": "2026-12-29T05:10:59Z",
+   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(suvestines_id,tekstas_lt,galioja_iki)&(suvestines_id=\"KHJACdAhAI\"|suvestines_id=\"UYdwCPZsgu\"|suvestines_id=\"nmRQJfdOGp\"|suvestines_id=\"nKbwfWBAkW\"|suvestines_id=\"xUHWqVVaKn\"): curl 28: curl: (28) Operation timed out",
+   "finished": "2026-12-29T15:10:35Z",
    "flags": [
     {
      "detail": "the Register's open data were last refreshed 2026-12-18",
@@ -320,7 +320,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 30,
+   "requests": 26,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -330,7 +330,7 @@
    },
    "snapshot": "2026-12-18",
    "source": "tar",
-   "started": "2026-12-29T05:02:07Z",
+   "started": "2026-12-29T15:02:03Z",
    "unexplained": 0,
    "update": {
     "acts_added": 0,

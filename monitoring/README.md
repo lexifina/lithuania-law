@@ -6,7 +6,7 @@
 
 Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Šis puslapis – tas pats, tik apie šalį: Lietuva. Kiekvienas kartas, kai skaitomas oficialus šaltinis, kada tai įvyko ir kas paaiškėjo (pridėti, pakeisti ir panaikinti aktai). Mašininio skaitymo forma – [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), `git log` – kaip `Kind: check` įrašai (commit), o pagal mėnesius – aplanke [checks/](checks/).
 
-**Paskutinė patikra:** 2026-12-29 05:16 UTC, Konkurencijos taryba: nutarimai (kt.gov.lt): perskaityta adresų: 195; pridėta 0, pakeista 0, panaikinta 0; pakeitimų nėra; neskelbta čia: 121, iš jų be priežasties: 0.
+**Paskutinė patikra:** 2026-12-29 15:10 UTC, Seimas: Lietuvos Respublikos Konstitucija (lrs.lt): perskaityta adresų: 1; pridėta 0, pakeista 0, panaikinta 0; šaltinis neatsakė; neskelbta čia: 0, iš jų be priežasties: 0.
 
 ## Šaltiniai
 
@@ -22,6 +22,20 @@ Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/
 
 | Pradžia (UTC) | Šaltinis | Perskaityta | Pridėta | Pakeista | Panaikinta | Neskelbta čia (be priežasties) | Rezultatas | Įrašai (commit) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:10](checks/2026-12.md#lt-lrs-konstitucija-20261229t151035z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-29 15:02](checks/2026-12.md#lt-tar-20261229t150203z) | tar | 26 | 0 | 0 | 0 | 16 (0) | šaltinis neatsakė `source-lag` | — |
+| [2026-12-29 14:10](checks/2026-12.md#lt-lrs-konstitucija-20261229t141035z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-29 14:02](checks/2026-12.md#lt-tar-20261229t140204z) | tar | 26 | 0 | 0 | 0 | 16 (0) | šaltinis neatsakė `source-lag` | — |
+| [2026-12-29 13:12](checks/2026-12.md#lt-lrs-konstitucija-20261229t131215z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-29 13:02](checks/2026-12.md#lt-tar-20261229t130203z) | tar | 28 | 0 | 0 | 0 | 16 (0) | šaltinis neatsakė `source-lag` | — |
+| [2026-12-29 12:10](checks/2026-12.md#lt-lrs-konstitucija-20261229t121042z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-29 12:02](checks/2026-12.md#lt-tar-20261229t120209z) | tar | 25 | 0 | 0 | 0 | 16 (0) | šaltinis neatsakė `source-lag` | — |
+| [2026-12-29 11:10](checks/2026-12.md#lt-lrs-konstitucija-20261229t111030z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-29 11:02](checks/2026-12.md#lt-tar-20261229t110203z) | tar | 25 | 0 | 0 | 0 | 16 (0) | šaltinis neatsakė `source-lag` | — |
+| [2026-12-29 10:10](checks/2026-12.md#lt-lrs-konstitucija-20261229t101031z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-29 10:02](checks/2026-12.md#lt-tar-20261229t100203z) | tar | 25 | 0 | 0 | 0 | 16 (0) | šaltinis neatsakė `source-lag` | — |
+| [2026-12-29 08:10](checks/2026-12.md#lt-lrs-konstitucija-20261229t081029z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2026-12-29 08:02](checks/2026-12.md#lt-tar-20261229t080203z) | tar | 25 | 0 | 0 | 0 | 16 (0) | šaltinis neatsakė `source-lag` | — |
 | [2026-12-29 05:12](checks/2026-12.md#lt-kt-nutarimai-20261229t051251z) | kt-nutarimai | 195 | 0 | 0 | 0 | 121 (0) | pakeitimų nėra | — |
 | [2026-12-29 05:12](checks/2026-12.md#lt-eu-nim-laws-20261229t051249z) | eu-nim-laws | 1 | 0 | 0 | 0 | 5 (0) | pakeitimų nėra `publish-lag` | — |
 | [2026-12-29 05:11](checks/2026-12.md#lt-eu-nim-20261229t051100z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | pakeitimų nėra | — |
