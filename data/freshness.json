@@ -17,10 +17,9 @@
   {
    "source": "tar",
    "name": "Register of Legal Acts (Teisės aktų registras): open data",
-   "state": "unavailable",
-   "last_successful_check": "2026-12-26",
-   "last_successful_contact": "2026-12-26",
-   "unavailable_since": "2026-12-29"
+   "state": "available",
+   "last_successful_check": "2026-12-31",
+   "last_successful_contact": "2026-12-31"
   },
   {
    "source": "lrs-konstitucija",

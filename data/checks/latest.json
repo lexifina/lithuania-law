@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T05:15:37Z",
+ "generated": "2026-12-31T11:07:18Z",
  "latest": {
   "eu-nim-laws|lithuania/national/acts": {
    "attempt": 1,
@@ -253,14 +253,14 @@
    }
   },
   "lrs-konstitucija|lithuania/national/acts": {
-   "attempt": 1,
+   "attempt": 2,
    "audit": null,
    "census": {},
-   "check_id": "lt-lrs-konstitucija-20261231T051040Z",
+   "check_id": "lt-lrs-konstitucija-20261231T110716Z",
    "commits": null,
    "corpus": "lithuania/national/acts",
    "error": "SourceError: HTTP 403 for https://www.lrs.lt/home/Konstitucija/Konstitucija.htm",
-   "finished": "2026-12-31T05:10:41Z",
+   "finished": "2026-12-31T11:07:17Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -280,15 +280,70 @@
    },
    "snapshot": null,
    "source": "lrs-konstitucija",
-   "started": "2026-12-31T05:10:40Z",
+   "started": "2026-12-31T11:07:16Z",
    "unexplained": 0,
    "verify": null
   },
   "tar|lithuania/national/acts": {
-   "attempt": 1,
-   "audit": null,
+   "attempt": 2,
+   "audit": {
+    "match_neither": 2,
+    "match_new": 1,
+    "match_old": 0,
+    "method": "a second record of the Register: each sampled act's own Dokumentas record (tekstas_lt, which the Register keeps at the act's newest consolidated edition; check, update and verify read the editions, Suvestine), read through the builder's parser, against the act's folder at the tip, the act's whole letters and digits; a record of an edition in force later cannot be compared (unread). Sample: the acts this check changed or added, then a seeded sample of held acts (5 a day, 20 on a mass change)",
+    "rows": [
+     {
+      "folder": "istatymai/elektros-energetikos-istatymas-viii-1881",
+      "id": "VIII-1881",
+      "published": true,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.F57794B7899F%22",
+      "verdict": "unread",
+      "why": "the record holds the edition in force from 2030-01-01 (later)"
+     },
+     {
+      "folder": "istatymai/aviacijos-istatymas-viii-2066",
+      "id": "VIII-2066",
+      "published": true,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.9D2F66B96EBC%22",
+      "verdict": "unread",
+      "why": "the record holds the edition in force from 2027-06-01 (later)"
+     },
+     {
+      "folder": "istatymai/ribojamuju-priemoniu-del-karines-agresijos-pries-ukraina-nus-xiv-1888",
+      "held": "2026-05-03",
+      "id": "XIV-1888",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%229da27fa0e03e11ed9978886e85107ab2%22",
+      "record_edition": "2025-07-01",
+      "verdict": "match_neither",
+      "why": "only here: art-003-1.md; only here: art-003-2.md; only here: art-003-3.md; only here: art-004.md; only here: art-005.md; only at the Register: art-031.md; only at the Register: art-032.md; only at the"
+     },
+     {
+      "folder": "kiti-aktai/del-atsakomybes-uz-lietuvos-gyventoju-genocida-i-2477",
+      "held": "2011-06-18",
+      "id": "I-2477",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22TAR.83DF9659EC0D%22",
+      "record_edition": null,
+      "verdict": "match_neither",
+      "why": "only at the Register: art-004.md; letters differ: antraste.md; letters differ: art-001.md; letters differ: art-003.md; letters differ: art-005.md; letters differ: art-006.md"
+     },
+     {
+      "folder": "istatymai/vienkartines-ismokos-pasiskiepijus-vakcina-nuo-covid-19-ligo-xiv-571",
+      "held": "2021-10-18",
+      "id": "XIV-571",
+      "published": false,
+      "read": "https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Dokumentas?dokumento_id=%22307a9de02cf311ecad73e69048767e8c%22",
+      "record_edition": null,
+      "verdict": "match_new"
+     }
+    ],
+    "sampled": 5,
+    "unread": 2
+   },
    "census": {
-    "current": 921,
+    "checked": 135,
+    "current": 923,
     "editions_in_force_later": 169,
     "editions_read": 10673,
     "gone": 1,
@@ -296,31 +351,42 @@
     "newest_at_source": "XV-1292",
     "newest_in_repo": "IX-2152",
     "out_of_scope": 11651,
-    "pending": 12,
+    "pending": 10,
     "repo": 931,
     "repo_read": "2026-12-12",
     "source_in_scope": 931
    },
-   "check_id": "lt-tar-20261231T050208Z",
-   "commits": null,
+   "check_id": "lt-tar-20261231T110203Z",
+   "commits": {
+    "count": 3,
+    "from": "7662b4757391f5baae1609e93dfe947237be1a1d",
+    "to": "01ede804c94b114f4f6d1bb0a721a40d6fc0aa23"
+   },
    "corpus": "lithuania/national/acts",
-   "error": "SourceError: https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?select(suvestines_id,tekstas_lt,galioja_iki)&(suvestines_id=\"uRhvCymJML\"|suvestines_id=\"DrIIrxzbUX\"|suvestines_id=\"HaMtUDIXYO\"|suvestines_id=\"pLcaeQIMJi\"|suvestines_id=\"zhPPleeOzx\"): curl 28: curl: (28) Operation timed out",
-   "finished": "2026-12-31T05:10:40Z",
+   "error": null,
+   "finished": "2026-12-31T11:07:16Z",
    "flags": [
     {
      "detail": "the Register's open data were last refreshed 2026-12-18",
      "flag": "source-lag"
+    },
+    {
+     "detail": "2 of 5 read again by a second route disagree",
+     "flag": "audit-disagrees"
     }
    ],
-   "gap": 18,
+   "gap": 16,
    "note": "the Register lists 15337 laws, codes and constitutional acts (12587 not repealed); 934 acts held here, 933 found in it (906 by the id their commits name, 25 by their number, 2 by title); their 10673 consolidated editions read; 169 editions of acts held here come into force later; scope: the repository builder's universe (laws, codes and constitutional laws in force, amending, ratifying, commencement and extending laws left out): 930 at the Register, and the Constitution; not held: 0 (0 published after the newest version here, 0 older: both pending-publish, 5 in force later); not counted as gaps: 11649 amending, repealing or commencement laws (their changes belong to the acts they amend), 0 laws on treaties, 2 acts of international bodies, 0 other acts outside the builder's universe, 2748 acts no longer in force; the Register's data of 2026-12-18 (list), 2026-12-14 (editions); the newest version held here is from 2026-12-12, taken as the day this repository last read its sources",
-   "outcome": "source-error",
+   "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "VIII-1881",
+     "VIII-2066"
+    ],
     "removed": []
    },
-   "requests": 25,
+   "requests": 60,
    "runner": "lawwatch lithuania (74dcec275f)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -330,9 +396,33 @@
    },
    "snapshot": "2026-12-18",
    "source": "tar",
-   "started": "2026-12-31T05:02:08Z",
+   "started": "2026-12-31T11:02:03Z",
    "unexplained": 0,
-   "verify": null
+   "update": {
+    "acts_added": 0,
+    "acts_changed": 2,
+    "commits": 3,
+    "corrections": 0,
+    "editions": 2,
+    "held": 18,
+    "left_for_next_check": 0,
+    "no_change": 0
+   },
+   "verify": {
+    "acts_held": 932,
+    "cycle_days": 7,
+    "examples": [
+     "istatymai/lietuvos-kariuomenes-taurages-karinio-poligono-ir-lietuvos-k-xiv-3051: the Register gives no text of the version held (2024-12-01): not compared"
+    ],
+    "files_checked": 3706,
+    "method": "a rotating sweep, a seventh of the held acts a check (and every act this check wrote): the Register's own text of the version held (its consolidated edition of the newest In-force day here, Suvestine.tekstas_lt; a text held as adopted: Dokumentas.tekstas_lt), read through the repository's builder (lt-unified-runner's paragraphs, cel.parse_edition), against the act's folder at the tip: case-folded letters and digits file by file (a text as adopted, which the copy's HTML conversion split otherwise: the act's whole text); differences are corrected by the next update()",
+    "no_text_at_source": 1,
+    "ok": true,
+    "swept": 136,
+    "unread": 0,
+    "versions_checked": 135,
+    "versions_differ": 0
+   }
   }
  },
  "schema": "lexifina-check/1"
