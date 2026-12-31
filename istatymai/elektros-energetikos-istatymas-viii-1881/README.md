@@ -88,3 +88,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2026-07-01 | 2026-09-14 | Įstatymas Nr. XI-1919 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22vbXzYwhHKA%22) |
 | 2026-09-15 | 2026-10-31 | Įstatymas Nr. XV-1153 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22oKareqodNT%22) |
 | 2026-11-01 | 2026-12-30 | Įstatymas Nr. XV-1205 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22pLcaeQIMJi%22) |
+| 2026-12-31 | 2026-12-31 | Įstatymas Nr. XI-1919 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.F57794B7899F%22&suvestines_id=%22HaMtUDIXYO%22) |
