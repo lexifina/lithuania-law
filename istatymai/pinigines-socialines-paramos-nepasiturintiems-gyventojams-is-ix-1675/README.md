@@ -42,3 +42,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2026-01-01 | 2026-05-21 | Teisės aktų registras (Seimo kanceliarija) | [atviri-teises-aktai.lt](https://atviri-teises-aktai.lt/ta/1031010ISTA0IX-1675/data.json) |
 | 2026-05-22 | 2026-05-31 | Įstatymas Nr. XI-1772 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22dyOWIllEmK%22) |
 | 2026-06-01 | 2026-12-31 | Įstatymas Nr. XI-1772 / Įstatymas Nr. XV-725 / Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22gMkDXiSqrM%22) |
+| 2027-01-01 |  | Įstatymas Nr. XI-1772 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.3EEE59417F13%22&suvestines_id=%22GwTQNlzpIh%22) |
