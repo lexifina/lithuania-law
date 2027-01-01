@@ -1,4 +1,4 @@
-# 0,50
+# 1,00
 Lietuvos Respublikos
 mokesčio už aplinkos teršimą įstatymo
 9 priedas

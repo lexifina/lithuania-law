@@ -13,4 +13,8 @@ Tarifas, Eur/t
 30,41
 4. Pavojingųjų atliekų sąvartyne šalinamos atliekos
 50,00
-Punkto redakcija nuo 2026-07-01 5. Nepavojingųjų atliekų sąvartyne šalinamos fosfogipso atliekos. TAR pastaba. 5 punkto nuostata taikomos apskaičiuojant ir deklaruojant 2026–2029 metų mokestinių laikotarpių mokestį už aplinkos teršimą sąvartyne šalinamomis atliekomis
+Punkto redakcija nuo 2026-07-01 5. Nepavojingųjų atliekų sąvartyne šalinamos fosfogipso atliekos. TAR pastaba. 5 punkto nuostata taikoma apskaičiuojant ir deklaruojant 2026–2029 metų mokestinių laikotarpių mokestį už aplinkos teršimą sąvartyne šalinamomis atliekomis
+0,50
+Punkto redakcija nuo 2030-01-01 5. Nepavojingųjų atliekų sąvartyne šalinamos fosfogipso atliekos TAR pastaba. 5 punkto nuostata taikoma apskaičiuojant ir deklaruojant 2030–2034 metų mokestinių laikotarpių mokestį už aplinkos teršimą sąvartyne šalinamomis atliekomis
+0,75
+Punkto redakcija nuo 2035-01-01 5. Nepavojingųjų atliekų sąvartyne šalinamos fosfogipso atliekos TAR pastaba. 5 punkto nuostata taikoma apskaičiuojant ir deklaruojant 2035 metų ir vėlesnių mokestinių laikotarpių mokestį už aplinkos teršimą sąvartyne šalinamomis atliekomis.
