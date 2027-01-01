@@ -130,8 +130,8 @@ Prižiūrimi duomenų tiekėjai
 217 Eur
 30.
 Nacionalinis plėtros bankas
-–
-2 000 Eur
+Vidutinis metinis turtas
+0,017 procento
 31.
 Mišrios veiklos finansų kontroliuojančiosios įmonės, įsteigtos Lietuvos Respublikoje, finansų kontroliuojančiosios bendrovės, įsteigtos Lietuvos Respublikoje
 –
