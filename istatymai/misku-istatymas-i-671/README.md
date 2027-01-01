@@ -34,3 +34,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2024-07-01 |  | Įstatymas Nr. XIV-2379 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/880a9dd6d9516c00730bc7a7cd862adec2825a66/istatymai/TAR.5D6D055CC00C.md) |
 | 2026-01-07 | 2026-12-31 | Įstatymas Nr. XV-628 / Įstatymas Nr. XV-733 | [Cellar (notified to the EU)](https://publications.europa.eu/resource/cellar/00ad8d6e-c182-476d-8ba5-9c14049cdc5c.0001.01/DOC_1) |
 | 2026-09-01 | 2026-12-31 | Įstatymas Nr. XV-1127 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22EowQTjxNHw%22) |
+| 2027-01-01 | 2027-12-31 | Įstatymas Nr. XV-426 / Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.5D6D055CC00C%22&suvestines_id=%22mZURlXMSDA%22) |
