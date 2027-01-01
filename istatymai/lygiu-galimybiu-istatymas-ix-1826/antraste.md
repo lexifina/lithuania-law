@@ -1,4 +1,5 @@
-2003 m. lapkričio 18 d. Nr. IX-1826
-Vilnius
+LYGIŲ GALIMYBIŲ
+ĮSTATYMAS
+2003 m. lapkričio 18 d. Nr. IX-1826 Vilnius
 I SKYRIUS
 BENDROSIOS NUOSTATOS
