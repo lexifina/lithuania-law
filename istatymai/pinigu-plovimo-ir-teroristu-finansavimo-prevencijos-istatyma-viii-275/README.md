@@ -37,3 +37,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2024-08-01 | 2024-10-31 | Įstatymas Nr. XIII-568 / Įstatymas Nr. XIV-2543 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/f162cd60f2471c80b7311dd74310e0b8507ffd4f/istatymai/TAR.C44837068B55.md) |
 | 2024-11-01 | 2024-12-29 | Įstatymas Nr. XIII-568 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/183a34b93bd4bdc2cac429101920ae2a08c6ddf6/istatymai/TAR.C44837068B55.md) |
 | 2026-06-30 | 2026-12-31 | Teisės aktų registras (Seimo kanceliarija) | [atviri-teises-aktai.lt](https://atviri-teises-aktai.lt/ta/0971010ISTAVIII-275/data.json) |
+| 2027-01-01 |  | Įstatymas Nr. XV-1039 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.C44837068B55%22&suvestines_id=%22WToXxXgtwH%22) |
