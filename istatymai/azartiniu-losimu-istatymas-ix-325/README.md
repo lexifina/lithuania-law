@@ -33,3 +33,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2025-11-01 | 2026-04-30 | Įstatymas Nr. XIV-3080 / Teisės aktų registras (Seimo kanceliarija) | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/6f2f512091e6072627c9d803eabc066a55db574c/istatymai/TAR.E5509883EBB4.md) |
 | 2026-05-01 | 2026-06-29 | Įstatymas Nr. XIV-3080 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22skxAvbmNgt%22) |
 | 2026-06-30 | 2026-12-31 | Įstatymas Nr. XV-908 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22sStBjNsLnU%22) |
+| 2027-01-01 |  | Įstatymas Nr. XV-517 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.E5509883EBB4%22&suvestines_id=%22ejHSKEyjsP%22) |
