@@ -18,3 +18,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2020-01-01 | 2022-10-31 | Įstatymas Nr. XIII-2302 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/5ec340b733cffa804dec970bb7e099a16099531f/istatymai/TAR.890D3838A27D.md) |
 | 2022-11-01 | 2023-12-29 | Įstatymas Nr. XIV-1085 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/b92e6c998794e615747f0f050b010cd807dc0e1b/istatymai/TAR.890D3838A27D.md) |
 | 2023-12-30 |  | Įstatymas Nr. XIV-2432 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/4fae9dd728608abd7a89a24ed0bc21fe8236a3ed/istatymai/TAR.890D3838A27D.md) |
+| 2027-01-01 |  | Įstatymas Nr. XV-595 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.890D3838A27D%22&suvestines_id=%22HfzExoOiQg%22) |
