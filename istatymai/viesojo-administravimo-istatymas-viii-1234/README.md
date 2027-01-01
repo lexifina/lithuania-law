@@ -32,3 +32,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2026-05-01 | 2026-06-30 | Įstatymas Nr. XIII-2987 / Įstatymas Nr. XV-441 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22wVoPwDogKE%22) |
 | 2026-07-01 | 2026-09-30 | Įstatymas Nr. XV-441 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22tzFpjgZADn%22) |
 | 2026-10-01 | 2026-12-31 | Įstatymas Nr. XV-1133 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22WvkaqUejFn%22) |
+| 2027-01-01 | 2027-10-31 | Įstatymas Nr. XV-566 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.0BDFFD850A66%22&suvestines_id=%22yyeTTMYMEW%22) |
