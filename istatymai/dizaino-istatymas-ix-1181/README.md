@@ -18,3 +18,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2018-05-01 | 2020-04-24 | Įstatymas Nr. XIII-547 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/13da8f2b00a668f6d40e918da9a1cd3606b99811/istatymai/TAR.13BA31BA9E61.md) |
 | 2020-04-25 | 2021-12-31 | Įstatymas Nr. XIII-2858 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/b532d1e5fdc61e438f2af20c25478c3e53554689/istatymai/TAR.13BA31BA9E61.md) |
 | 2022-01-01 |  | Įstatymas Nr. XIII-2731 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/c5280ba6e726a35cb7c0bc6d788837e301129f51/istatymai/TAR.13BA31BA9E61.md) |
+| 2027-01-01 |  | Įstatymas Nr. XV-492 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.13BA31BA9E61%22&suvestines_id=%22CTuGUVisyc%22) |
