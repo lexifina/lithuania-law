@@ -22,3 +22,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2024-06-21 | 2024-10-31 | Įstatymas Nr. XIV-2703 / Teisės aktų registras (Seimo kanceliarija) | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/03cdb7ae3b32ad5def27838e5869d80b24c1d865/istatymai/TAR.95C79D036AA4.md) |
 | 2024-11-01 |  | Įstatymas Nr. XIV-2703 / Teisės aktų registras (Seimo kanceliarija) | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/2ecf786ed5c1954bae3daea3954083251bfa6ca7/istatymai/TAR.95C79D036AA4.md) |
 | 2026-10-01 | 2026-12-31 | Įstatymas Nr. XV-982 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22KjdQsbGVCe%22) |
+| 2027-01-01 |  | Įstatymas Nr. XV-596 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.95C79D036AA4%22&suvestines_id=%22NKaNfyIExI%22) |
