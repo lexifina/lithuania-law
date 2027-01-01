@@ -16,3 +16,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2020-07-10 |  | Įstatymas Nr. XIII-3209 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/8da288884cfe74782a44d6aac141499a11025a1d/istatymai/TAR.5B55C0654B4A.md) |
 | 2026-05-16 | 2026-06-29 | Įstatymas Nr. XV-885 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22SFZwqWUNUx%22) |
 | 2026-06-30 | 2026-12-31 | Įstatymas Nr. XV-885 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22VCBwntNLEF%22) |
+| 2027-01-01 |  | Įstatymas Nr. XIII-3209 / Įstatymas Nr. XV-432 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.5B55C0654B4A%22&suvestines_id=%22EwZNfobKEz%22) |
