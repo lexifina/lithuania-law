@@ -14,3 +14,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2022-12-01 | 2024-07-31 | Įstatymas Nr. XIV-1457 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/a0877b7e84f20cefee349150450e7eac0097914e/istatymai/TAR.68F2CAD098B7.md) |
 | 2024-08-01 |  | Įstatymas Nr. XIV-2898 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/1fd505742d229b6d5bc8239fe79bc705225d82e2/istatymai/TAR.68F2CAD098B7.md) |
 | 2026-06-13 | 2026-12-31 | Įstatymas Nr. XV-986 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22nmRQJfdOGp%22) |
+| 2027-01-01 | 2028-04-30 | Įstatymas Nr. XV-986 / Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%2268f2cad098b711e9ae2e9d61b1f977b3%22&suvestines_id=%22KZrqeMUonj%22) |
