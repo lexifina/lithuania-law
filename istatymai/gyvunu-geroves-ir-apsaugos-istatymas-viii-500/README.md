@@ -25,3 +25,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2023-10-01 | 2024-04-30 | Įstatymas Nr. XIV-1901 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/d5f09aaaefde31fc8bc655b68f12a45dd14397ca/istatymai/TAR.8DDDD8D87491.md) |
 | 2024-05-01 | 2024-10-31 | Įstatymas Nr. XIV-2484 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/955168878c855a526eeab838f8745c6af404ab1a/istatymai/TAR.8DDDD8D87491.md) |
 | 2024-11-01 | 2026-12-31 | Įstatymas Nr. XIV-2978 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/3ed873bde1bfbab53b3edbda2a778c347724fb44/istatymai/TAR.8DDDD8D87491.md) |
+| 2027-01-01 | 2027-01-01 | Įstatymas Nr. XIV-2171 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.8DDDD8D87491%22&suvestines_id=%22gxTzlQczWY%22) |
