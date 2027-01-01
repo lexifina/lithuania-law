@@ -35,3 +35,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2026-01-01 | 2026-04-30 | Įstatymas Nr. XV-285 / Įstatymas Nr. XV-383 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22dSffDgOJiF%22) |
 | 2026-05-01 | 2026-05-18 | Įstatymas Nr. XV-839 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22LJZwGNfGPP%22) |
 | 2026-05-19 | 2026-12-31 | Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22hCLyLeiKmp%22) |
+| 2027-01-01 |  | Įstatymas Nr. XV-488 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.A5ACBDA529A9%22&suvestines_id=%22LmMQRwAQzR%22) |
