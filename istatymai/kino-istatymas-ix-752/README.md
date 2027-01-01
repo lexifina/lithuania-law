@@ -17,3 +17,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2018-01-01 | 2019-06-30 | Teisės aktų registras (Seimo kanceliarija) | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/110d4b9d6bf16321f24ed8905ac2fe454c1fbbad/istatymai/TAR.C828E20E430B.md) |
 | 2019-07-01 |  | Įstatymas Nr. XIII-1747 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/246a0b4fe54e6fbefd33808d1bd463ab1ef29ebe/istatymai/TAR.C828E20E430B.md) |
 | 2025-12-05 | 2026-12-31 | Įstatymas Nr. XV-572 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22eTVYjWFNbV%22) |
+| 2027-01-01 |  | Įstatymas Nr. XIII-885 / Įstatymas Nr. XV-572 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.C828E20E430B%22&suvestines_id=%22IqjkWPRPYL%22) |
