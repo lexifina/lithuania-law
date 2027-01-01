@@ -24,3 +24,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2026-01-01 | 2026-06-30 | Įstatymas Nr. XV-446 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22XqaQmKKhHB%22) |
 | 2026-07-01 | 2026-09-30 | Įstatymas Nr. XV-446 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22recENzLUJM%22) |
 | 2026-10-01 | 2026-12-31 | Įstatymas Nr. XIII-3158 / Įstatymas Nr. XV-1140 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22uvQIjdgGjW%22) |
+| 2027-01-01 | 2027-01-01 | Įstatymas Nr. XIII-3158 / Įstatymas Nr. XV-429 / Įstatymas Nr. XV-446 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.FFF9AE9162EE%22&suvestines_id=%22mLRuBjBjbo%22) |

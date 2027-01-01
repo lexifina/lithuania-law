@@ -54,11 +54,11 @@ mokesčio už aplinkos teršimą įstatymo
 MOKESČIO UŽ APLINKOS TERŠIMĄ IŠ MOBILIŲJŲ TARŠOS ŠALTINIŲ TARIFŲ KOREGAVIMO KOEFICIENTAI
 Transporto priemonės apibūdinimas
 Koeficientas
-1. Geležinkelių, vidaus vandenų transporto priemonės ir ne keliais judantys mechanizmai, kuriuose įrengtas vidaus degimo variklis, atitinkantis V etapo išmetamų teršalų ribines vertes, nustatytas 2016 m. rugsėjo 14 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/1628 dėl reikalavimų, susijusių su ne keliais judančių mechanizmų vidaus degimo variklių dujinių ir kietųjų dalelių išmetamųjų teršalų ribinėmis vertėmis ir tipo patvirtinimu, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1024/2012 ir (ES) Nr. 167/2013 ir iš dalies keičiama bei panaikinama Direktyva 97/68/EB
-0,5
+1. Geležinkelių, vidaus vandenų transporto priemonės ir ne keliais judantys mechanizmai, kuriuose įrengtas vidaus degimo variklis, atitinkantis V etapo išmetamų teršalų ribines vertes, nustatytas 2016 m. rugsėjo 14 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/1628 dėl reikalavimų, susijusių su ne keliais judančių mechanizmų vidaus degimo variklių dujinių ir kietųjų dalelių išmetamųjų teršalų ribinėmis vertėmis ir tipo patvirtinimu, kuriuo iš dalies keičiami reglamentai (ES) Nr. 1024/2012 ir (ES) Nr. 167/2013 ir iš dalies keičiama bei panaikinama Direktyva 97/68/EB su visais pakeitimais
+0,4
 2. Kiti, neatitinkantys 1 punkte nurodyto apibūdinimo, ne keliais judantys mechanizmai, kuriuose įrengtas vidaus degimo variklis, geležinkelių ir vidaus vandenų transporto priemonės, pagamintos:
 2.1. mažiau kaip prieš 5 metus
-0,4
+0,5
 2.2. prieš 5 metus ir daugiau, bet ne daugiau kaip prieš 10 metų
 0,8
 3. Geležinkelių ir vidaus vandenų transporto priemonės, pagamintos daugiau kaip prieš 10 metų
