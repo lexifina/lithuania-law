@@ -47,3 +47,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2024-10-25 | 2024-11-20 | Įstatymas Nr. XIV-3029 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/8d4d5c071f222e6b3fecf73e2418a33bedfe9bd1/istatymai/TAR.065AB8483E1E.md) |
 | 2024-11-21 |  | Įstatymas Nr. XIV-3120 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/7a8761bc77a0238c43ccdd8056291def6d4745cd/istatymai/TAR.065AB8483E1E.md) |
 | 2026-06-30 | 2026-12-31 | Teisės aktų registras (Seimo kanceliarija) | [atviri-teises-aktai.lt](https://atviri-teises-aktai.lt/ta/0961010ISTA00I-1418/data.json) |
+| 2027-01-01 |  | Įstatymas Nr. XV-1088 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.065AB8483E1E%22&suvestines_id=%22GAYnycSRYZ%22) |
