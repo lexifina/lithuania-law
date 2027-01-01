@@ -39,3 +39,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2026-01-01 | 2026-12-31 | Įstatymas Nr. XI-722 / Įstatymas Nr. XIV-1933 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/f6954785861ffa3acf4ec48feb3a626a95a7b9e9/istatymai/TAR.B9E1D301256F.md) |
 | 2026-04-16 | 2026-06-15 | Įstatymas Nr. XI-722 / Įstatymas Nr. XV-811 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22KKvhBvMUCl%22) |
 | 2026-06-16 | 2026-12-31 | Įstatymas Nr. XI-722 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22UNigDOOIwc%22) |
+| 2027-01-01 | 2027-06-30 | Įstatymas Nr. XI-722 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.B9E1D301256F%22&suvestines_id=%22LqgYsYbYxY%22) |
