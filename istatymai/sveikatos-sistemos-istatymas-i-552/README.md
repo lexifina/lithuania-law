@@ -48,3 +48,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2026-05-01 | 2026-05-21 | Įstatymas Nr. XV-583 / Įstatymas Nr. XV-698 / Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22wTbxuHkckX%22) |
 | 2026-05-22 | 2026-05-27 | Įstatymas Nr. XV-957 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22rGcjZeHYGj%22) |
 | 2026-05-28 | 2026-12-31 | Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22ttuecfsElg%22) |
+| 2027-01-01 |  | Įstatymas Nr. XV-594 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.E2B2957B9182%22&suvestines_id=%22ptkwMlSNLT%22) |
