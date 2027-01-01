@@ -26,3 +26,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2015-01-01 | 2019-12-12 | Įstatymas Nr. XII-1426 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/c5418d9f2bcef05f43b576f74d8b4fe43abe3cfe/istatymai/TAR.0120FD7BCFFC.md) |
 | 2019-12-13 | 2022-01-27 | Įstatymas Nr. XIII-2583 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/8bff48822e53a6539e25a1d780ecfbbff89f25ba/istatymai/TAR.0120FD7BCFFC.md) |
 | 2022-01-28 |  | Įstatymas Nr. XIV-924 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/41c74e89be280c5eeec30d8ee976c84080ec393e/istatymai/TAR.0120FD7BCFFC.md) |
+| 2027-01-01 |  | Įstatymas Nr. XV-966 / Įstatymas Nr. XV-1069 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.0120FD7BCFFC%22&suvestines_id=%22KQXZwLPLce%22) |
