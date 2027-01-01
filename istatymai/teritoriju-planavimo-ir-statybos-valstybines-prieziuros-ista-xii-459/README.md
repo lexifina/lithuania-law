@@ -22,3 +22,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2025-05-01 |  | Įstatymas Nr. XIV-2414 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/66914000561d3212c577fea1a5d514daf9a19da0/istatymai/TAR.5756AB4F657E.md) |
 | 2026-07-01 | 2026-10-31 | Įstatymas Nr. XV-1070 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22vqoIfikbII%22) |
 | 2026-11-01 | 2026-12-31 | Įstatymas Nr. XV-677 / Įstatymas Nr. XV-1146 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22twsdCboeeW%22) |
+| 2027-01-01 | 2027-01-01 | Įstatymas Nr. XIV-2121 / Įstatymas Nr. XV-1070 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.5756AB4F657E%22&suvestines_id=%22cBsIzCQJnG%22) |
