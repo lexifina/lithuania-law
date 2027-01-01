@@ -28,3 +28,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2025-10-01 | 2026-06-30 | Įstatymas Nr. XV-243 / Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22zYZnkgEHCX%22) |
 | 2026-07-01 | 2026-10-31 | Įstatymas Nr. XV-934 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22lxePiWhcjJ%22) |
 | 2026-11-01 | 2026-12-31 | Įstatymas Nr. XV-1196 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22UoeUuONTsA%22) |
+| 2027-01-01 |  | Įstatymas Nr. XV-1132 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%229116a35030a011e78397ae072f58c508%22&suvestines_id=%22NMFnUwjNEq%22) |
