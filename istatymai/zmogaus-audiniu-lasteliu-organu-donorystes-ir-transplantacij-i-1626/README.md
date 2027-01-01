@@ -16,3 +16,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2014-01-01 | 2016-12-31 | Įstatymas Nr. XII-593 / Teisės aktų registras (Seimo kanceliarija) | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/f2e2137f06ad1b3b540000cd21045bca126371f5/istatymai/TAR.D00D08A48D5D.md) |
 | 2017-01-01 | 2019-06-30 | Įstatymas Nr. XII-2344 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/6aee4dabaccab8408acc296343caeaae70bb5a82/istatymai/TAR.D00D08A48D5D.md) |
 | 2019-07-01 |  | Įstatymas Nr. XIII-2154 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/9b0352f8d4942b0c13ec337bda19449b9b94bc67/istatymai/TAR.D00D08A48D5D.md) |
+| 2027-01-01 |  | Įstatymas Nr. XV-597 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.D00D08A48D5D%22&suvestines_id=%22MyNnfXPldB%22) |
