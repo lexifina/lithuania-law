@@ -14,6 +14,7 @@ g) valstybės įmonės Registrų centro informacinių technologijų techninė ir
 h) Saugusis valstybinis duomenų perdavimo tinklas;
 i) Lietuvos viešojo saugumo ir pagalbos tarnybų skaitmeninio mobiliojo radijo ryšio tinklas;
 j) valstybinės reikšmės vidaus vandens keliuose esančios apsauginės dambos, bunos, laivų šliuzai.
+k) Priešgaisrinės apsaugos ir gelbėjimo departamento prie Vidaus reikalų ministerijos perspėjimo sistemos techninė ir programinė įranga.
 2. Nacionaliniam saugumui užtikrinti svarbią reikšmę turinti infrastruktūra:
 a) viešiesiems geriamojo vandens tiekėjams ir nuotekų tvarkytojams nuosavybės teise priklausanti ar kitaip valdoma ir (arba) naudojama geriamojo vandens tiekimo ir (arba) nuotekų tvarkymo infrastruktūra;
 b) polderiai ir jų statiniai Klaipėdos ir Šilutės rajonų bei Pagėgių savivaldybėse;
