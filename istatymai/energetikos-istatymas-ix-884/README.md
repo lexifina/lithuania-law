@@ -44,3 +44,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2024-11-01 |  | Įstatymas Nr. XIV-2840 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/55a17d2acc5b915ecff072d2cd7c4473bed1c44c/istatymai/TAR.44235B485568.md) |
 | 2026-06-01 | 2026-12-31 | Įstatymas Nr. XI-1888 / Įstatymas Nr. XV-310 / Įstatymas Nr. XV-332 / Įstatymas Nr. XV-513 / Įstatymas Nr. XV-688 | [Cellar (notified to the EU)](https://publications.europa.eu/resource/cellar/69d9c3ee-7b6f-4bc4-86cd-6a3b601b29e7.0001.01/DOC_1) |
 | 2026-11-01 | 2026-12-31 | Teisės aktų registras (Seimo kanceliarija) | [atviri-teises-aktai.lt](https://atviri-teises-aktai.lt/ta/1021010ISTA00IX-884/data.json) |
+| 2027-01-01 |  | Įstatymas Nr. XI-1888 / Įstatymas Nr. XV-1005 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.44235B485568%22&suvestines_id=%22pbZkjloXbk%22) |
