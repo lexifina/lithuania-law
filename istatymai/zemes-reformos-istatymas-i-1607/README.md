@@ -22,3 +22,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2025-11-01 | 2026-04-30 | Įstatymas Nr. XV-385 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22moryBcXuVw%22) |
 | 2026-05-01 | 2026-07-31 | Įstatymas Nr. XV-705 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22JQMAylvvfO%22) |
 | 2026-08-01 | 2026-12-31 | Įstatymas Nr. XV-1068 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22lUWAjwfURH%22) |
+| 2027-01-01 | 2027-01-01 | Įstatymas Nr. XV-705 / Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.075D49C59279%22&suvestines_id=%22HpHSfybBmS%22) |
