@@ -34,3 +34,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2024-01-01 | 2024-06-30 | Įstatymas Nr. X-611 / Įstatymas Nr. XIV-1570 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22KDUfCzpGmU%22) |
 | 2024-07-01 | 2024-08-31 | Įstatymas Nr. XIV-2137 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22XBqVLUgdkT%22) |
 | 2024-09-01 | 2026-12-31 | Įstatymas Nr. XIV-2613 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22nRrDZaLWvk%22) |
+| 2027-01-01 |  | Įstatymas Nr. XV-1084 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.522B3E415B52%22&suvestines_id=%22MuxZpooqXI%22) |
