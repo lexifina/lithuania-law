@@ -22,3 +22,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2024-01-01 |  | Įstatymas Nr. XIV-1725 / Įstatymas Nr. XIV-1992 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/9de8fecfde0f0643413e694465eddb18fd05eee1/istatymai/TAR.0CC6CB2A9E42.md) |
 | 2026-01-01 | 2026-01-01 | Įstatymas Nr. XV-355 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22ffueVzWPNF%22) |
 | 2026-01-02 | 2026-12-31 | Įstatymas Nr. XV-728 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?suvestines_id=%22fFzbDcFkru%22) |
+| 2027-01-01 |  | Įstatymas Nr. XV-1202 / Teisės aktų registras (Seimo kanceliarija) | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.0CC6CB2A9E42%22&suvestines_id=%22oQjmVZAqxW%22) |
