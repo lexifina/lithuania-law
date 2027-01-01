@@ -20,3 +20,4 @@ Editions are TAR texts (consolidated editions and the text as adopted), from Lit
 | 2019-01-01 | 2020-04-24 | Įstatymas Nr. XIII-1679 / Teisės aktų registras (Seimo kanceliarija) | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/83ba75e5971e0b1e9ee31e148806b4d1c7aa56c0/istatymai/TAR.B494EC0B78B0.md) |
 | 2020-04-25 | 2021-12-31 | Įstatymas Nr. XIII-2860 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/d564f3b7b89500e1b18a6b901fc76841374d538a/istatymai/TAR.B494EC0B78B0.md) |
 | 2022-01-01 |  | Įstatymas Nr. XIII-2736 | [Yiin/lt-teises-aktai](https://github.com/Yiin/lt-teises-aktai/blob/d990be5e08cb164dc034286024bfc9b0a3423eb3/istatymai/TAR.B494EC0B78B0.md) |
+| 2027-01-01 |  | Įstatymas Nr. XV-494 | [Teisės aktų registras (atvirieji duomenys)](https://get.data.gov.lt/datasets/gov/lrsk/teises_aktai/Suvestine?dokumento_id=%22TAR.B494EC0B78B0%22&suvestines_id=%22GPXarnBYsn%22) |
