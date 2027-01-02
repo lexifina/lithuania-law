@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Lithuania only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2027-01-02 08:14 UTC, Competition Council: resolutions (kt.gov.lt): 195 addresses read; 0 added, 0 changed, 0 removed; no change; 121 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:02 UTC, Seimas: the Constitution (lrs.lt): 1 addresses read; 0 added, 0 changed, 0 removed; the source did not answer; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -22,6 +22,12 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:02](checks/2027-01.md#lt-lrs-konstitucija-20270102t150212z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2027-01-02 14:02](checks/2027-01.md#lt-lrs-konstitucija-20270102t140211z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2027-01-02 13:02](checks/2027-01.md#lt-lrs-konstitucija-20270102t130213z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2027-01-02 12:02](checks/2027-01.md#lt-lrs-konstitucija-20270102t120208z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2027-01-02 11:02](checks/2027-01.md#lt-lrs-konstitucija-20270102t110203z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
+| [2027-01-02 10:02](checks/2027-01.md#lt-lrs-konstitucija-20270102t100203z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
 | [2027-01-02 08:11](checks/2027-01.md#lt-kt-nutarimai-20270102t081104z) | kt-nutarimai | 195 | 0 | 0 | 0 | 121 (0) | no change | — |
 | [2027-01-02 08:11](checks/2027-01.md#lt-eu-nim-laws-20270102t081102z) | eu-nim-laws | 1 | 0 | 0 | 0 | 5 (0) | no change `publish-lag` | — |
 | [2027-01-02 08:10](checks/2027-01.md#lt-eu-nim-20270102t081002z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | no change | — |

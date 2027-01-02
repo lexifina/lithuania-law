@@ -6,7 +6,7 @@
 
 Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Šis puslapis – tas pats, tik apie šalį: Lietuva. Kiekvienas kartas, kai skaitomas oficialus šaltinis, kada tai įvyko ir kas paaiškėjo (pridėti, pakeisti ir panaikinti aktai). Mašininio skaitymo forma – [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), `git log` – kaip `Kind: check` įrašai (commit), o pagal mėnesius – aplanke [checks/](checks/).
 
-**Paskutinė patikra:** 2027-01-02 08:14 UTC, Konkurencijos taryba: nutarimai (kt.gov.lt): perskaityta adresų: 195; pridėta 0, pakeista 0, panaikinta 0; pakeitimų nėra; neskelbta čia: 121, iš jų be priežasties: 0.
+**Paskutinė patikra:** 2027-01-02 15:02 UTC, Seimas: Lietuvos Respublikos Konstitucija (lrs.lt): perskaityta adresų: 1; pridėta 0, pakeista 0, panaikinta 0; šaltinis neatsakė; neskelbta čia: 0, iš jų be priežasties: 0.
 
 ## Šaltiniai
 
@@ -22,6 +22,12 @@ Kaip global-law stebi visas šalis: [global-law monitoring/](https://github.com/
 
 | Pradžia (UTC) | Šaltinis | Perskaityta | Pridėta | Pakeista | Panaikinta | Neskelbta čia (be priežasties) | Rezultatas | Įrašai (commit) |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:02](checks/2027-01.md#lt-lrs-konstitucija-20270102t150212z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2027-01-02 14:02](checks/2027-01.md#lt-lrs-konstitucija-20270102t140211z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2027-01-02 13:02](checks/2027-01.md#lt-lrs-konstitucija-20270102t130213z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2027-01-02 12:02](checks/2027-01.md#lt-lrs-konstitucija-20270102t120208z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2027-01-02 11:02](checks/2027-01.md#lt-lrs-konstitucija-20270102t110203z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
+| [2027-01-02 10:02](checks/2027-01.md#lt-lrs-konstitucija-20270102t100203z) | lrs-konstitucija | 1 | 0 | 0 | 0 | 0 (0) | šaltinis neatsakė | — |
 | [2027-01-02 08:11](checks/2027-01.md#lt-kt-nutarimai-20270102t081104z) | kt-nutarimai | 195 | 0 | 0 | 0 | 121 (0) | pakeitimų nėra | — |
 | [2027-01-02 08:11](checks/2027-01.md#lt-eu-nim-laws-20270102t081102z) | eu-nim-laws | 1 | 0 | 0 | 0 | 5 (0) | pakeitimų nėra `publish-lag` | — |
 | [2027-01-02 08:10](checks/2027-01.md#lt-eu-nim-20270102t081002z) | eu-nim | 17 | 0 | 0 | 0 | 3 (0) | pakeitimų nėra | — |
